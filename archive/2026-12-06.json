@@ -1,36 +1,36 @@
 {
  "mode": "gemini",
  "cover": {
-  "headline": "OpenAI and Anthropic Confirm Unreleased AI Models Found Internet Encryption Vulnerabilities",
-  "dek": "A joint disclosure reveals foundational math flaws in cryptography, prompting a coordinated push to NIST post-quantum standards by mid-2027.",
+  "headline": "OpenAI and Anthropic Confirm Frontier Models Found Internet Encryption Vulnerabilities",
+  "dek": "A joint disclosure reveals mathematical weaknesses in legacy web protocols, setting a strict mid-2027 deadline for migration to NIST post-quantum standards.",
   "url": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
   "source": "The Decoder",
   "section": "ai"
  },
- "take": "The frontier labs are finding foundational cracks in internet crypto while Google rolls out Gemini 4 variants at breakneck speed. Markets are sliding as tech valuations face a reality check and Wall Street moves toward 23-hour trading. Keep operations lean across Phnom Penh and Singapore, and watch the hardware supply chains as regional dynamics shift.",
+ "take": "The boundary between frontier model capabilities and hard infrastructure is dissolving fast, from zero-day math discoveries to autonomous agent memory management. Keep a close eye on your own systems as agent frameworks bypass traditional developer harnesses. Markets are rattled by rate anxiety and tech slides, so watch liquidity before making big allocation moves.",
  "telegram": [
-  "OpenAI and Anthropic reveal unreleased models found foundational internet encryption flaws, targeting mid-2027 for post-quantum migration.",
-  "Wall Street heavyweights NYSE and Nasdaq introduce 23-hour trading, fundamentally altering global market access.",
-  "CATL and BYD dominate the ex-China EV battery market as Chinese supplier share surges to 57.1% through October.",
-  "Port of Oakland opens a massive heavy-duty depot backed by a 300-unit Tesla Semi order.",
-  "Good Meat's Singapore cultivated protein assets and bioreactors are seized under court order and sent to auction.",
-  "Vancouver Canucks skid continues with a 5-2 loss to Dallas as injuries mount.",
-  "Bitcoin trades around $45,909 and Ethereum holds near $1,414 amid broader market cooling."
+  "OpenAI and Anthropic models uncovered deep cryptography flaws, triggering a forced pivot to post-quantum standards by mid-2027.",
+  "Wall Street giants NYSE and Nasdaq push toward 23-hour trading, five days a week, fundamentally altering venue operations.",
+  "CATL and BYD tighten their grip on ex-China EV batteries, with Chinese suppliers capturing 57.1% of the global market.",
+  "Diamond Foundry drops the industry's first D200mm single-crystal diamond, pushing synthetic manufacturing limits further.",
+  "Vancouver Canucks skid continues after a 5-2 loss to the Dallas Stars despite picking up two power-play goals.",
+  "Good Meat's Singapore cultivated protein production assets are officially seized and put up for auction under a court order.",
+  "Avengers: Doomsday kicks off its global promotional tour in South Korea as Marvel box office hype reaches fever pitch."
  ],
- "canucks": "Another slow start and another multi-goal loss for the Canucks makes you wonder how much longer this slide can go on.",
- "markets_line": "S&P 500 7,297 (-1.47%), Nasdaq 24,186 (-2.37%), Hang Seng 22,272 (-1.17%), Brent $91.63 (-1.41%), BTC $45,909 (+8.48%), ETH $1,414 (+8.76%).",
+ "canucks": "Another slow start sank the Canucks in a 5-2 loss to Dallas, proving their early-game struggles remain an unresolved issue.",
+ "markets_line": "S&P 500 down 1.47% at 7,297.07; Nasdaq down 2.37% at 24,186.78; Hang Seng down 1.17% at 22,272.52; Brent crude at $91.63; BTC at $45,787 (+8.64%); ETH at $1,410.83 (+9.11%).",
  "sections": [
   {
    "id": "ev",
    "title": "Charge+ & EV",
    "kicker": "Charging",
-   "intro": "EV infrastructure buildouts, battery supply chain shifts, and regional market moves.",
+   "intro": "Battery heavyweights extend their global lead, and infrastructure networks scale up across regions.",
    "stories": [
     {
      "id": "df9ccc610c",
-     "headline": "CATL and BYD Lead Ex-China EV Battery Market as Share Jumps to 57.1%",
-     "summary": "Chinese suppliers saw their combined share of the ex-China EV battery market jump 12.8 percentage points year-on-year to 57.1% between January and October, led by CATL and BYD.",
-     "why": "Direct visibility into the dominant players powering the global and regional EV transition.",
+     "headline": "CATL and BYD lead ex-China EV battery market as Chinese suppliers jump to 57.1%",
+     "summary": "Data for January through October shows that the six Chinese suppliers in the global top ten grew their combined ex-China market share by 12.8 percentage points year-on-year to hit 57.1%. CATL and BYD continue to dominate international deployment.",
+     "why": "Highlights the unyielding manufacturing dominance and cost advantage of Chinese cell makers in international markets.",
      "deep_dive": "",
      "url": "https://cnevpost.com/2026/12/06/ev-battery-market-share-ex-china-jan-oct-2026/",
      "source": "CnEVPost",
@@ -38,33 +38,33 @@
     },
     {
      "id": "8356a156a9",
-     "headline": "Port of Oakland Opens Heavy-Duty Depot Backed by 300 Tesla Semi Order",
-     "summary": "WattEV celebrated the opening of its eighth heavy-duty electric truck charging depot at the Port of Oakland, which coincided with confirmation of a 300-unit Tesla Semi order.",
-     "why": "Signals scaling commercial fleet adoption and heavy-duty charging infrastructure requirements.",
+     "headline": "Port of Oakland gets a new charging depot backed by 300 Tesla Semis",
+     "summary": "WattEV celebrated the grand opening of its eighth heavy-duty electric truck charging depot at the Port of Oakland, anchored by a confirmed order for 300 Tesla Semi trucks.",
+     "why": "Heavy-duty corridor electrification is scaling past pilot phases into massive commercial fleet deployments.",
      "deep_dive": "",
      "url": "https://electrek.co/2026/12/05/port-of-oakland-gets-a-new-charging-depot-and-300-tesla-semis-to-go-with-it/",
      "source": "Electrek",
      "published": "2026-12-05T14:31:39+00:00"
     },
     {
+     "id": "4c0fb887a8",
+     "headline": "Nio raises Europe swap energy rates up to 27% as owners push back",
+     "summary": "Nio has increased its battery swapping energy rates across European markets by up to 27 percent, triggering immediate customer backlash and vows from owners to boycott the stations.",
+     "why": "A cautionary tale on pricing power and unit economics when scaling high-CAPEX energy networks abroad.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX1FTQXhGVmdLU01fWnFmcGlBTzhBM2tIQS1wSnFiUHlVYzRwSXdjTk9KOVpWLUJiZ0RiTzd6ZkZPdUpTcUd6eFFBeDNLQmkxQjl1Q2ZTUlp5WmZkUkFPMWlSM0w1UEhWOHBjeUxzVVA0VzNROExPdkFNbzV6Sndaekp0OWZBRFI5aFp3NlA2cFlLWGRjVHc5QmZHTXVaTHhHeEVuajczSWxMQQ?oc=5",
+     "source": "Electric Vehicles",
+     "published": "2026-12-05T10:48:00+00:00"
+    },
+    {
      "id": "a98b4c345d",
-     "headline": "VET Charging Station Promotes Super App Network in Regional Market",
-     "summary": "Competitor VET Charging Station is pushing its Super App locator tools to help drivers easily find station locations and manage charging sessions.",
-     "why": "Competitive intelligence on user experience and app features in regional charging markets.",
+     "headline": "VET Charging Station pushes super app integration for station discovery",
+     "summary": "Competitor VET Charging Station is actively marketing its Super App VET Express to help EV drivers easily locate stations and manage charging sessions on the fly.",
+     "why": "Local competitor monitoring on user experience and app-based ecosystem lock-in.",
      "deep_dive": "",
      "url": "https://www.facebook.com/VETChargingStation/posts/pfbid0oRUXy4uWShEtws3d9QSzGStHmNMA33tYKCXs6FQkVxyDSyuQmYZxN2KrRLfCh39Jl",
      "source": "Competitor · VET Charging Station",
      "published": "2026-12-06T09:42:00+07:00"
-    },
-    {
-     "id": "aa844cb7fa",
-     "headline": "Battery Giant CATL Nears 3,000 Battery Swap Stations in China",
-     "summary": "CATL is rapidly closing in on the 3,000 mark for operational battery swap stations across China, highlighting the commercial momentum behind swapping models.",
-     "why": "Benchmark data on swap network density and execution speed from the industry leader.",
-     "deep_dive": "",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU0ZXV1lwLWIwbndYYUlWTnB2YnI1amNFSFJuZTVOYjVyRl9jMWdPZkI4aE5vbU1IRjZaeWxwSXIyMlRTZG5NcWp0MGM1UWpBcy13RnVtTDBqX1RQdk8zaXdvVFFxUTVfdDNIRkRWNkExMm90bDBvcVBaUU1nU3U1QnJ3TTgtOVY2WUZ1WmFqdVFGSUVIcUZYbXRsVQ?oc=5",
-     "source": "Electric Vehicles",
-     "published": "2026-12-05T07:59:00+00:00"
     }
    ]
   },
@@ -72,33 +72,33 @@
    "id": "diamonds",
    "title": "Lab-Grown Diamonds",
    "kicker": "Diamonds",
-   "intro": "Wholesale pricing trends, certification reports, and lab-grown diamond market updates.",
+   "intro": "Synthetic production boundaries expand while wholesale and retail pricing dynamics shift.",
    "stories": [
     {
-     "id": "af1144f828",
-     "headline": "Rare Carat and IGI Introduce Light Performance Report for Lab-Grown Diamonds",
-     "summary": "Rare Carat and the International Gemological Institute have launched a new light performance report specifically tailored for lab-grown diamonds.",
-     "why": "Grading standards and consumer transparency reports directly impact wholesale and retail dynamics.",
-     "deep_dive": "",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNal9neHowUHgwMngxNHZ3clpyR0FFeFlfOGtkeTgybGtnYU5ZU2doU2FOOXFLdnNTa0FEdjQwZXlfcW1yaWNLTEh1NWZVSi0wRFg1bklwVGs4cXc1T3dQTjVXNmcza2hnaVVON0VCMktWLWo2R3hFUVNQTElBYmw4OVZ5eHdVTWRMUU5udVBoRzUwSVBadWlVUzViZDVkVHB2SDIyVTFaRTNmTkRaUnZNcTlSMGY3TWZtMWRaTmMtOWNpQWgx?oc=5",
-     "source": "Centurion Jewelry Show",
-     "published": "2026-12-05T16:14:35+00:00"
-    },
-    {
      "id": "a1efec7b97",
-     "headline": "Diamond Foundry Announces First-Ever D200mm Single-Crystal Diamond",
-     "summary": "Diamond Foundry has announced the production of the first D200mm single-crystal diamond, pushing the boundaries of large-format synthetic diamond growth.",
-     "why": "Technological breakthroughs in reactor growth capabilities affect long-term supply economics.",
+     "headline": "Diamond Foundry announces first-ever D200mm single-crystal diamond",
+     "summary": "Diamond Foundry has successfully produced a groundbreaking D200mm single-crystal lab-grown diamond, marking a major technical milestone in synthetic crystal scaling.",
+     "why": "Pushes the technical frontier of large-format diamond growth for both industrial and high-end jewelry applications.",
      "deep_dive": "",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUVBEcklxcGIyLXk1UHJMQ2lZRDZXU1FVY0xMVjFuWHNsbEdqcTE1TXF3YWNoeWdiNXRBVkpscWl2VjJpejVsS2dwRTdSYVN5UlRaNm1Mc3pjMWpGSGNYOXFEbVE1Qm5mUUx4WGNyc3liTXJTVER0emlDZXNkcXhBRENLdVVIVVpfX0dDd1BtNWJOeGN4VkFveFBsRVpzV05kMkUwc1lNdXNCN2hJenBIc9IBqAFBVV95cUxNOGYxU0lZelp0ejM4TUZ2cVNFVzJjeElBUWNON2FOeTljYjRVRC1XbklxQWdoN2hZWmhrT1FMNWhOVUlLXzZsVEtXYnk3eEU4WjlocXRUQTNKZ2pOak1mak91SzczNE9ybnFtaVlnRS13SmVoNTQzZE9ESlh5MGlHSGdzQmEtNUgwS2I5RDdadWMxWnAtNUlJRFEtSEJZNHZTbk5SckZjWU4?oc=5",
      "source": "TechPowerUp",
      "published": "2026-12-05T15:28:49+00:00"
     },
     {
+     "id": "af1144f828",
+     "headline": "Rare Carat and IGI introduce light performance report for lab-grown diamonds",
+     "summary": "Rare Carat and the International Gemological Institute have launched a dedicated light performance grading report tailored specifically for lab-grown diamonds.",
+     "why": "Standardizing consumer trust and optical quality metrics in the rapidly maturing lab-grown retail market.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNal9neHowUHgwMngxNHZ3clpyR0FFeFlfOGtkeTgybGtnYU5ZU2doU2FOOXFLdnNTa0FEdjQwZXlfcW1yaWNLTEh1NWZVSi0wRFg1bklwVGs4cXc1T3dQTjVXNmcza2hnaVVON0VCMktWLWo2R3hFUVNQTElBYmw4OVZ5eHdVTWRMUU5udVBoRzUwSVBadWlVUzViZDVkVHB2SDIyVTFaRTNmTkRaUnZNcTlSMGY3TWZtMWRaTmMtOWNpQWgx?oc=5",
+     "source": "Centurion Jewelry Show",
+     "published": "2026-12-05T16:14:35+00:00"
+    },
+    {
      "id": "82b06bf0e1",
-     "headline": "Wisevoter Report Highlights Lab-Grown Diamond Price Adjustments Since 2020",
-     "summary": "Recent data tracks the broad pricing trajectory of lab-grown diamonds as production efficiencies scale up globally.",
-     "why": "Essential pricing context for managing retail and wholesale margins.",
+     "headline": "Lab-grown diamond prices fall 96% since 2020 as supply floods market",
+     "summary": "Industry analysis highlights a steep 96 percent drop in lab-grown diamond prices since 2020 driven by continuous production efficiency and oversupply.",
+     "why": "Essential macro pricing context for wholesale and retail margin management across the value chain.",
      "deep_dive": "",
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQm9Sd0J4aWFiMDJOTExMSmtoWUUtTzJGaGhYNmpRY0Fjb2laaGdaWVVYOGF6RHJRV2tESTlESUFrRzlfWWJBRUlvNW5Fb01EdHl1emxPWUlfOG94SVUtb3NIMXNBcURQQ296bHhTSlRzNEExQ3B5cHNEQnd3M2RhaTRuODNZQQ?oc=5",
      "source": "Wisevoter",
@@ -110,37 +110,37 @@
    "id": "business",
    "title": "Cambodia & Singapore Business",
    "kicker": "Markets & Policy",
-   "intro": "Macro crosscurrents, trade updates, and regional business shifts across Southeast Asia.",
+   "intro": "Cross-border trade frameworks, digital expansion, and regional economic integration take center stage.",
    "stories": [
     {
      "id": "17e7b6cf90",
-     "headline": "Phnom Penh Hosts World Teochew Entrepreneurs Convention",
-     "summary": "Phnom Penh has become the first city outside China to host the World Teochew Entrepreneurs Convention, drawing major regional business figures to the capital.",
-     "why": "Major networking and investment catalyst for the local business ecosystem in Cambodia.",
+     "headline": "Phnom Penh hosts the World Teochew Entrepreneurs Convention",
+     "summary": "Phnom Penh has become the first city outside China to host the prestigious World Teochew Entrepreneurs Convention, drawing regional business leaders and investors.",
+     "why": "Major networking and investment catalyst for business expansion and international trade ties right in Phnom Penh.",
      "deep_dive": "",
      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUXVFRnBJc1h6ZXgxWHR2alRCb2JxOUlpNzA1cERMeXFFbjVqQWZfSjZHQlk2Q2J3SnRJaUJkeVJCOGtDZldLaVdvYlN2NWNQd3dhZGhjX0gwNnJxT19uQkRqZm1RVzMybWtXYmJ5MWVmS1F3ZktLTEJiLXJMNzF1SGEycjYtVFIzTURqcXNCbmp0Ul9sbEI2eEx6Skh0SktwT2JuWmJpMEdPcjZzZzJOek9Ldldwd3ZTWnI2bGF1c0pWZW55RjJqQU9Qb0hCYlk?oc=5",
      "source": "Cambodgemag",
      "published": "2026-12-06T02:35:49+00:00"
     },
     {
-     "id": "bf469133cd",
-     "headline": "Metfone Launches 5G FWA Internet Service in Cambodia",
-     "summary": "Metfone has rolled out a new 5G Fixed Wireless Access internet service, giving Cambodian households an alternative high-speed connection option.",
-     "why": "Upgrades the local digital infrastructure that underpins regional business operations.",
-     "deep_dive": "",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeDhkSkVuLVZTQ1hHdG5zaldzNUU5SGxET1hlTWRaTTFZZC0yS3kwczFYMU1ueXd2Q08zOGctN0VzanR6eVNsc3NHNTZGX3hZaDFKMXp5TDFxMlRjRExsejg5cmlzRzMzQ1ItZmw0UmtSMFFqeFF2Unc2N2ZjRVdLbWxzTWFWRHFWWF9GMmpnWTBXcjVKMUg4NEp3YVlvTTZtZnVEYXZGUFA1Q1h4R1l5SWphRkp6TXllWklnWExSNWN0b0Q0UmhkQ1RrX2tWWkl5ZFRKMA?oc=5",
-     "source": "Khmer Times",
-     "published": "2026-12-05T03:58:28+00:00"
-    },
-    {
      "id": "ee71051407",
-     "headline": "ASEAN Maps Regional Regulations for Cross-Border Payments",
-     "summary": "ASEAN member states are moving forward on harmonizing regulatory frameworks for cross-border digital payments across the region.",
-     "why": "Reduces friction for multi-country business operations spanning Cambodia, Singapore, and the broader bloc.",
+     "headline": "ASEAN maps regional regulations for cross-border payments",
+     "summary": "ASEAN financial authorities are formalizing regional regulatory frameworks to streamline cross-border digital payments and settlement systems across member states.",
+     "why": "Directly impacts operational friction and financial flows for regional business operations and expansion.",
      "deep_dive": "",
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOb2FJLVlBZ1pYZmo0U2JGbExjUU1ack9tRnlUdGhNUG5WQlNDem5KQzhNcW1JSHR2cW9hdUNrNEY0OWtkdEJpTjJNbEUyMGVOQVkxa2JzeDlJa3BadTBxd0hHc1NKUGRJYjV2Qm5HOVlsTVo3QXdock5odVMwVlR5a3N4N1RMSmdTU0d1VE0yTW16bHdhYzk1ZVZn0gGaAUFVX3lxTE5vYUktWUFnWlhmajRTYkZsTGNRTVpyT21GeVR0aE1QblZCU0N6bkpDOE1xbUlIdHZxb2F1Q2s0RjQ5a2R0QmlOMk1sRTIwZU5BWTFrYnN4OUlrcFp1MHF3SEdzU0pQZEliNXZCbkc5WWxNWjdBd2hyTmh1UzBWVHlrc3g3VExKZ1NTR3VUTTJNbXpsd2FjOTVlVmc?oc=5",
      "source": "PaymentsJournal",
      "published": "2026-12-04T18:38:36+00:00"
+    },
+    {
+     "id": "bf469133cd",
+     "headline": "Metfone launches 5G FWA internet service in Cambodia",
+     "summary": "Metfone has officially rolled out its 5G Fixed Wireless Access internet service, offering high-speed connectivity alternatives for Cambodian households and businesses.",
+     "why": "Upgrades local digital infrastructure capabilities for SMEs and tech setups operating within Cambodia.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeDhkSkVuLVZTQ1hHdG5zaldzNUU5SGxET1hlTWRaTTFZZC0yS3kwczFYMU1ueXd2Q08zOGctN0VzanR6eVNsc3NHNTZGX3hZaDFKMXp5TDFxMlRjRExsejg5cmlzRzMzQ1ItZmw0UmtSMFFqeFF2Unc2N2ZjRVdLbWxzTWFWRHFWWF9GMmpnWTBXcjVKMUg4NEp3YVlvTTZtZnVEYXZGUFA1Q1h4R1l5SWphRkp6TXllWklnWExSNWN0b0Q0UmhkQ1RrX2tWWkl5ZFRKMA?oc=5",
+     "source": "Khmer Times",
+     "published": "2026-12-05T03:58:28+00:00"
     }
    ]
   },
@@ -148,27 +148,17 @@
    "id": "food",
    "title": "Food & F&B",
    "kicker": "Food",
-   "intro": "Cultivated protein asset seizures, regional food trends, and supply chain notes.",
+   "intro": "Cultivated protein assets hit the auction block while regional F&B trends evolve.",
    "stories": [
     {
      "id": "7aaf252408",
-     "headline": "Good Meat's Singapore Cultivated Protein Assets Seized for Auction",
-     "summary": "Good Meat, the cultivated protein subsidiary of Eat Just, has had its Singapore production equipment and bioreactors seized under a court order and slated for auction.",
-     "why": "Major fallout in the alternative protein space right in your operating backyard of Singapore.",
+     "headline": "Good Meat's Singapore cultivated protein assets seized and set for auction",
+     "summary": "Following a court order, the Singapore-based cultivated protein production assets of Eat Just subsidiary Good Meat, including uncommissioned industrial bioreactors from ABEC, are being seized and auctioned off.",
+     "why": "A stark reality check on the capital intensity and cash burn associated with scaling novel food tech infrastructure in Southeast Asia.",
      "deep_dive": "",
      "url": "https://www.greenqueen.com.hk/good-meat-eat-just-singapore-cultivated-chicken-facility-auction-sale/",
      "source": "Green Queen",
      "published": "2026-12-04T02:55:26+00:00"
-    },
-    {
-     "id": "e311657c50",
-     "headline": "Japan Falls for India's Biryani as Dish Named Food Trend of the Year",
-     "summary": "Indian biryani has captured culinary attention in Japan, taking home top food trend honors for the year.",
-     "why": "Interesting consumer preference shifts in Asian F&B markets.",
-     "deep_dive": "",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPY2tTOUltQXk1VnN5a2ViellRZm1CWHdYZWdGcjF6c2k1MzdGNzAyUFNUbmdYM2hIakprWkVXdEpULWMyYThjMnlRdVJPZlVWenhoaUVCa2RaQmRUQ1hvSmlzVlFDSkE2emswR0NYaDE5NEdKa1hlMFI4dFJpOE9mSlREenZ0ZW1scmE4Z2xIMUtZNi12ZWNuYW5weEdzQW14NEdQY2U1WFJiZWpkVGstdVZMNjEtYmFzRFpQSkI1YlBhWjDSAcgBQVVfeXFMTXFMVk13SEM5R1gtSUlDNzVLUHhUMkZLVEJRYm02OFZuanhqbTV2QlJZbURreGoxYU50VklCSnFpVTJqeWJtanhpTlltV1Y4Yjd3bWgzdS1FOWR1OUdqeW1Pd0kwLTFSU1dBUTdMR1VvbW5tR3JBWmVuR2U5NkdsWks1SDMzTndtckFxM2xtZ1A0NFNjLUc4SHVDS0FiN2ZYVnZ6TzJqcXdsTmt6dDdvSGRNdVBlaXVHRllyS1NOQnkyWklSUk9MMmM?oc=5",
-     "source": "Mathrubhumi English",
-     "published": "2026-12-06T08:29:38+00:00"
     }
    ]
   },
@@ -176,47 +166,47 @@
    "id": "ai",
    "title": "AI",
    "kicker": "Artificial Intelligence",
-   "intro": "The frontier labs are finding zero-days in core mathematics while Google floods the board with Gemini 4 releases.",
+   "intro": "Frontier models are breaking crypto mathematics, rewriting coding harnesses, and forcing security migrations.",
    "stories": [
     {
      "id": "ae81766597",
-     "headline": "OpenAI and Anthropic Confirm Unreleased AI Models Found Internet Encryption Flaws",
-     "summary": "In a joint statement, OpenAI and Anthropic confirmed that unreleased models independently uncovered weaknesses in foundational internet cryptography. Both labs have set a concrete deadline to transition their own systems to NIST post-quantum standards by mid-2027.",
-     "why": "Crucial security intelligence for any founder building and scaling proprietary AI infrastructure.",
-     "deep_dive": "The vulnerabilities do not bypass existing NIST post-quantum standards, but target the underlying mathematical assumptions of legacy protocols discovered during unreleased model capability testing. This forces an accelerated timeline for system-wide cryptographic upgrades across the tech stack.",
+     "headline": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption",
+     "summary": "In an unprecedented joint statement, OpenAI and Anthropic revealed that researchers testing unreleased models discovered foundational mathematical weaknesses in internet cryptography. Both labs have established a strict deadline to transition their own systems to NIST post-quantum standards by mid-2027.",
+     "why": "Direct confirmation that frontier models are beginning to reason about core cryptographic primitives with enterprise security implications.",
+     "deep_dive": "The vulnerability lies in underlying mathematical assumptions rather than implementation bugs, affecting legacy protocols. While not an immediate runtime exploit vector, it underscores the need to accelerate post-quantum cryptographic roadmaps across all tech stacks.",
      "url": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
      "source": "The Decoder",
      "published": "2026-12-05T20:04:56+00:00"
     },
     {
      "id": "e4b510f532",
-     "headline": "The 'Bitter Lesson' Applies to the Software Running AI Agents",
-     "summary": "A new framework called Freehand gives language models a Bash shell and lets them manage their own memory. In tests against developer-built harnesses from top labs, the agent-managed approach won across all comparisons at roughly half the cost.",
-     "why": "Direct architectural insight for building more efficient, autonomous AI systems internally.",
-     "deep_dive": "By shifting from rigid, hardcoded developer pipelines to dynamic shell access and model-managed memory, smaller models achieve superior task execution. It proves that architectural freedom scales better than hand-crafted scaffolding.",
+     "headline": "The bitter lesson now applies to the software that runs AI agents",
+     "summary": "A new framework called Freehand gives language models a raw Bash shell and lets them manage their own memory. In head-to-head evaluations against top models from OpenAI, Anthropic, and Google, it outperformed developer-engineered harnesses across all 11 comparisons at roughly half the cost.",
+     "why": "Crucial architecture insight for building efficient, self-managed AI systems without bloated wrapper code.",
+     "deep_dive": "By treating agent memory and tool execution as a native environment loop rather than rigid state machines, smaller models achieve disproportionately higher reasoning scores. Letting the LLM directly manage its operational context bypasses fragile human-coded orchestration.",
      "url": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/",
      "source": "The Decoder",
      "published": "2026-12-05T20:00:14+00:00"
     },
     {
      "id": "747173fb54",
-     "headline": "AI Research Tool Trained on $18 Fake Mini-Internet Beats Massive Rivals",
-     "summary": "AI2 trained its DR Tulu 2 research agent in a simulated search environment that cost just $17.52 to build rather than using a commercial API. With only 4 billion parameters, the agent outperformed larger open rivals on nearly all tests.",
-     "why": "Shows how nimble engineering can slash the costs of training specialized research agents.",
-     "deep_dive": "The team constructed a localized, static search domain instead of querying live commercial endpoints, proving that targeted synthetic data environments can yield punching-above-weight performance for smaller parameter models.",
+     "headline": "A fake mini-internet built for under $20 can train AI research tools",
+     "summary": "AI2 trained its DR Tulu 2 research agent in a synthetic search environment built for just $17.52 instead of relying on expensive commercial search APIs. The resulting 4-billion-parameter model beat larger open alternatives on nine out of ten tests.",
+     "why": "A brilliant blueprint for building domain-specific, cost-effective training loops without paying the commercial API tax.",
+     "deep_dive": "The approach uses a constrained, simulated retrieval environment that forces the agent to master search strategy and synthesis locally. It proves that environment quality and task focus matter significantly more than raw scale for specialized research agents.",
      "url": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
      "source": "The Decoder",
      "published": "2026-12-06T09:47:05+00:00"
     },
     {
-     "id": "145723ac7c",
-     "headline": "Chinese AI Developers Target Google's Gemini 4 for Distillation",
-     "summary": "Chinese AI developers are increasingly turning to Google's new Gemini 4 Carbon and Neon models for distillation as OpenAI and Anthropic lock down safeguards on their latest proprietary releases.",
-     "why": "Highlights how shifting API policies and model access tiers shape the open and closed source pipelines in Asia.",
-     "deep_dive": "",
-     "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
+     "id": "1a3c072d28",
+     "headline": "AI models may be building Plato's vision of one shared factual world",
+     "summary": "Stanford researchers successfully transferred internal signals between 12 language models across eight different families without retraining. A straightforward mathematical transformation allowed one model to use another's lookup keys and access stored facts.",
+     "why": "Fascinating progress on underlying model representations that could eventually unify multi-model architectures.",
+     "deep_dive": "The research demonstrates that diverse transformer models converge on surprisingly isomorphic internal vector spaces for factual knowledge. Mapping these latent spaces directly opens the door to cross-model memory sharing without fine-tuning.",
+     "url": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/",
      "source": "The Decoder",
-     "published": "2026-12-05T16:07:52+00:00"
+     "published": "2026-12-06T11:10:17+00:00"
     }
    ]
   },
@@ -224,37 +214,37 @@
    "id": "markets",
    "title": "Business & Markets",
    "kicker": "Money",
-   "intro": "Global equities, exchange infrastructure updates, and macroeconomic indicators.",
+   "intro": "Wall Street prepares for 23-hour trading while tech valuations face macro headwinds.",
    "stories": [
     {
      "id": "f50f1afa84",
-     "headline": "Wall Street’s Biggest Stock Markets Introduce Round-the-Clock Trading",
-     "summary": "The New York Stock Exchange and the Nasdaq are enabling investors to trade 23 hours a day, five days a week, marking a historic shift in market access.",
-     "why": "Completely changes liquidity timing and execution windows for global macro positions.",
+     "headline": "Wall Street's biggest stock markets introduce round-the-clock trading",
+     "summary": "The New York Stock Exchange and Nasdaq are enabling investors to trade 23 hours a day, five days a week, marking a historic structural shift for global equities.",
+     "why": "Massively expands liquidity access and trading windows for international participants operating out of Asia.",
      "deep_dive": "",
      "url": "https://www.nytimes.com/2026/12/06/business/stock-market-iround-the-clock-trading.html",
      "source": "NYT Business",
      "published": "2026-12-06T10:00:55+00:00"
     },
     {
+     "id": "7f22b44c23",
+     "headline": "The market's favorite barometer is wrong, and tech stocks remain expensive",
+     "summary": "Analysis suggests near-term earnings forecasts are less relevant to tech stock valuations than at any point since 2000, leaving market multiples stretched despite strong performance.",
+     "why": "Important reality check on tech sector pricing and risk exposure in public equity portfolios.",
+     "deep_dive": "",
+     "url": "https://www.wsj.com/finance/stocks/the-markets-favorite-barometer-is-wrongand-stocks-are-still-too-expensive-5937e9c4?mod=rss_markets_main",
+     "source": "WSJ Markets",
+     "published": "2026-12-06T10:30:00+00:00"
+    },
+    {
      "id": "70bc21808c",
-     "headline": "Nasdaq Slides as Semiconductors Retreat Following Huang's China Comments",
-     "summary": "Tech stocks pulled back on the Nasdaq, with semiconductor shares sliding 2.59% following industry commentary regarding China markets.",
-     "why": "Direct read on tech sector sentiment and chip stock volatility.",
+     "headline": "Tech stocks slip as semiconductors retreat following China admissions",
+     "summary": "Nasdaq tech stocks declined with a sharp 2.59% slide in semiconductors following executive commentary regarding China market exposure and export controls.",
+     "why": "Direct correlation to broader US-China tech hardware sentiment and semiconductor supply chains.",
      "deep_dive": "",
      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeHlfbHowMGg4cDZGbzNNYWFzNTZuZU1sNlFXSEhSNFdRUEhCeF9nMThnamh6Q0NUWHhHTkpEeU5EWHNwbFpERmwxaGtRQkZjdk9mQ3liWkJhX0pYaDhCZGdHVWV4UDZncEJqcUp2T3lkQVhrQXpvMmxBX0U3MW1pdU9pRVdkeDdaNGJ6Z3F6MVRqLVBIYXlxbS16bEVjOUFXN3ZIYmhTWVdkT001cUFVclhYVFBWNzU1NllqQmRrT1JsR2lVUGUtaFltV0IyLUhfYkk4Rg?oc=5",
      "source": "BBN Times",
      "published": "2026-12-05T07:52:55+00:00"
-    },
-    {
-     "id": "ed6cf3c5a4",
-     "headline": "Bitcoin Moves to $41,399 Amid Broader Crypto Cool-Down",
-     "summary": "Cryptocurrency markets faced downward pressure, with Bitcoin retracing to lower levels amid broader risk-off moves.",
-     "why": "Portfolio price action tracking for crypto holdings.",
-     "deep_dive": "",
-     "url": "https://www.channelnewsasia.com/business/bitcoin-down-138-41399-6606826",
-     "source": "CNA Business",
-     "published": "2026-12-05T13:15:01+00:00"
     }
    ]
   },
@@ -262,33 +252,33 @@
    "id": "sports",
    "title": "Sport",
    "kicker": "Sport",
-   "intro": "Formula 1 season finale in Abu Dhabi and NHL updates from Vancouver.",
+   "intro": "Formula 1 locks down Abu Dhabi long term, and the Canucks look for answers on ice.",
    "stories": [
     {
-     "id": "ed6047c02e",
-     "headline": "Abu Dhabi Grand Prix Extends Formula 1 Deal Through 2040",
-     "summary": "Formula 1 has secured a massive long-term contract extension ensuring the Abu Dhabi Grand Prix remains on the calendar through 2040 as the season concludes.",
-     "why": "Secures the long-term anchor for the final weekend of the F1 calendar.",
+     "id": "9982baf68d",
+     "headline": "Formula 1 extends Abu Dhabi Grand Prix contract through 2040",
+     "summary": "Formula 1 has announced a major long-term contract extension ensuring the Yas Marina Circuit will host the season finale through 2040.",
+     "why": "Secures the long-term anchor venue for the traditional end-of-season F1 showdown.",
      "deep_dive": "",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTGdZWnU5SWY4MkdSQmdUTWJQR1VldUVrbzlSQndWbzk1VWtadjl4d0Z3U2dJeThnN2pLVHFMVFpmWUhrME9JTnBjRXlIQnkwYlNYUWlDcG95QWRsbUJocVczQ1p6aWdFdXg0RHZFM2VFWEQ1ZUZFOS1FUmR5VUN1TVZUME45YWlFNTZqVndEWEpEbHlEMkNR?oc=5",
-     "source": "Grandprix.com",
-     "published": "2026-12-06T11:22:00+00:00"
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLUpIdXlaMHpLbGVzSl94Z2Y5V2o5ZUJCQTg5dGlDaVRyNG5UQWJPY1lGRlhIaWUybmpYa0JjU3JaX0dXZllZQnJmSURFRmoxQUY4YXUydGNkN0p6bWZFT3UwcmE5eVlBclhENzBJR1FjOEIwYUgtZHhubmZCUlRLd3kyWVJCODFQdVpFbGNNRllteXFr?oc=5",
+     "source": "AutoRacing1.com",
+     "published": "2026-12-06T13:21:44+00:00"
     },
     {
-     "id": "d48c93bb4a",
-     "headline": "Stars Defeat Canucks 5-2 as Vancouver's Skid Continues",
-     "summary": "The Dallas Stars topped the Vancouver Canucks 5-2 behind strong multi-point games from Roope Rantanen and Wyatt Johnston.",
-     "why": "Another rough night for the long-suffering Canucks faithful.",
+     "id": "7f9aeebb33",
+     "headline": "Canucks' winless skid continues after another slow start",
+     "summary": "Vancouver's winless slide extended following a 5-2 defeat to the Dallas Stars, with coach and player post-game reactions pointing heavily to persistent first-period sluggishness.",
+     "why": "Another tough morning read for a long-suffering Canucks supporter tracking the team's mid-season slump.",
      "deep_dive": "",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPX3pYY0xTVTVKM0xSUE1xZ2IwS25wekxmX3pHbWpseDBzWXlzdlQ2V1dweHNtQTd5NVNOVkpEUU9pOTFEZ2lsa0l4Wld5ckdoeDNtbUxESVYwbm1wUUJQS2ZiR0NLWFhVVkhicHNDZXJNbkRpRnFEdmZvaXhQSEtyMkdpbExRZ29HX1E?oc=5",
-     "source": "NHL.com",
-     "published": "2026-12-06T09:07:47+00:00"
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZFlGektkT253U3MwSS11ZTdWYWJEZlZ3VDlYbUhkWW9ZQXVuWGJqUFB0eXFYeG42M2JJM1hjX2xUYkFJMmp6WDU4WGlsZ3V3TGZNS2dKcmZDeEtDaThTdjRjQm0xdEs3a0RDb0QtM0dtbTNxaGhhWERaMFJmWjhQMTBJZVE1X2Q3X0RYVDhJRy1VZmszWEZoTmt3UE1qT0FBQ19fOVo1bm5aUQ?oc=5",
+     "source": "Sportsnet.ca",
+     "published": "2026-12-06T13:08:00+00:00"
     },
     {
      "id": "a1e1b28622",
-     "headline": "BYD Teams Up with FIA in Shanghai as F1 Entry Rumors Swirl",
-     "summary": "BYD has partnered with Formula 1 governing body the FIA in Shanghai amid ongoing speculation regarding potential automotive brand entries into the sport.",
-     "why": "Bridges your EV business interests with premier motorsport partnerships.",
+     "headline": "BYD teams up with FIA in Shanghai as F1 entry rumors swirl",
+     "summary": "BYD has partnered with Formula 1's governing body the FIA at an event in Shanghai amidst ongoing industry speculation regarding a future manufacturer entry into the sport.",
+     "why": "Fascinating convergence of EV industry giants and premier motorsport sanctioning bodies.",
      "deep_dive": "",
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTG1fSzhPc1JNekM5T0pURTFLbXc4VjZRdEhicFAzd01jM09qWXpBNUJRX0pfLUVjUkVlRkJ0Njh1LWJBbDFmZWtoaHEta1VwMW5nWmE4WnRLQ0xZMlNGYVI4X2Z4TWV2Tkt5eHM2MEdQNlM1VFpjTEV0a1VlZmdTUERkQjQtbmNVOGV3RXVKdkFrdXd5Rk9mU1NhcV9qZVhVR0FoZUpCTHVWeFM2N1BtaEFaOGExVlJTYW1NZUgtcWY?oc=5",
      "source": "CarNewsChina.com",
@@ -300,37 +290,27 @@
    "id": "fitness",
    "title": "Run & Train",
    "kicker": "Fitness",
-   "intro": "Running shoe tech updates and strength training research.",
+   "intro": "Performance footwear tech scales from elite runners to global commercial product lines.",
    "stories": [
     {
      "id": "4fa679f665",
-     "headline": "On Transforms LightSpray Technology into Scalable Global Business",
-     "summary": "On is scaling its automated LightSpray upper technology from elite racing prototypes into a commercial global manufacturing platform.",
-     "why": "Fascinating manufacturing and material science innovation in high-performance running footwear.",
+     "headline": "On transforms LightSpray technology from elite running shoes into scalable global business",
+     "summary": "On is aggressively scaling its automated LightSpray upper manufacturing technology from limited elite race editions into a full-scale commercial footwear business.",
+     "why": "A masterclass in advanced manufacturing automation applied to high-performance running gear.",
      "deep_dive": "",
      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB1dDJXZzduYVJfLTFPVVBmcG5VWC1pQUV4amUyVHpIQTBUbmtVRjU2czhMc1FlRExDcjdPOENjdlBCcUxaeWEwOTJRZEVPV3VZUFpF?oc=5",
      "source": "36Kr",
      "published": "2026-12-05T12:55:10+00:00"
     },
     {
-     "id": "d6f86771e8",
-     "headline": "Strength Training 90 Minutes a Week Linked to Sharply Lower Death Risk",
-     "summary": "A massive 147,000-person study highlights that committing to 90 minutes of strength training weekly is linked to significantly reduced mortality risk.",
-     "why": "Solid scientific validation for keeping up heavy lifting routines.",
+     "id": "ee1e77b176",
+     "headline": "PUMA reinvents carbon-plated shoes for hybrid fitness racing",
+     "summary": "PUMA is pivoting its marathon and carbon-plate footwear technology specifically to adapt to the unique multi-modal demands of HYROX fitness racing.",
+     "why": "Shows how running shoe tech innovations are branching rapidly into adjacent functional fitness markets.",
      "deep_dive": "",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWmplbkxKSTdoeHVDaFZjUkdKbFJwa201RXF3ZVhHbDIyY3VWU3Ywb0FualdnWk1hVHUtR1J3akkwX0hCR0FXX1lkMXdvTVZOTlNwYW0yZTdGYkdpaHB6SzhxYUZxMFl1N0lGT2otM0xEbThReGpKRFEwdWgtSWpLQ3FQaGR3bGxVSVd1TkJtTWxENUdrcm9sRFRZWWVuM2hDSWRRRmoxSlM?oc=5",
-     "source": "Trend Hunter",
-     "published": "2026-12-05T09:44:30+00:00"
-    },
-    {
-     "id": "cd76e8cb9f",
-     "headline": "361° Mega3 Pro Reviewed in Latest Performance Rundown",
-     "summary": "Reviewers put the latest 361° Mega3 Pro through its paces, analyzing foam responsiveness and distance capabilities.",
-     "why": "Keeps tabs on top-tier releases from leading Chinese running shoe brands.",
-     "deep_dive": "",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1JcjdRYk5PSFViaGFqNGh2QW1TVk9KcnJQTHJIQ0N5RnVBZTRkajl0eUNYSk9CXzY5MjdSNGJSRWtHdmtfSU4wT2syT3pXRGhFcGZvV1RnVDU5NWFnd2pJRXNrWl9fbnl3dDk1Z3FtOA?oc=5",
-     "source": "Believe in the Run",
-     "published": "2026-12-05T17:10:32+00:00"
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUHpwbC1oUkdUX0MyOTg0VE1YNlRyZDFZaEpaUHNuTG9DQ0ZkTFhEVFJGaXdzYnVmQVhfZFBoUFB3aDRPUzQzSXZxVHJzWWpPNGZ5V2dnUFpJTjJRdVczVnpWOXdLMzEyOGxoOFU0bjRBVDJ6WUZ2amVtX2RtZF9PX2o3aEt2aXc4b3VhUkluU1ZkbnBDay12QlRLUVA5YW0zVk95cDJn?oc=5",
+     "source": "Triatlón Noticias",
+     "published": "2026-12-06T10:23:02+00:00"
     }
    ]
   },
@@ -338,13 +318,13 @@
    "id": "offduty",
    "title": "Off Duty",
    "kicker": "Films, Games & Travel",
-   "intro": "Marvel cinematic universe rollouts and sci-fi franchise updates.",
+   "intro": "Marvel's multi-verse rollout hits Seoul as Avengers Doomsday global marketing heats up.",
    "stories": [
     {
      "id": "2a7e001e09",
-     "headline": "Chris Hemsworth and Chris Evans Arrive in South Korea to Kick Off 'Avengers: Doomsday' Tour",
-     "summary": "Hollywood stars Chris Hemsworth and Chris Evans touched down in South Korea to launch the global promotional tour for the upcoming Marvel blockbuster.",
-     "why": "Kicks off the heavyweight press tour for the next major Marvel installment.",
+     "headline": "Chris Hemsworth and Chris Evans arrive in South Korea for Avengers: Doomsday global tour",
+     "summary": "Hollywood stars Chris Hemsworth and Chris Evans touched down in South Korea to kick off the high-profile global promotional tour for Marvel's upcoming blockbuster 'Avengers: Doomsday'.",
+     "why": "Big-screen sci-fi marketing in full swing ahead of the franchise's massive theatrical release.",
      "deep_dive": "",
      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNal91SGxwV0hOV3YxY0p5SG9HQU1DZE9pTEIwZEhGY1ppYVVBcHlrYTZPVENjUFdvVEs1Rl9nRWdfcGpsX3E5OXRZdFJuby1mS2JGb1pjbXN5QVpuX0JydWVqTENaRnUzX3ZJREU4RGdRV3RkUDh3VzdlZksyMklYWWE4eVhzSE9qZ2g0R09Cb3JaZy1FMU9Bb0JhWXd5SXRHWURXZF9SeW42ajh4RVJDVVg2bkdfR281SVhpS0NfUGFGQUkyZzlLd3FudHJnX2VoLXBFTE91RElaZ2gx?oc=5",
      "source": "Google News",
@@ -352,23 +332,13 @@
     },
     {
      "id": "4913e2ade2",
-     "headline": "'Dune: Part Three' Director Weighed Delay to Dodge 'Avengers: Doomsday'",
-     "summary": "The director of 'Dune: Part Three' considered shifting release schedules to avoid a box office clash with 'Avengers: Doomsday' before an IMAX distribution deal locked the timeline in place.",
-     "why": "Major sci-fi franchise scheduling battle shaping up for the box office.",
+     "headline": "Dune: Part Three director considered delay to dodge Avengers: Doomsday clash",
+     "summary": "The director of 'Dune: Part Three' evaluated delaying the sci-fi epic to avoid a box office collision with 'Avengers: Doomsday', before an unmovable IMAX distribution deal locked the schedule in place.",
+     "why": "Essential clash of titans for sci-fi and IMAX cinema enthusiasts.",
      "deep_dive": "",
      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9CZmZnT1lIcUlfVmtidURxTVVjazBBaldoQnE5aDROZ2F0a0dGejlJZ1pOSUJhRWJoTUJrZDNIRjhiM1AzS3gxVlRwdnhhRlBK?oc=5",
      "source": "玩具人 TOY PEOPLE",
      "published": "2026-12-06T02:06:06+00:00"
-    },
-    {
-     "id": "7173de8114",
-     "headline": "Marvel Reveals Wildest 'Endgame' Callback Involving Shang-Chi and Thor",
-     "summary": "New details reveal deep continuity callbacks tying back to online gaming scenes from past Avengers milestones.",
-     "why": "Easter egg trivia for following the MCU lore closely.",
-     "deep_dive": "",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9MN0R6Smp1RjFmTjNCSFR2WFYzZzBoeG5lWnRnRDViYkZ6NWEzZ1dZUHRXelJTS2x6UE9VdHN0VWl0Tm5mcjhqV19MODNxcnp0?oc=5",
-     "source": "玩具人 TOY PEOPLE",
-     "published": "2026-12-05T21:05:12+00:00"
     }
    ]
   }
@@ -378,7 +348,7 @@
  "edition_name": "The Morning Edition",
  "tagline": "Nick's daily read: EV, diamonds, business, food, AI, sport",
  "goatcounter": "",
- "generated_label": "6 Dec 20:47 +07",
+ "generated_label": "6 Dec 20:51 +07",
  "data": {
   "sports": [],
   "weather": [
@@ -410,13 +380,13 @@
   "crypto": [
    {
     "label": "BTC",
-    "price": 45909,
-    "change": 8.48
+    "price": 45787,
+    "change": 8.64
    },
    {
     "label": "ETH",
-    "price": 1414.47,
-    "change": 8.76
+    "price": 1410.83,
+    "change": 9.11
    }
   ],
   "fx": [
@@ -583,8 +553,7 @@
    "data:Premier League": "https://www.thesportsdb.com/api/v1/json/3/eventspastleague.php: HTTP 403",
    "data:Champions League": "https://www.thesportsdb.com/api/v1/json/3/eventspastleague.php: HTTP 403",
    "data:NBA": "https://www.thesportsdb.com/api/v1/json/3/eventspastleague.php: HTTP 403",
-   "data:NHL": "https://www.thesportsdb.com/api/v1/json/3/eventspastleague.php: HTTP 403",
-   "telegram": "TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID not set"
+   "data:NHL": "https://www.thesportsdb.com/api/v1/json/3/eventspastleague.php: HTTP 403"
   }
  },
  "stats": {
