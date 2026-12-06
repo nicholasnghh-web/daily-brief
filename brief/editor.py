@@ -1,8 +1,9 @@
 """The editor: turns ranked candidates into the day's edition.
 
-Primary path: one Claude call returning structured JSON (picks, summaries, takes, Telegram bullets).
-Fallback path (no API key, API error, bad output): a plain headline edition built from the scores,
-so a morning never goes missing.
+One LLM call returns structured JSON (picks, summaries, takes, Telegram bullets). Provider order:
+  1. Google Gemini (free tier) if GEMINI_API_KEY is set: the default, costs nothing at one call a day
+  2. Claude if ANTHROPIC_API_KEY is set
+  3. otherwise a plain headline edition built from the scores, so a morning never goes missing.
 """
 from __future__ import annotations
 
@@ -15,6 +16,8 @@ from brief.models import Item
 log = logging.getLogger(__name__)
 
 MODEL = os.environ.get("BRIEF_MODEL", "claude-opus-5-5")
+GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 EFFORT = os.environ.get("BRIEF_EFFORT", "medium")
 
 READER = """The reader is Nick: a founder based in Phnom Penh, often in Singapore. He is a partner in Charge+ \
@@ -132,6 +135,46 @@ def call_claude(prompt: str, client=None) -> dict:
     return json.loads(text)
 
 
+def gemini_schema(node: dict) -> dict:
+    """Gemini's responseSchema is an OpenAPI subset: upper-case types, no additionalProperties."""
+    out = {k: v for k, v in node.items() if k != "additionalProperties"}
+    out["type"] = node["type"].upper()
+    if "properties" in node:
+        out["properties"] = {k: gemini_schema(v) for k, v in node["properties"].items()}
+        out["propertyOrdering"] = list(node["properties"])
+    if "items" in node:
+        out["items"] = gemini_schema(node["items"])
+    return out
+
+
+def call_gemini(prompt: str, api_key: str, post=None) -> dict:
+    import requests
+
+    post = post or requests.post
+    r = post(GEMINI_URL.format(model=GEMINI_MODEL), timeout=180,
+             headers={"x-goog-api-key": api_key, "Content-Type": "application/json"},
+             json={
+                 "systemInstruction": {"parts": [{"text": SYSTEM}]},
+                 "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+                 "generationConfig": {"responseMimeType": "application/json",
+                                      "responseSchema": gemini_schema(SCHEMA), "temperature": 0.4,
+                                      "maxOutputTokens": 32000},
+             })
+    if r.status_code != 200:
+        # Report status and Google's message only; never the key.
+        try:
+            msg = r.json().get("error", {}).get("message", "")[:200]
+        except ValueError:
+            msg = ""
+        raise RuntimeError(f"Gemini HTTP {r.status_code}: {msg}")
+    data = r.json()
+    cand = (data.get("candidates") or [{}])[0]
+    if cand.get("finishReason") not in (None, "STOP"):
+        raise RuntimeError(f"Gemini stopped early: {cand.get('finishReason')}")
+    text = "".join(p.get("text", "") for p in cand.get("content", {}).get("parts", []))
+    return json.loads(text)
+
+
 def assemble(raw: dict, candidates: dict[str, list[Item]], sections: list[dict]) -> dict:
     """Attach URLs/sources to Claude's picks by id, dropping any id that isn't a real candidate."""
     by_id = {it.id: it for items in candidates.values() for it in items}
@@ -189,13 +232,20 @@ def fallback(candidates: dict[str, list[Item]], sections: list[dict], per_sectio
 
 
 def edit(candidates: dict[str, list[Item]], sections: list[dict], data: dict, date_label: str,
-         health, client=None) -> dict:
-    if not os.environ.get("ANTHROPIC_API_KEY") and client is None:
-        health.fail("editor", "no ANTHROPIC_API_KEY set: headline-only edition")
+         health, client=None, gemini_post=None) -> dict:
+    gemini_key = os.environ.get("GEMINI_API_KEY")
+    use_claude = client is not None or (not gemini_key and os.environ.get("ANTHROPIC_API_KEY"))
+    if not gemini_key and not use_claude:
+        health.fail("editor", "no GEMINI_API_KEY set: headline-only edition")
         return fallback(candidates, sections)
     try:
-        raw = call_claude(build_prompt(candidates, sections, data, date_label), client=client)
+        prompt = build_prompt(candidates, sections, data, date_label)
+        if use_claude:
+            raw, provider = call_claude(prompt, client=client), "claude"
+        else:
+            raw, provider = call_gemini(prompt, gemini_key, post=gemini_post), "gemini"
         edition = assemble(raw, candidates, sections)
+        edition["mode"] = provider
         if not edition["sections"]:
             raise ValueError("editor returned no usable stories")
         health.success("editor")

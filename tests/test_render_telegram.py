@@ -38,7 +38,7 @@ def test_build_site(tmp_path):
     html = idx.read_text()
     assert "EV imports &lt;surge&gt;" in html            # escaped
     assert "<script>alert(1)</script>" not in html        # no injection
-    assert "Claude&#39;s take" in html or "Claude's take" in html
+    assert "The take" in html and "Curated by Claude" in html
     assert "Vancouver Canucks" in html and "USD/KHR" in html
     assert (tmp_path / "site" / "d" / "2026-12-06.html").exists()
     assert "2026-12-06" in (tmp_path / "site" / "archive.html").read_text()

@@ -130,3 +130,53 @@ def test_schema_is_strict():
         if node.get("type") == "array":
             walk(node["items"])
     walk(editor.SCHEMA)
+
+
+class GeminiResp:
+    def __init__(self, status=200, body=None):
+        self.status_code = status
+        self._body = body or {}
+
+    def json(self):
+        return self._body
+
+
+def gemini_ok(payload_dict, finish="STOP"):
+    return GeminiResp(200, {"candidates": [{"finishReason": finish,
+                                             "content": {"parts": [{"text": json.dumps(payload_dict)}]}}]})
+
+
+def test_gemini_is_default_when_key_set(candidates, monkeypatch):
+    monkeypatch.setenv("GEMINI_API_KEY", "GKEY")
+    monkeypatch.setenv("ANTHROPIC_API_KEY", "AKEY")  # Gemini still wins
+    seen = {}
+
+    def post(url, timeout, headers, json):
+        seen.update(url=url, headers=headers, body=json)
+        return gemini_ok(payload(candidates))
+
+    h = Health()
+    ed = editor.edit(candidates, SECTIONS, {}, "Mon", h, gemini_post=post)
+    assert ed["mode"] == "gemini" and ed["cover"]["url"] == "https://a"
+    assert "gemini-2.5-flash" in seen["url"] and seen["headers"]["x-goog-api-key"] == "GKEY"
+    schema = seen["body"]["generationConfig"]["responseSchema"]
+    assert schema["type"] == "OBJECT" and "additionalProperties" not in json.dumps(schema)
+
+
+@pytest.mark.parametrize("resp", [
+    GeminiResp(429, {"error": {"message": "quota exceeded"}}),
+    GeminiResp(200, {"candidates": [{"finishReason": "SAFETY", "content": {"parts": []}}]}),
+    GeminiResp(200, {"candidates": [{"finishReason": "STOP", "content": {"parts": [{"text": "not json"}]}}]}),
+])
+def test_gemini_failures_fall_back(candidates, monkeypatch, resp):
+    monkeypatch.setenv("GEMINI_API_KEY", "GKEY")
+    h = Health()
+    ed = editor.edit(candidates, SECTIONS, {}, "Mon", h, gemini_post=lambda *a, **k: resp)
+    assert ed["mode"] == "fallback" and "editor" in h.failed
+    assert "GKEY" not in h.failed["editor"]
+
+
+def test_gemini_schema_conversion():
+    g = editor.gemini_schema(editor.SCHEMA)
+    assert g["properties"]["sections"]["items"]["properties"]["stories"]["type"] == "ARRAY"
+    assert g["propertyOrdering"][0] == "cover"

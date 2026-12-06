@@ -47,7 +47,7 @@
   </div>
   {% if ed.take %}
   <aside class="take">
-    <h3>Claude's take</h3>
+    <h3>The take</h3>
     <p>{{ ed.take }}</p>
   </aside>
   {% endif %}
@@ -108,7 +108,7 @@
 <footer>
   <strong>Recent editions</strong>
   <ul>{% for a in archive %}<li><a href="{{ prefix }}d/{{ a.date }}.html">{{ a.label }}</a></li>{% endfor %}</ul>
-  <div>Curated by Claude from {{ ed.stats.candidates }} stories across {{ ed.stats.sources_ok }} sources · generated {{ ed.generated_label }}{% if ed.mode == "fallback" %} · headline-only edition (editor unavailable){% endif %}</div>
+  <div>Curated by {{ "Gemini" if ed.mode == "gemini" else "Claude" if ed.mode == "claude" else "the scorer" }} from {{ ed.stats.candidates }} stories across {{ ed.stats.sources_ok }} sources · generated {{ ed.generated_label }}{% if ed.mode == "fallback" %} · headline-only edition (editor unavailable){% endif %}</div>
   {% if ed.health.failed %}<div class="health">Sources unavailable today: {{ ed.health.failed|length }}</div>{% endif %}
 </footer>
 {% endblock %}

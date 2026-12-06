@@ -90,5 +90,5 @@ def cfg():
 
 @pytest.fixture(autouse=True)
 def no_secrets(monkeypatch):
-    for k in ("ANTHROPIC_API_KEY", "TELEGRAM_BOT_TOKEN", "TELEGRAM_CHAT_ID", "SITE_URL"):
+    for k in ("ANTHROPIC_API_KEY", "GEMINI_API_KEY", "TELEGRAM_BOT_TOKEN", "TELEGRAM_CHAT_ID", "SITE_URL"):
         monkeypatch.delenv(k, raising=False)

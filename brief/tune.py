@@ -15,7 +15,7 @@ from pathlib import Path
 
 from brief import telegram
 from brief.config import ROOT, load
-from brief.editor import MODEL, READER
+from brief.editor import GEMINI_MODEL, GEMINI_URL, MODEL, READER
 
 log = logging.getLogger("brief.tune")
 
@@ -50,15 +50,26 @@ def month_stats(archive_dir: Path, now: datetime, days: int = 31) -> dict:
     }
 
 
-def suggestions(stats: dict, cfg_text: str, client=None) -> str:
-    import anthropic
-
-    client = client or anthropic.Anthropic()
+def suggestions(stats: dict, cfg_text: str, client=None, post=None) -> str:
     prompt = (f"{READER}\n\nYou edit Nick's daily news brief. Here is last month's data:\n{json.dumps(stats)}\n\n"
               f"Current config (config/interests.yaml):\n{cfg_text[:12000]}\n\n"
               "Give at most 5 concrete tune-up suggestions as short lines starting with '- ': which sources to "
               "drop or replace (chronic failures), sections that are thin or bloated, keywords or searches to add. "
               "Plain text, no preamble, no em dashes.")
+    gemini_key = os.environ.get("GEMINI_API_KEY")
+    if gemini_key and client is None:
+        import requests
+
+        r = (post or requests.post)(GEMINI_URL.format(model=GEMINI_MODEL), timeout=120,
+                                    headers={"x-goog-api-key": gemini_key},
+                                    json={"contents": [{"role": "user", "parts": [{"text": prompt}]}]})
+        if r.status_code != 200:
+            raise RuntimeError(f"Gemini HTTP {r.status_code}")
+        parts = (r.json().get("candidates") or [{}])[0].get("content", {}).get("parts", [])
+        return "".join(p.get("text", "") for p in parts).strip()
+    import anthropic
+
+    client = client or anthropic.Anthropic()
     msg = client.messages.create(model=MODEL, max_tokens=4000, output_config={"effort": "low"},
                                  messages=[{"role": "user", "content": prompt}])
     return next((b.text for b in msg.content if b.type == "text"), "").strip()
@@ -83,7 +94,7 @@ def main() -> int:
     now = datetime.now(timezone.utc)
     stats = month_stats(ROOT / "archive", now)
     ideas = ""
-    if os.environ.get("ANTHROPIC_API_KEY"):
+    if os.environ.get("GEMINI_API_KEY") or os.environ.get("ANTHROPIC_API_KEY"):
         try:
             load()  # validate config before quoting it
             ideas = suggestions(stats, (ROOT / "config" / "interests.yaml").read_text(encoding="utf-8"))
