@@ -122,19 +122,26 @@ sections:
       - {type: gnews, q: "Anthropic OR OpenAI OR Google Gemini new model", weight: 1.2}
 
   - id: markets
-    title: "Markets & Money"
-    kicker: "Markets"
+    title: "Business & Markets"
+    kicker: "Money"
     max_age_hours: 30
-    max_candidates: 20
+    max_candidates: 30
     keywords:
-      high: ["bitcoin", "ether", "ethereum", "crypto", "fed", "stocks", "nasdaq", "s&p", "hang seng", "china stocks", "oil"]
-      normal: ["earnings", "rate", "inflation", "dollar", "yuan", "tech stocks", "alibaba", "tencent", "nvidia", "tesla"]
+      high: ["stocks", "wall street", "s&p", "nasdaq", "dow", "earnings", "fed", "federal reserve", "economy",
+             "hang seng", "china stocks", "merger", "acquisition", "ipo", "tariff", "interest rate"]
+      normal: ["oil", "inflation", "dollar", "yuan", "bond", "jobs", "gdp", "alibaba", "tencent", "nvidia", "apple",
+               "tesla", "bank", "deal", "layoffs", "singapore", "asia", "bitcoin", "ethereum"]
     sources:
-      - {type: rss, name: "CNBC Markets", url: "https://www.cnbc.com/id/20910258/device/rss/rss.html", weight: 1.2}
-      - {type: rss, name: "CNBC Top News", url: "https://www.cnbc.com/id/100003114/device/rss/rss.html", weight: 1.0}
+      - {type: rss, name: "WSJ Business", url: "https://feeds.content.dowjones.io/public/rss/WSJcomUSBusiness", weight: 1.4}
+      - {type: rss, name: "WSJ Markets", url: "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain", weight: 1.4}
+      - {type: rss, name: "NYT Business", url: "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml", weight: 1.3}
+      - {type: rss, name: "CNBC Business", url: "https://www.cnbc.com/id/10001147/device/rss/rss.html", weight: 1.3}
+      - {type: rss, name: "CNBC Markets", url: "https://www.cnbc.com/id/20910258/device/rss/rss.html", weight: 1.3}
+      - {type: rss, name: "CNA Business", url: "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6936", weight: 1.3}
+      - {type: gnews, q: "site:wsj.com business OR markets", weight: 1.2}
       - {type: gnews, q: "Wall Street stocks today", weight: 1.1}
       - {type: gnews, q: "China stocks OR Hang Seng today", weight: 1.2}
-      - {type: gnews, q: "bitcoin OR ethereum price", weight: 1.2}
+      - {type: gnews, q: "Asia markets economy", weight: 1.0}
 
   - id: sports
     title: "Sport"
@@ -196,6 +203,11 @@ data:
     "^IXIC": "Nasdaq"
     "^HSI": "Hang Seng"
     "BZ=F": "Brent"
+  headlines:                  # top headlines panel, straight from each outlet
+    - {name: "Wall Street Journal", url: "https://feeds.content.dowjones.io/public/rss/WSJcomUSBusiness"}
+    - {name: "New York Times", url: "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"}
+    - {name: "CNBC", url: "https://www.cnbc.com/id/100003114/device/rss/rss.html"}
+    - {name: "CNA", url: "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6936"}
   podcasts:
     - {name: "The Journal (WSJ)", url: "https://video-api.wsj.com/podcast/rss/wsj/the-journal"}
     - {name: "Business Daily (BBC)", url: "https://podcasts.files.bbci.co.uk/p002vsxs.rss"}

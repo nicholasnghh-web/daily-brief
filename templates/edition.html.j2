@@ -70,6 +70,18 @@
     {% endfor %}
   </div>
 
+  {% if s.id == "markets" and ed.data.headlines %}
+  <h3 class="hl-title">Headlines</h3>
+  <div class="headlines">
+    {% for o in ed.data.headlines %}
+    <div class="hl">
+      <b>{{ o.outlet }}</b>
+      <ol>{% for h in o["items"] %}<li><a href="{{ h.url }}" target="_blank" rel="noopener">{{ h.title }}</a></li>{% endfor %}</ol>
+    </div>
+    {% endfor %}
+  </div>
+  {% endif %}
+
   {% if s.id == "markets" and ed.data.podcasts %}
   <div class="pods">
     {% for p in ed.data.podcasts %}

@@ -73,6 +73,16 @@ def indices(symbols: dict[str, str]) -> list[dict]:
     return out
 
 
+def headlines(feed: dict, n: int = 5) -> dict:
+    """Top n headlines from one outlet, in the outlet's own order."""
+    parsed = feedparser.parse(http.fetch(feed["url"]).content)
+    items = [{"title": clean(e.get("title", ""), 180), "url": e.get("link", "")}
+             for e in parsed.entries if e.get("title") and e.get("link")][:n]
+    if not items:
+        raise http.FetchError(f"headlines {feed['name']}: empty feed")
+    return {"outlet": feed["name"], "items": items}
+
+
 def podcasts(feeds: list[dict]) -> list[dict]:
     out = []
     for f in feeds:
@@ -201,6 +211,13 @@ def collect_data(cfg: dict, health, now: datetime | None = None) -> dict:
         except Exception as e:  # noqa: BLE001 - one bad panel must not kill the brief
             out[key] = []
             health.fail(f"data:{key}", e)
+    out["headlines"] = []
+    for feed in dc.get("headlines", []):
+        try:
+            out["headlines"].append(headlines(feed))
+            health.success(f"headlines:{feed['name']}")
+        except Exception as e:  # noqa: BLE001
+            health.fail(f"headlines:{feed['name']}", e)
     sp = dc.get("sports", {})
     fav = sp.get("favourite_team")
     if fav:

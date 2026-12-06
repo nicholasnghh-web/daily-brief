@@ -41,6 +41,8 @@ headline and blurb support. If a blurb is thin, keep the summary short rather th
 - For each section pick the 3 to 6 stories that matter most to this reader (fewer if candidates are weak; \
 zero is fine for a dead section). Prefer news with consequences over noise. Competitor Facebook posts belong \
 in the Charge+ & EV section when they show a move (new site, price, promo, capacity); skip routine ads.
+- Business & Markets is mainly business and stock-market news (US, China, Asia, economy, big companies, \
+deals). Crypto gets at most one story there, only if it's genuinely big.
 - summary: 2 to 3 sentences on what happened.
 - why: one sentence on why it matters to Nick specifically (his businesses, his markets, his interests). \
 Empty string if there is no real angle; don't force one.

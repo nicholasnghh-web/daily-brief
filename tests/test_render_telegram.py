@@ -12,7 +12,10 @@ def edition(date="2026-12-07", **over):
         "cover": {"headline": "EV imports <surge>", "dek": "Big jump", "url": "https://a", "source": "KT", "section": "ev"},
         "take": "Watch imports & prices.", "telegram": ["EV imports up 40%", "BTC <100k>"],
         "canucks": "Lost again.", "markets_line": "Quiet.",
-        "sections": [{"id": "sports", "title": "Sport", "kicker": "Sport", "intro": "Busy.",
+        "sections": [{"id": "markets", "title": "Business & Markets", "kicker": "Money", "intro": "",
+                      "stories": [{"id": "m", "headline": "Stocks rally", "summary": "", "why": "", "deep_dive": "",
+                                   "url": "https://m", "source": "CNBC", "published": None}]},
+                     {"id": "sports", "title": "Sport", "kicker": "Sport", "intro": "Busy.",
                       "stories": [{"id": "1", "headline": "<script>alert(1)</script>", "summary": "s", "why": "w",
                                    "deep_dive": "d", "url": "https://s", "source": "ESPN",
                                    "published": "2026-12-06T20:00:00+00:00"}]}],
@@ -20,6 +23,7 @@ def edition(date="2026-12-07", **over):
                  "crypto": [{"label": "BTC", "price": 97123.4, "change": -1.2}], "indices": [],
                  "fx": [{"label": "USD/KHR", "price": 4015.5}, {"label": "USD/SGD", "price": 1.3412},
                         {"label": "SGD/USD", "price": 0.7456}],
+                 "headlines": [{"outlet": "Wall Street Journal", "items": [{"title": "Fed holds rates", "url": "https://w"}]}],
                  "podcasts": [], "sports": [], "team": {"name": "Vancouver Canucks", "record": "10-14-3", "form": "WL",
                                                         "last": None, "last_result": "", "next": None}},
         "health": {"ok": 40, "failed": {"Rapaport": "HTTP 403"}}, "stats": {"candidates": 120, "sources_ok": 40},
@@ -40,6 +44,7 @@ def test_build_site(tmp_path):
     assert "<script>alert(1)</script>" not in html        # no injection
     assert "The take" in html and "Curated by Claude" in html
     assert "Vancouver Canucks" in html and "USD/KHR" in html
+    assert "Wall Street Journal" in html and "Fed holds rates" in html
     assert (tmp_path / "site" / "d" / "2026-12-06.html").exists()
     assert "2026-12-06" in (tmp_path / "site" / "archive.html").read_text()
 

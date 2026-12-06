@@ -90,7 +90,7 @@ def run(cfg: dict, *, archive_dir: Path, site_dir: Path, now: datetime | None = 
         raise RuntimeError(f"no stories collected at all; failed sources: {list(health.failed)[:10]}")
 
     data = data_mod.collect_data(cfg, health, now)
-    for k in ("weather", "crypto", "fx", "indices", "podcasts"):
+    for k in ("weather", "crypto", "fx", "indices", "podcasts", "headlines"):
         data.setdefault(k, [])
 
     edition = editor.edit(candidates, cfg["sections"], data, date_label, health, client=client)

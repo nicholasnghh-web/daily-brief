@@ -68,6 +68,8 @@ def test_data_panels(fake_http, cfg, now):
     assert fx["USD/SGD"] == pytest.approx(1.3412) and fx["SGD/USD"] == pytest.approx(1 / 1.3412)
     assert d["indices"][0]["change"] == pytest.approx(1.0, abs=0.01)
     assert d["podcasts"][0]["title"] == "Why Everyone Is Buying Gold"
+    assert [h["outlet"] for h in d["headlines"]] == ["Wall Street Journal", "New York Times", "CNBC", "CNA"]
+    assert d["headlines"][0]["items"][0]["title"].startswith("BYD unveils") and len(d["headlines"][0]["items"]) <= 5
     t = d["team"]
     assert t["last_result"] == "L" and t["form"] == "WL"
     assert t["next"]["name"] == "Vancouver Canucks @ Seattle Kraken"
@@ -84,6 +86,14 @@ def test_fx_pairs_cross_rates(fake_http):
     out = {f["label"]: f["price"] for f in data.fx(["SGD/KHR", "usd/sgd", "XXX/USD"])}
     assert out["SGD/KHR"] == pytest.approx(4015.5 / 1.3412)
     assert "USD/SGD" in out and "XXX/USD" not in out  # unknown currency skipped
+
+
+def test_headline_outlet_failure_is_isolated(fake_http, cfg, now):
+    fake_http.fail = {"nytimes.com"}
+    h = Health()
+    d = data.collect_data(cfg, h, now)
+    assert "New York Times" not in [x["outlet"] for x in d["headlines"]] and len(d["headlines"]) == 3
+    assert "headlines:New York Times" in h.failed
 
 
 def test_data_panel_failure_is_isolated(fake_http, cfg, now):
