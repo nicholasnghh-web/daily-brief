@@ -38,7 +38,9 @@ jobs:
       # Optional: pull competitor posts from the private ev-competitor-watch repo.
       # Needs a fine-grained token (read-only Contents on that one repo) saved as COMPETITOR_REPO_TOKEN.
       - name: Fetch competitor history
+        id: competitor
         if: env.COMPETITOR_REPO_TOKEN != ''
+        continue-on-error: true   # a bad/expired token must not stop the edition
         uses: actions/checkout@v4
         with:
           repository: nicholasnghh-web/ev-competitor-watch
@@ -54,7 +56,7 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
-          COMPETITOR_CSV: ${{ env.COMPETITOR_REPO_TOKEN != '' && 'competitor/data/competitor_posts.csv' || '' }}
+          COMPETITOR_CSV: ${{ steps.competitor.outcome == 'success' && 'competitor/data/competitor_posts.csv' || '' }}
         run: python -m brief.main
 
       - name: Save archive
