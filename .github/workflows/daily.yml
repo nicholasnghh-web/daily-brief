@@ -35,10 +35,6 @@ jobs:
 
       - run: pip install -r requirements.txt
 
-      - name: Configure Pages (gets the public URL)
-        id: pages
-        uses: actions/configure-pages@v5
-
       # Optional: pull competitor posts from the private ev-competitor-watch repo.
       # Needs a fine-grained token (read-only Contents on that one repo) saved as COMPETITOR_REPO_TOKEN.
       - name: Fetch competitor history
@@ -57,7 +53,7 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          SITE_URL: ${{ steps.pages.outputs.base_url }}/
+          SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
           COMPETITOR_CSV: ${{ env.COMPETITOR_REPO_TOKEN != '' && 'competitor/data/competitor_posts.csv' || '' }}
         run: python -m brief.main
 
@@ -71,6 +67,11 @@ jobs:
           git commit -m "edition $(TZ=Asia/Phnom_Penh date +%F)"
           git pull --rebase --autostash || true
           git push
+
+      # Publishing needs Settings → Pages → Source: "GitHub Actions". If that's off, these steps fail
+      # but the edition above is already built, archived and sent to Telegram.
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
 
       - uses: actions/upload-pages-artifact@v3
         with:
