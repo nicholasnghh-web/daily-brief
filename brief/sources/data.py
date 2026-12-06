@@ -1,8 +1,6 @@
 """Hard-data panels: weather, crypto, FX, indices, podcasts, sport scores. Each returns plain dicts."""
 from __future__ import annotations
 
-import csv
-import io
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
@@ -58,16 +56,20 @@ def fx(pairs: list[str]) -> list[dict]:
     return out
 
 
-def stooq(symbols: dict[str, str]) -> list[dict]:
-    """Daily closes from stooq.com (free, delayed). Change = last close vs previous close."""
+def indices(symbols: dict[str, str]) -> list[dict]:
+    """Daily closes from Yahoo Finance's public chart API. Change = last close vs previous close."""
     out = []
     for sym, label in symbols.items():
-        r = http.fetch("https://stooq.com/q/d/l/", params={"s": sym, "i": "d"})
-        rows = [row for row in csv.DictReader(io.StringIO(r.text)) if row.get("Close") not in (None, "", "N/D")]
-        if len(rows) < 2:
-            raise http.FetchError(f"stooq {sym}: not enough data")
-        last, prev = float(rows[-1]["Close"]), float(rows[-2]["Close"])
-        out.append({"label": label, "price": last, "change": round((last / prev - 1) * 100, 2), "date": rows[-1]["Date"]})
+        d = http.fetch_json(f"https://query1.finance.yahoo.com/v8/finance/chart/{sym}",
+                            params={"range": "5d", "interval": "1d"})
+        res = (d.get("chart", {}).get("result") or [None])[0]
+        if not res:
+            raise http.FetchError(f"indices {sym}: no data")
+        closes = [c for c in res["indicators"]["quote"][0].get("close", []) if c is not None]
+        if len(closes) < 2:
+            raise http.FetchError(f"indices {sym}: not enough data")
+        last, prev = closes[-1], closes[-2]
+        out.append({"label": label, "price": last, "change": round((last / prev - 1) * 100, 2)})
     return out
 
 
@@ -84,25 +86,50 @@ def podcasts(feeds: list[dict]) -> list[dict]:
     return out
 
 
-# ---------- sport (ESPN public JSON) ----------
-ESPN = "https://site.api.espn.com/apis/site/v2/sports/{league}"
+# ---------- sport (TheSportsDB free API) ----------
+SPORTSDB = "https://www.thesportsdb.com/api/v1/json/3"
+PP = ZoneInfo("Asia/Phnom_Penh")
 
 
-def _game(event: dict) -> dict:
-    comp = (event.get("competitions") or [{}])[0]
-    status = (event.get("status") or comp.get("status") or {}).get("type", {})
+def _int(v):
+    try:
+        return int(v)
+    except (TypeError, ValueError):
+        return None
+
+
+def _event_time(ev: dict) -> datetime | None:
+    ts = ev.get("strTimestamp")
+    if ts:
+        try:
+            dt = datetime.fromisoformat(ts.replace("Z", "+00:00"))
+            return dt if dt.tzinfo else dt.replace(tzinfo=timezone.utc)
+        except ValueError:
+            pass
+    if ev.get("dateEvent"):
+        try:
+            return datetime.fromisoformat(f"{ev['dateEvent']}T{ev.get('strTime') or '00:00:00'}"[:19]).replace(
+                tzinfo=timezone.utc)
+        except ValueError:
+            return None
+    return None
+
+
+def _game(ev: dict) -> dict:
+    hs, as_ = _int(ev.get("intHomeScore")), _int(ev.get("intAwayScore"))
+    completed = hs is not None and as_ is not None
+    when = _event_time(ev)
     teams = []
-    for c in comp.get("competitors", []):
-        team = c.get("team") or c.get("athlete") or {}
-        score = c.get("score")
-        if isinstance(score, dict):
-            score = score.get("displayValue")
-        teams.append({"name": team.get("shortDisplayName") or team.get("displayName", "?"),
-                      "abbr": team.get("abbreviation", ""), "score": score, "home": c.get("homeAway") == "home",
-                      "winner": bool(c.get("winner"))})
-    teams.sort(key=lambda t: t["home"])  # away first, home second
-    return {"name": event.get("shortName") or event.get("name", ""), "date": event.get("date", ""),
-            "completed": bool(status.get("completed")), "status": status.get("shortDetail") or status.get("description", ""),
+    if ev.get("strHomeTeam") and ev.get("strAwayTeam"):
+        teams = [
+            {"name": ev["strAwayTeam"], "abbr": ev["strAwayTeam"].split()[-1], "score": as_, "home": False,
+             "winner": completed and as_ > hs},
+            {"name": ev["strHomeTeam"], "abbr": ev["strHomeTeam"].split()[-1], "score": hs, "home": True,
+             "winner": completed and hs > as_},
+        ]
+    status = "Final" if completed else (when.astimezone(PP).strftime("%a %-d %b %H:%M") + " PP" if when else "")
+    name = (f"{ev['strAwayTeam']} @ {ev['strHomeTeam']}" if teams else ev.get("strEvent", ""))
+    return {"name": name, "date": when.isoformat() if when else "", "completed": completed, "status": status,
             "teams": teams}
 
 
@@ -113,46 +140,45 @@ def _parse_dt(s: str) -> datetime | None:
         return None
 
 
-def scoreboard(league: str, label: str, now: datetime) -> dict:
-    """Results from the last ~36h and games in the next ~24h, deduped across two date queries."""
-    seen, results, upcoming = set(), [], []
-    for days_back in (1, 0):
-        day = (now.astimezone(ZoneInfo("America/New_York")) - timedelta(days=days_back)).strftime("%Y%m%d")
-        params = None if league.startswith("racing") else {"dates": day}
-        d = http.fetch_json(f"{ESPN.format(league=league)}/scoreboard", params=params)
-        for ev in d.get("events", []):
-            if ev.get("id") in seen:
-                continue
-            seen.add(ev.get("id"))
-            g = _game(ev)
-            when = _parse_dt(g["date"])
-            if g["completed"] and (when is None or now - when < timedelta(hours=40)):
-                results.append(g)
-            elif not g["completed"] and (when is None or timedelta(hours=-3) < when - now < timedelta(hours=30)):
-                upcoming.append(g)
-        if league.startswith("racing"):
-            break
+def scoreboard(league_id: int, label: str, now: datetime) -> dict:
+    """Recent results (last ~3 days) and upcoming games (next ~2 days) for a league."""
+    past = http.fetch_json(f"{SPORTSDB}/eventspastleague.php", params={"id": league_id}).get("events") or []
+    nxt = http.fetch_json(f"{SPORTSDB}/eventsnextleague.php", params={"id": league_id}).get("events") or []
+    results, upcoming = [], []
+    for ev in past:
+        g, when = _game(ev), _event_time(ev)
+        if when is None or now - when < timedelta(days=3):
+            results.append(g)
+    for ev in nxt:
+        g, when = _game(ev), _event_time(ev)
+        if when is None or timedelta(hours=-3) < when - now < timedelta(days=2):
+            upcoming.append(g)
+    results.sort(key=lambda g: g["date"], reverse=True)
+    upcoming.sort(key=lambda g: g["date"])
     return {"label": label, "results": results[:8], "upcoming": upcoming[:6]}
 
 
-def _won(game: dict, abbr: str) -> bool:
-    return any(t["abbr"].upper() == abbr.upper() and t["winner"] for t in game["teams"])
+def _won(game: dict, name: str) -> bool:
+    return any(t["name"] == name and t["winner"] for t in game["teams"])
 
 
-def team(league: str, abbr: str, name: str, now: datetime) -> dict:
-    """Last result, next game, record and last-5 form for the favourite team."""
-    d = http.fetch_json(f"{ESPN.format(league=league)}/teams/{abbr.lower()}/schedule")
-    games = [_game(e) for e in d.get("events", [])]
-    done = [g for g in games if g["completed"]]
-    upcoming = [g for g in games if not g["completed"]
-                and (_parse_dt(g["date"]) or now) >= now - timedelta(hours=3)]
-    record = (d.get("team") or {}).get("recordSummary", "")
-    last = done[-1] if done else None
+def team(name: str, now: datetime) -> dict:
+    """Last result, next game and recent form for the favourite team."""
+    found = http.fetch_json(f"{SPORTSDB}/searchteams.php", params={"t": name}).get("teams") or []
+    if not found:
+        raise http.FetchError(f"team not found: {name}")
+    tid = found[0]["idTeam"]
+    last = http.fetch_json(f"{SPORTSDB}/eventslast.php", params={"id": tid}).get("results") or []
+    nxt = http.fetch_json(f"{SPORTSDB}/eventsnext.php", params={"id": tid}).get("events") or []
+    done = sorted((_game(e) for e in last), key=lambda g: g["date"])
+    done = [g for g in done if g["completed"]]
+    upcoming = sorted((_game(e) for e in nxt), key=lambda g: g["date"])
+    lastg = done[-1] if done else None
     return {
-        "name": name, "record": record, "last": last,
-        "last_result": ("W" if _won(last, abbr) else "L") if last else "",
+        "name": name, "record": "", "last": lastg,
+        "last_result": ("W" if _won(lastg, name) else "L") if lastg else "",
         "next": upcoming[0] if upcoming else None,
-        "form": "".join("W" if _won(g, abbr) else "L" for g in done[-5:]),
+        "form": "".join("W" if _won(g, name) else "L" for g in done[-5:]),
     }
 
 
@@ -165,7 +191,7 @@ def collect_data(cfg: dict, health, now: datetime | None = None) -> dict:
         "weather": lambda: weather(dc.get("weather", [])),
         "crypto": lambda: crypto(dc.get("crypto", [])),
         "fx": lambda: fx(dc.get("fx_pairs", [])),
-        "indices": lambda: stooq(dc.get("stooq", {})),
+        "indices": lambda: indices(dc.get("indices", {})),
         "podcasts": lambda: podcasts(dc.get("podcasts", [])),
     }
     for key, job in jobs.items():
@@ -179,14 +205,14 @@ def collect_data(cfg: dict, health, now: datetime | None = None) -> dict:
     fav = sp.get("favourite_team")
     if fav:
         try:
-            out["team"] = team(fav["league"], fav["abbr"], fav["name"], now)
+            out["team"] = team(fav["name"], now)
             health.success("data:team")
         except Exception as e:  # noqa: BLE001
             out["team"] = None
             health.fail("data:team", e)
     for sb in sp.get("scoreboards", []):
         try:
-            board = scoreboard(sb["league"], sb["label"], now)
+            board = scoreboard(sb["id"], sb["label"], now)
             if board["results"] or board["upcoming"]:
                 out["sports"].append(board)
             health.success(f"data:{sb['label']}")

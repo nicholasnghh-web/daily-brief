@@ -115,7 +115,10 @@ def run(cfg: dict, *, archive_dir: Path, site_dir: Path, now: datetime | None = 
             log.info("telegram sent")
         except Exception as e:  # noqa: BLE001 - site still publishes
             log.error("telegram failed: %s", e)
+            print(f"::error title=Telegram not sent::{e}")  # shows up on the Actions run page
             edition["health"]["failed"]["telegram"] = str(e)[:200]
+            (archive_dir / f"{today}.json").write_text(
+                json.dumps(edition, ensure_ascii=False, indent=1, default=str), encoding="utf-8")
     return edition
 
 

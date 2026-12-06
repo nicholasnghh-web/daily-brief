@@ -53,7 +53,7 @@ def test_end_to_end_with_editor_and_telegram(fake_http, cfg, now, tmp_path, monk
 
 
 def test_dead_sources_dont_stop_the_edition(fake_http, cfg, now, tmp_path):
-    fake_http.fail = {"news.google.com", "coingecko.com", "/scoreboard"}
+    fake_http.fail = {"news.google.com", "coingecko.com", "thesportsdb.com"}
     ed = run(cfg, tmp_path, now, send_telegram=False)
     assert ed["sections"]  # RSS feeds still produced stories
     failed = ed["health"]["failed"]

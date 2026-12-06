@@ -65,7 +65,7 @@ sections:
       - {type: gnews, q: "lab grown diamond prices", weight: 1.8}
       - {type: gnews, q: "CVD diamond India OR China production", weight: 1.3}
       - {type: gnews, q: "diamond industry De Beers", weight: 1.0}
-      - {type: rss, name: "Rapaport", url: "https://rapaport.com/feed/", weight: 1.2}
+      - {type: gnews, q: "site:rapaport.com lab-grown", weight: 1.2}
 
   - id: business
     title: "Cambodia & Singapore Business"
@@ -76,7 +76,7 @@ sections:
       high: ["cambodia", "phnom penh", "regulation", "law", "decree", "grant", "tax", "investment", "cdc", "sme", "enterprise singapore"]
       normal: ["singapore", "asean", "trade", "tariff", "fdi", "startup", "accounting", "hr", "labour", "minimum wage", "gdt", "mas", "budget", "export"]
     sources:
-      - {type: rss, name: "Khmer Times", url: "https://www.khmertimeskh.com/feed/", weight: 1.4}
+      - {type: gnews, q: "site:khmertimeskh.com business", weight: 1.4}
       - {type: gnews, q: "Cambodia investment OR regulation business", weight: 1.6}
       - {type: gnews, q: "Cambodia SME OR startup", weight: 1.5}
       - {type: gnews, q: "Cambodia tax OR GDT OR ministry new rules", weight: 1.4}
@@ -167,7 +167,6 @@ sections:
       - {type: gnews, q: "strength training research runners", weight: 1.1}
       - {type: rss, name: "Believe in the Run", url: "https://believeintherun.com/feed/", weight: 1.2}
       - {type: rss, name: "Road Trail Run", url: "https://www.roadtrailrun.com/feeds/posts/default?alt=rss", weight: 1.1}
-      - {type: rss, name: "Doctors of Running", url: "https://www.doctorsofrunning.com/feeds/posts/default?alt=rss", weight: 1.0}
 
   - id: offduty
     title: "Off Duty"
@@ -192,19 +191,19 @@ data:
     - {name: "Vancouver", lat: 49.2827, lon: -123.1207}
   crypto: ["bitcoin", "ethereum"]
   fx_pairs: ["USD/SGD", "SGD/USD", "USD/KHR"]   # any BASE/QUOTE pair; rates via open.er-api.com
-  stooq:                      # free delayed quotes; symbol -> label
-    "^spx": "S&P 500"
-    "^ndq": "Nasdaq"
-    "^hsi": "Hang Seng"
-    "cb.f": "Brent"
+  indices:                    # Yahoo Finance symbols -> label
+    "^GSPC": "S&P 500"
+    "^IXIC": "Nasdaq"
+    "^HSI": "Hang Seng"
+    "BZ=F": "Brent"
   podcasts:
     - {name: "The Journal (WSJ)", url: "https://video-api.wsj.com/podcast/rss/wsj/the-journal"}
     - {name: "Business Daily (BBC)", url: "https://podcasts.files.bbci.co.uk/p002vsxs.rss"}
-  sports:
-    favourite_team: {league: "hockey/nhl", abbr: "VAN", name: "Vancouver Canucks"}
+  sports:                     # TheSportsDB league ids
+    favourite_team: {name: "Vancouver Canucks"}
     scoreboards:
-      - {league: "racing/f1", label: "F1"}
-      - {league: "soccer/eng.1", label: "Premier League"}
-      - {league: "soccer/uefa.champions", label: "Champions League"}
-      - {league: "basketball/nba", label: "NBA"}
-      - {league: "hockey/nhl", label: "NHL"}
+      - {id: 4370, label: "F1"}
+      - {id: 4328, label: "Premier League"}
+      - {id: 4480, label: "Champions League"}
+      - {id: 4387, label: "NBA"}
+      - {id: 4380, label: "NHL"}
