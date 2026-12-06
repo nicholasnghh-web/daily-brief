@@ -1,0 +1,206 @@
+"""The editor: turns ranked candidates into the day's edition.
+
+Primary path: one Claude call returning structured JSON (picks, summaries, takes, Telegram bullets).
+Fallback path (no API key, API error, bad output): a plain headline edition built from the scores,
+so a morning never goes missing.
+"""
+from __future__ import annotations
+
+import json
+import logging
+import os
+
+from brief.models import Item
+
+log = logging.getLogger(__name__)
+
+MODEL = os.environ.get("BRIEF_MODEL", "claude-opus-5-5")
+EFFORT = os.environ.get("BRIEF_EFFORT", "medium")
+
+READER = """The reader is Nick: a founder based in Phnom Penh, often in Singapore. He is a partner in Charge+ \
+Cambodia (EV charging network; Charge+ operates across six Southeast Asian countries), runs a lab-grown diamond \
+business (production, wholesale and retail), is a senior advisor at SUM Business Consultants (helps foreign SMEs \
+enter Cambodia and Cambodian firms expand abroad: setup, accounting, HR, marketing), and spent 20 years in food \
+distribution. He is an AI geek who builds AI systems for his businesses and follows the AI business/investment side. \
+Off duty: all sport but especially F1, Premier League, Champions League, NBA and NHL (a long-suffering Vancouver \
+Canucks fan), running and strength training (loves new running shoes, especially Chinese brands like Li-Ning, \
+Anta, Xtep, 361°), Marvel and sci-fi, notable gaming news, active travel. Not interested in luxury, cars \
+(beyond EVs), books or medicine. Holds BTC and ETH; wants general US and China stock news."""
+
+SYSTEM = f"""You are the editor of a personal morning news magazine. {READER}
+
+Write like a sharp friend who reads everything: conversational, direct, specific. No hype, no filler, no \
+corporate speak, no press-release tone, no em dashes. Plain English a busy founder can skim on a phone.
+
+Rules:
+- Only use stories from the candidate list. Never invent facts, numbers or quotes; stick to what the \
+headline and blurb support. If a blurb is thin, keep the summary short rather than guessing.
+- For each section pick the 3 to 6 stories that matter most to this reader (fewer if candidates are weak; \
+zero is fine for a dead section). Prefer news with consequences over noise. Competitor Facebook posts belong \
+in the Charge+ & EV section when they show a move (new site, price, promo, capacity); skip routine ads.
+- summary: 2 to 3 sentences on what happened.
+- why: one sentence on why it matters to Nick specifically (his businesses, his markets, his interests). \
+Empty string if there is no real angle; don't force one.
+- deep_dive: only for technical AI or tech stories worth learning from: 2 to 4 sentences of the technical \
+substance. Empty string otherwise.
+- The page is public, so never mention private business details; only reason from the public stories.
+- cover: the single most important story of the day for Nick (also include it in its section).
+- take: Claude's take, 2 to 3 sentences: what to pay attention to or act on today, across everything.
+- telegram: 6 to 8 punchy bullets (max ~20 words each, no leading bullet characters) covering the best of \
+the edition across sections, most important first.
+- canucks: one wry line about the Canucks from the team data (empty if no data).
+- markets_line: one line reading the market numbers (empty if no data)."""
+
+SCHEMA = {
+    "type": "object",
+    "additionalProperties": False,
+    "required": ["cover", "take", "telegram", "canucks", "markets_line", "sections"],
+    "properties": {
+        "cover": {
+            "type": "object", "additionalProperties": False, "required": ["id", "headline", "dek"],
+            "properties": {"id": {"type": "string"}, "headline": {"type": "string"}, "dek": {"type": "string"}},
+        },
+        "take": {"type": "string"},
+        "telegram": {"type": "array", "items": {"type": "string"}},
+        "canucks": {"type": "string"},
+        "markets_line": {"type": "string"},
+        "sections": {
+            "type": "array",
+            "items": {
+                "type": "object", "additionalProperties": False, "required": ["id", "intro", "stories"],
+                "properties": {
+                    "id": {"type": "string"},
+                    "intro": {"type": "string"},
+                    "stories": {
+                        "type": "array",
+                        "items": {
+                            "type": "object", "additionalProperties": False,
+                            "required": ["id", "headline", "summary", "why", "deep_dive"],
+                            "properties": {
+                                "id": {"type": "string"}, "headline": {"type": "string"},
+                                "summary": {"type": "string"}, "why": {"type": "string"},
+                                "deep_dive": {"type": "string"},
+                            },
+                        },
+                    },
+                },
+            },
+        },
+    },
+}
+
+
+def build_prompt(candidates: dict[str, list[Item]], sections: list[dict], data: dict, date_label: str) -> str:
+    lines = [f"Edition date: {date_label}.", "", "CANDIDATES (id | source | published | headline | blurb):"]
+    for s in sections:
+        items = candidates.get(s["id"], [])
+        lines.append(f"\n## section id={s['id']} — {s['title']} ({len(items)} candidates)")
+        for it in items:
+            when = it.published.strftime("%d %b %H:%M UTC") if it.published else "undated"
+            blurb = it.summary[:300]
+            lines.append(f"- {it.id} | {it.source} | {when} | {it.title} | {blurb}")
+    panel = {k: data.get(k) for k in ("crypto", "fx", "indices", "team") if data.get(k)}
+    lines += ["", "DATA PANELS (for canucks and markets_line only):", json.dumps(panel, default=str)[:4000]]
+    return "\n".join(lines)
+
+
+def call_claude(prompt: str, client=None) -> dict:
+    import anthropic
+
+    client = client or anthropic.Anthropic()
+    kwargs = dict(
+        model=MODEL,
+        max_tokens=32000,
+        system=SYSTEM,
+        messages=[{"role": "user", "content": prompt}],
+        output_config={"effort": EFFORT, "format": {"type": "json_schema", "schema": SCHEMA}},
+    )
+    try:
+        # Server-side fallback: if the main model declines, the API reruns on a fallback model.
+        with client.beta.messages.stream(betas=["server-side-fallback-2026-07-01"], fallbacks="default",
+                                         **kwargs) as stream:
+            msg = stream.get_final_message()
+    except anthropic.BadRequestError as e:
+        log.warning("fallback-enabled request rejected (%s); retrying plain", e)
+        with client.messages.stream(**kwargs) as stream:
+            msg = stream.get_final_message()
+    if msg.stop_reason == "refusal":
+        raise RuntimeError("editor refused the request")
+    if msg.stop_reason == "max_tokens":
+        raise RuntimeError("editor output was cut off (max_tokens)")
+    text = next((b.text for b in msg.content if b.type == "text"), "")
+    return json.loads(text)
+
+
+def assemble(raw: dict, candidates: dict[str, list[Item]], sections: list[dict]) -> dict:
+    """Attach URLs/sources to Claude's picks by id, dropping any id that isn't a real candidate."""
+    by_id = {it.id: it for items in candidates.values() for it in items}
+    out_sections = []
+    raw_by_id = {s.get("id"): s for s in raw.get("sections", [])}
+    for s in sections:
+        rs = raw_by_id.get(s["id"])
+        if not rs:
+            continue
+        stories = []
+        for st in rs.get("stories", []):
+            it = by_id.get(st.get("id"))
+            if not it:
+                continue  # hallucinated id: drop
+            stories.append({
+                "id": it.id, "headline": st.get("headline") or it.title, "summary": st.get("summary", ""),
+                "why": st.get("why", ""), "deep_dive": st.get("deep_dive", ""), "url": it.url,
+                "source": it.source, "published": it.published.isoformat() if it.published else None,
+            })
+        if stories:
+            out_sections.append({"id": s["id"], "title": s["title"], "kicker": s.get("kicker", s["title"]),
+                                 "intro": rs.get("intro", ""), "stories": stories})
+    cover = None
+    rc = raw.get("cover") or {}
+    if rc.get("id") in by_id:
+        it = by_id[rc["id"]]
+        cover = {"headline": rc.get("headline") or it.title, "dek": rc.get("dek", ""), "url": it.url,
+                 "source": it.source, "section": it.section}
+    return {
+        "mode": "claude", "cover": cover, "take": raw.get("take", ""),
+        "telegram": [b.strip().lstrip("•-– ").strip() for b in raw.get("telegram", []) if b.strip()][:8],
+        "canucks": raw.get("canucks", ""), "markets_line": raw.get("markets_line", ""),
+        "sections": out_sections,
+    }
+
+
+def fallback(candidates: dict[str, list[Item]], sections: list[dict], per_section: int = 5) -> dict:
+    out_sections, bullets = [], []
+    for s in sections:
+        items = candidates.get(s["id"], [])[:per_section]
+        if not items:
+            continue
+        out_sections.append({
+            "id": s["id"], "title": s["title"], "kicker": s.get("kicker", s["title"]), "intro": "",
+            "stories": [{"id": it.id, "headline": it.title, "summary": it.summary, "why": "", "deep_dive": "",
+                         "url": it.url, "source": it.source,
+                         "published": it.published.isoformat() if it.published else None} for it in items],
+        })
+        bullets.append(f"{s['title']}: {items[0].title}")
+    top = max((it for items in candidates.values() for it in items[:1]), key=lambda i: i.score, default=None)
+    cover = {"headline": top.title, "dek": top.summary[:200], "url": top.url, "source": top.source,
+             "section": top.section} if top else None
+    return {"mode": "fallback", "cover": cover, "take": "", "telegram": bullets[:8], "canucks": "",
+            "markets_line": "", "sections": out_sections}
+
+
+def edit(candidates: dict[str, list[Item]], sections: list[dict], data: dict, date_label: str,
+         health, client=None) -> dict:
+    if not os.environ.get("ANTHROPIC_API_KEY") and client is None:
+        health.fail("editor", "no ANTHROPIC_API_KEY set: headline-only edition")
+        return fallback(candidates, sections)
+    try:
+        raw = call_claude(build_prompt(candidates, sections, data, date_label), client=client)
+        edition = assemble(raw, candidates, sections)
+        if not edition["sections"]:
+            raise ValueError("editor returned no usable stories")
+        health.success("editor")
+        return edition
+    except Exception as e:  # noqa: BLE001 - fall back rather than lose the morning
+        log.exception("editor failed")
+        health.fail("editor", e)
+        return fallback(candidates, sections)

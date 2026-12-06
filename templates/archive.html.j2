@@ -1,0 +1,18 @@
+{% extends "base.html.j2" %}
+{% block title %}{{ ed.edition_name }} · Archive{% endblock %}
+{% block body %}
+<header class="masthead">
+  <h1><a href="index.html">{{ ed.edition_name }}</a></h1>
+  <p>Archive</p>
+</header>
+<section class="sec">
+  <div class="grid">
+    {% for a in archive %}
+    <article class="story">
+      <div class="kicker">{{ a.label }}</div>
+      <h3><a href="d/{{ a.date }}.html">{{ a.headline or "Read the edition" }}</a></h3>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}

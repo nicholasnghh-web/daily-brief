@@ -1,0 +1,106 @@
+{% extends "base.html.j2" %}
+{% block title %}{{ ed.edition_name }} · {{ ed.date_label }}{% endblock %}
+{% block body %}
+<div class="topbar">
+  <span>{{ ed.date_label }}</span>
+  <span class="chips">
+    {% for w in ed.data.weather %}<span>{{ w.icon }} {{ w.name }} {{ w.hi }}°/{{ w.lo }}° · {{ w.label }}{% if w.rain is not none %} · {{ w.rain }}% rain{% endif %}</span>{% endfor %}
+  </span>
+  <a href="{{ prefix }}archive.html">Archive →</a>
+</div>
+
+<header class="masthead">
+  <h1><a href="{{ prefix }}index.html">{{ ed.edition_name }}</a></h1>
+  <p>{{ ed.tagline }}</p>
+</header>
+
+<nav class="sections">
+  {% for s in ed.sections %}<a href="#{{ s.id }}">{{ s.title }}</a>{% endfor %}
+</nav>
+
+{% set ticks = ed.data.crypto + ed.data.indices %}
+{% if ticks or ed.data.fx %}
+<div class="ticker">
+  {% for t in ticks %}
+  <span class="tick"><b>{{ t.label }}</b>{{ t.price|price }} <span class="{{ 'up' if t.change > 0 else 'down' if t.change < 0 }}">{{ t.change|change }}</span></span>
+  {% endfor %}
+  {% for t in ed.data.fx %}<span class="tick"><b>{{ t.label }}</b>{{ t.price|price }}</span>{% endfor %}
+</div>
+{% if ed.markets_line %}<div class="mline">{{ ed.markets_line }}</div>{% endif %}
+{% endif %}
+
+{% if ed.cover %}
+<div class="hero">
+  <div>
+    <div class="kicker">Today's big thing</div>
+    <h2><a href="{{ ed.cover.url }}" target="_blank" rel="noopener">{{ ed.cover.headline }}</a></h2>
+    {% if ed.cover.dek %}<p class="dek">{{ ed.cover.dek }}</p>{% endif %}
+    <div class="src">{{ ed.cover.source }}</div>
+  </div>
+  {% if ed.take %}
+  <aside class="take">
+    <h3>Claude's take</h3>
+    <p>{{ ed.take }}</p>
+  </aside>
+  {% endif %}
+</div>
+{% endif %}
+
+{% for s in ed.sections %}
+<section class="sec" id="{{ s.id }}">
+  <div class="sec-head"><span class="kicker">{{ s.kicker }}</span><h2>{{ s.title }}</h2></div>
+  {% if s.intro %}<p class="intro">{{ s.intro }}</p>{% endif %}
+  <div class="grid">
+    {% for st in s.stories %}
+    <article class="story{% if loop.first and s.stories|length > 2 %} lead{% endif %}">
+      <h3><a href="{{ st.url }}" target="_blank" rel="noopener">{{ st.headline }}</a></h3>
+      {% if st.summary %}<p>{{ st.summary }}</p>{% endif %}
+      {% if st.why %}<p class="why"><b>Why it matters:</b> {{ st.why }}</p>{% endif %}
+      {% if st.deep_dive %}<details><summary>Go deeper</summary><p>{{ st.deep_dive }}</p></details>{% endif %}
+      <div class="src">{{ st.source }}{% if st.published %} · {{ st.published|short_time }}{% endif %}</div>
+    </article>
+    {% endfor %}
+  </div>
+
+  {% if s.id == "markets" and ed.data.podcasts %}
+  <div class="pods">
+    {% for p in ed.data.podcasts %}
+    <div class="pod"><b>🎧 {{ p.show }}{% if p.date %} · {{ p.date }}{% endif %}</b><a href="{{ p.url }}" target="_blank" rel="noopener">{{ p.title }}</a></div>
+    {% endfor %}
+  </div>
+  {% endif %}
+
+  {% if s.id == "sports" %}
+  <div class="boards">
+    {% if ed.data.team %}{% set t = ed.data.team %}
+    <div class="board canucks">
+      <h4>🏒 {{ t.name }}{% if t.record %} · {{ t.record }}{% endif %}</h4>
+      {% if ed.canucks %}<p style="margin:0 0 8px">{{ ed.canucks }}</p>{% endif %}
+      {% if t.form %}<div class="form">{% for r in t.form %}<span class="{{ r }}">{{ r }}</span>{% endfor %}</div>{% endif %}
+      {% if t.last %}<div class="game"><span>Last: {% for tm in t.last.teams %}{{ tm.abbr }} {{ tm.score }}{% if not loop.last %} – {% endif %}{% endfor %}</span><small>{{ t.last_result }}</small></div>{% endif %}
+      {% if t.next %}<div class="game"><span>Next: {{ t.next.name }}</span><small>{{ t.next.status }}</small></div>{% endif %}
+    </div>
+    {% endif %}
+    {% for b in ed.data.sports %}
+    <div class="board">
+      <h4>{{ b.label }}</h4>
+      {% for g in b.results %}
+      <div class="game"><span>{% for tm in g.teams %}<span class="{{ 'w' if tm.winner }}">{{ tm.name }}{% if tm.score is not none %} {{ tm.score }}{% endif %}</span>{% if not loop.last %} · {% endif %}{% endfor %}{% if not g.teams %}{{ g.name }}{% endif %}</span><small>{{ g.status }}</small></div>
+      {% endfor %}
+      {% for g in b.upcoming %}
+      <div class="game"><span>{{ g.name }}</span><small>{{ g.status }}</small></div>
+      {% endfor %}
+    </div>
+    {% endfor %}
+  </div>
+  {% endif %}
+</section>
+{% endfor %}
+
+<footer>
+  <strong>Recent editions</strong>
+  <ul>{% for a in archive %}<li><a href="{{ prefix }}d/{{ a.date }}.html">{{ a.label }}</a></li>{% endfor %}</ul>
+  <div>Curated by Claude from {{ ed.stats.candidates }} stories across {{ ed.stats.sources_ok }} sources · generated {{ ed.generated_label }}{% if ed.mode == "fallback" %} · headline-only edition (editor unavailable){% endif %}</div>
+  {% if ed.health.failed %}<div class="health">Sources unavailable today: {{ ed.health.failed|length }}</div>{% endif %}
+</footer>
+{% endblock %}

@@ -1,0 +1,80 @@
+name: Daily edition
+
+on:
+  schedule:
+    # 22:11 UTC = 05:11 Phnom Penh. Off the hour on purpose (GitHub delays :00 jobs badly);
+    # even with a typical delay the edition lands before ~6:30.
+    - cron: "11 22 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write   # commit archive/
+  pages: write      # publish the site
+  id-token: write   # required by deploy-pages
+
+concurrency:
+  group: daily-edition
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    env:
+      COMPETITOR_REPO_TOKEN: ${{ secrets.COMPETITOR_REPO_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Configure Pages (gets the public URL)
+        id: pages
+        uses: actions/configure-pages@v5
+
+      # Optional: pull competitor posts from the private ev-competitor-watch repo.
+      # Needs a fine-grained token (read-only Contents on that one repo) saved as COMPETITOR_REPO_TOKEN.
+      - name: Fetch competitor history
+        if: env.COMPETITOR_REPO_TOKEN != ''
+        uses: actions/checkout@v4
+        with:
+          repository: nicholasnghh-web/ev-competitor-watch
+          token: ${{ secrets.COMPETITOR_REPO_TOKEN }}
+          path: competitor
+          sparse-checkout: data/competitor_posts.csv
+          sparse-checkout-cone-mode: false
+
+      - name: Build edition
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SITE_URL: ${{ steps.pages.outputs.base_url }}/
+          COMPETITOR_CSV: ${{ env.COMPETITOR_REPO_TOKEN != '' && 'competitor/data/competitor_posts.csv' || '' }}
+        run: python -m brief.main
+
+      - name: Save archive
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add archive/
+          if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
+          git commit -m "edition $(TZ=Asia/Phnom_Penh date +%F)"
+          git pull --rebase --autostash || true
+          git push
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - name: Publish
+        id: deploy
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>{% block title %}{{ ed.edition_name }}{% endblock %}</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f6f2ea; --card:#fffdf8; --ink:#1c1a16; --muted:#6b655b; --rule:#d9d1c3;
+  --accent:#b4441c; --accent-soft:#f3e2d6; --up:#1f7a4d; --down:#b3261e;
+  --serif:"Fraunces",Georgia,"Times New Roman",serif; --sans:"Inter",system-ui,-apple-system,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{ --paper:#15140f; --card:#1d1b16; --ink:#ede7da; --muted:#a49d90; --rule:#38342b;
+         --accent:#f08a5d; --accent-soft:#3a2418; --up:#5cc58e; --down:#f2776e; }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 var(--sans)}
+a{color:inherit;text-decoration:none}
+a:hover{text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.topbar{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;justify-content:space-between;
+  font-size:13px;color:var(--muted);padding:12px 0;border-bottom:1px solid var(--rule)}
+.chips{display:flex;flex-wrap:wrap;gap:6px 14px}
+.masthead{text-align:center;padding:26px 0 14px;border-bottom:3px double var(--ink)}
+.masthead h1{font:800 clamp(40px,8vw,84px)/0.95 var(--serif);letter-spacing:-0.02em;margin:0}
+.masthead p{margin:10px 0 0;color:var(--muted);font-size:14px;letter-spacing:.04em;text-transform:uppercase}
+nav.sections{display:flex;gap:6px 18px;flex-wrap:wrap;justify-content:center;padding:10px 0;
+  border-bottom:1px solid var(--rule);font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.06em}
+nav.sections a{color:var(--muted)}
+.ticker{display:flex;gap:10px;overflow-x:auto;padding:12px 0;border-bottom:1px solid var(--rule);scrollbar-width:none}
+.tick{flex:0 0 auto;background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:6px 12px;font-size:13px}
+.tick b{font-weight:600;margin-right:6px}.up{color:var(--up)}.down{color:var(--down)}
+.mline{font-size:14px;color:var(--muted);padding:8px 0 0;font-style:italic}
+.hero{display:grid;grid-template-columns:1.6fr 1fr;gap:28px;padding:30px 0;border-bottom:1px solid var(--rule)}
+.kicker{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.hero h2{font:800 clamp(30px,4.6vw,52px)/1.05 var(--serif);margin:8px 0 12px;letter-spacing:-0.015em}
+.hero .dek{font:400 19px/1.5 var(--serif);color:var(--muted);margin:0 0 10px}
+.src{font-size:12px;color:var(--muted)}
+.take{background:var(--accent-soft);border-radius:14px;padding:22px 24px;align-self:start}
+.take h3{font:600 13px var(--sans);letter-spacing:.12em;text-transform:uppercase;margin:0 0 10px;color:var(--accent)}
+.take p{font:400 18px/1.55 var(--serif);margin:0}
+section.sec{padding:34px 0 10px;border-bottom:1px solid var(--rule)}
+.sec-head{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:6px}
+.sec-head h2{font:800 34px/1.1 var(--serif);margin:0;letter-spacing:-0.01em}
+.intro{font:italic 400 17px/1.5 var(--serif);color:var(--muted);margin:4px 0 18px;max-width:780px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.story{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:18px 18px 16px;display:flex;flex-direction:column}
+.story.lead{grid-column:span 2}
+.story h3{font:600 20px/1.25 var(--serif);margin:0 0 8px}
+.story.lead h3{font-size:27px}
+.story p{margin:0 0 10px;font-size:15px}
+.why{border-left:3px solid var(--accent);padding-left:10px;font-size:14px;color:var(--ink)}
+.why b{color:var(--accent);font-weight:600}
+details{margin:2px 0 10px;font-size:14px}
+summary{cursor:pointer;color:var(--accent);font-weight:600}
+details p{margin-top:8px;color:var(--muted)}
+.story .src{margin-top:auto}
+.boards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;margin:22px 0 10px}
+.board{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:14px 16px;font-size:14px}
+.board h4{margin:0 0 8px;font:600 13px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.game{display:flex;justify-content:space-between;gap:8px;padding:4px 0;border-top:1px dashed var(--rule)}
+.game:first-of-type{border-top:0}.game .w{font-weight:600}.game small{color:var(--muted)}
+.canucks{background:#00205b;color:#fff;border:0}
+.canucks h4{color:#97c3ff}.canucks .game{border-color:rgba(255,255,255,.2)}.canucks small{color:#c7d6f0}
+.form span{display:inline-block;width:20px;text-align:center;border-radius:4px;margin-right:3px;font-weight:600;font-size:12px}
+.form .W{background:#00843d}.form .L{background:#7a1d1d}
+.pods{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;margin:20px 0 6px}
+.pod{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:14px 16px;font-size:14px}
+.pod b{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+footer{padding:30px 0 50px;font-size:13px;color:var(--muted)}
+footer ul{list-style:none;padding:0;margin:8px 0 18px;display:flex;flex-wrap:wrap;gap:6px 16px}
+.health{font-size:12px}
+@media (max-width:900px){.hero{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}}
+@media (max-width:620px){.grid{grid-template-columns:1fr}.story.lead{grid-column:auto}.story.lead h3{font-size:23px}
+  .sec-head h2{font-size:28px}body{font-size:15px}}
+</style>
+{% if ed.goatcounter %}<script data-goatcounter="https://{{ ed.goatcounter }}.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>{% endif %}
+</head>
+<body>
+<div class="wrap">
+{% block body %}{% endblock %}
+</div>
+</body>
+</html>

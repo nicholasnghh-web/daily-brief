@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>Test Feed</title>
+<item><title>BYD unveils megawatt charging network in Cambodia</title><link>https://example.com/byd-cambodia</link>
+<description>&lt;p&gt;BYD said it will roll out &lt;b&gt;1MW chargers&lt;/b&gt; in Phnom Penh next year.&lt;/p&gt;</description>
+<pubDate>Sun, 06 Dec 2026 20:00:00 GMT</pubDate></item>
+<item><title>Luxury yacht sales soar</title><link>https://example.com/yacht</link>
+<description>Luxury yacht buyers are back.</description><pubDate>Sun, 06 Dec 2026 19:00:00 GMT</pubDate></item>
+<item><title>Old charging story</title><link>https://example.com/old</link>
+<description>Charging news from last week.</description><pubDate>Sun, 29 Nov 2026 10:00:00 GMT</pubDate></item>
+<item><title></title><link>https://example.com/no-title</link></item>
+</channel></rss>

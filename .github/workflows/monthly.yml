@@ -1,0 +1,27 @@
+name: Monthly tune-up
+
+on:
+  schedule:
+    - cron: "23 1 1 * *"   # 08:23 Phnom Penh on the 1st
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  tune:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Send tune-up report
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python -m brief.tune

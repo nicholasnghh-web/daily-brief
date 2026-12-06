@@ -1,0 +1,112 @@
+import json
+
+import pytest
+
+from brief import main, telegram, tune
+from brief.config import ConfigError, validate
+from tests.conftest import FIX
+from tests.test_editor import FakeClient
+
+
+def run(cfg, tmp_path, now, **kw):
+    return main.run(cfg, archive_dir=tmp_path / "archive", site_dir=tmp_path / "site", now=now, **kw)
+
+
+def test_end_to_end_fallback_mode(fake_http, cfg, now, tmp_path):
+    ed = run(cfg, tmp_path, now, send_telegram=False, competitor_csv=str(FIX / "competitors.csv"))
+    assert ed["date"] == "2026-12-07" and ed["mode"] == "fallback"
+    assert (tmp_path / "archive" / "2026-12-07.json").exists()
+    html = (tmp_path / "site" / "index.html").read_text()
+    assert "The Morning Edition" in html and "Monday 7 December 2026" in html
+    ev = next(s for s in ed["sections"] if s["id"] == "ev")
+    assert any("Competitor" in st["source"] for st in ev["stories"]) or ev["stories"]
+    assert "competitors" not in ed["health"]["failed"]
+
+
+def test_end_to_end_with_editor_and_telegram(fake_http, cfg, now, tmp_path, monkeypatch):
+    sent = []
+    monkeypatch.setattr(telegram, "send", lambda text, **k: sent.append(text))
+    monkeypatch.setenv("SITE_URL", "https://example.github.io/daily-brief/")
+
+    class Capture(FakeClient):
+        """Answers with a valid edition built from whatever candidates the prompt lists."""
+        def __init__(self):
+            super().__init__(payload={})
+            outer = self
+
+            def stream(**kw):
+                prompt = kw["messages"][0]["content"]
+                first_id = next(l.split(" | ")[0][2:] for l in prompt.splitlines() if l.startswith("- "))
+                outer.payload = {"cover": {"id": first_id, "headline": "Cover", "dek": "d"}, "take": "Do X.",
+                                 "telegram": ["one", "two"], "canucks": "", "markets_line": "",
+                                 "sections": [{"id": "ev", "intro": "", "stories": [
+                                     {"id": first_id, "headline": "H", "summary": "S", "why": "", "deep_dive": ""}]}]}
+                from types import SimpleNamespace
+                from tests.test_editor import FakeStream
+                return FakeStream(SimpleNamespace(stop_reason="end_turn", content=[
+                    SimpleNamespace(type="text", text=json.dumps(outer.payload))]))
+            self.beta.messages.stream = stream
+
+    ed = run(cfg, tmp_path, now, send_telegram=True, client=Capture())
+    assert ed["mode"] == "claude" and ed["take"] == "Do X."
+    assert sent and "https://example.github.io/daily-brief/" in sent[0]
+
+
+def test_dead_sources_dont_stop_the_edition(fake_http, cfg, now, tmp_path):
+    fake_http.fail = {"news.google.com", "coingecko.com", "/scoreboard"}
+    ed = run(cfg, tmp_path, now, send_telegram=False)
+    assert ed["sections"]  # RSS feeds still produced stories
+    failed = ed["health"]["failed"]
+    assert any(k.startswith("gnews:") for k in failed) and "data:crypto" in failed
+
+
+def test_everything_down_raises(fake_http, cfg, now, tmp_path):
+    fake_http.fail = {"http"}
+    with pytest.raises(RuntimeError, match="no stories"):
+        run(cfg, tmp_path, now, send_telegram=False)
+
+
+def test_telegram_failure_still_publishes(fake_http, cfg, now, tmp_path, monkeypatch):
+    def boom(*a, **k):
+        raise RuntimeError("Telegram send failed: HTTP 400")
+    monkeypatch.setattr(telegram, "send", boom)
+    ed = run(cfg, tmp_path, now, send_telegram=True)
+    assert (tmp_path / "site" / "index.html").exists()
+    assert "telegram" in ed["health"]["failed"]
+
+
+def test_stories_not_repeated_next_day(fake_http, cfg, now, tmp_path):
+    first = run(cfg, tmp_path, now, send_telegram=False)
+    used = {st["url"] for s in first["sections"] for st in s["stories"]}
+    seen = main.recent_urls(tmp_path / "archive", "2026-12-08")
+    assert used and used <= seen
+
+
+def test_main_cli_reports_failure(monkeypatch, tmp_path):
+    monkeypatch.setattr(main, "run", lambda *a, **k: (_ for _ in ()).throw(RuntimeError("boom")))
+    assert main.main(["--no-telegram", "--archive", str(tmp_path / "a"), "--site", str(tmp_path / "s")]) == 1
+
+
+@pytest.mark.parametrize("bad", [
+    {},
+    {"sections": [{"id": "a", "title": "A"}]},
+    {"sections": [{"id": "a", "title": "A", "sources": [{"type": "ftp"}]}]},
+    {"sections": [{"id": "a", "title": "A", "sources": [{"type": "rss"}]}]},
+    {"sections": [{"id": "a", "title": "A", "sources": []}, {"id": "a", "title": "B", "sources": []}]},
+])
+def test_config_validation(bad):
+    with pytest.raises(ConfigError):
+        validate(bad)
+
+
+def test_real_config_is_valid(cfg):
+    assert {s["id"] for s in cfg["sections"]} >= {"ev", "diamonds", "business", "food", "ai", "markets",
+                                                    "sports", "fitness", "offduty"}
+
+
+def test_monthly_tune_report(fake_http, cfg, now, tmp_path):
+    run(cfg, tmp_path, now, send_telegram=False)
+    stats = tune.month_stats(tmp_path / "archive", now)
+    assert stats["editions"] == 1 and stats["fallback_days"] == 1
+    report = tune.build_report(stats, "- drop Rapaport")
+    assert "monthly tune-up" in report and "- drop Rapaport" in report

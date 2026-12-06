@@ -1,0 +1,210 @@
+# Nick's Morning Edition: what to collect and how to rank it.
+# Edit this file to tune the brief. No code changes needed.
+#
+# Source types:
+#   gnews: Google News search (q = search query). Best for niche topics.
+#   rss:   any RSS/Atom feed (url, name).
+#   hn:    Hacker News top stories (filtered by this section's keywords).
+# weight: how much to trust/boost a source (default 1.0).
+# keywords.high (+3 each) / keywords.normal (+1 each) boost items whose title or blurb mention them.
+# max_age_hours: older items are dropped. max_candidates: how many go to the editor.
+
+edition:
+  name: "The Morning Edition"
+  tagline: "Nick's daily read: EV, diamonds, business, food, AI, sport"
+  timezone: "Asia/Phnom_Penh"
+  site_url: ""            # filled in by the workflow (GitHub Pages URL)
+  goatcounter: ""         # optional: GoatCounter site code for click stats
+
+# Words that kill an item anywhere (case-insensitive).
+blocklist:
+  - "horoscope"
+  - "celebrity gossip"
+  - "luxury yacht"
+  - "luxury watch"
+  - "supercar"
+  - "kardashian"
+  - "sponsored"
+  - "pharmacy"
+  - "prescription drug"
+
+gnews:
+  locale: "hl=en-SG&gl=SG&ceid=SG:en"
+  window: "when:2d"
+
+sections:
+  - id: ev
+    title: "Charge+ & EV"
+    kicker: "Charging"
+    max_age_hours: 48
+    max_candidates: 30
+    keywords:
+      high: ["cambodia", "phnom penh", "charge+", "chargeplus", "charging", "charger", "megawatt", "battery swap", "byd", "catl", "huawei"]
+      normal: ["singapore", "malaysia", "thailand", "indonesia", "vietnam", "philippines", "southeast asia", "asean", "china", "ultra-fast", "v2g", "solid-state", "fleet", "tariff", "incentive"]
+    sources:
+      - {type: gnews, q: "Cambodia electric vehicle", weight: 1.6}
+      - {type: gnews, q: "Cambodia EV charging", weight: 1.8}
+      - {type: gnews, q: "Cambodia EV sales OR imports", weight: 1.5}
+      - {type: gnews, q: "\"Charge+\" OR \"ChargePlus\" EV charging", weight: 2.0}
+      - {type: gnews, q: "EV charging Southeast Asia", weight: 1.3}
+      - {type: gnews, q: "China EV charging technology megawatt", weight: 1.2}
+      - {type: gnews, q: "battery swap OR ultra-fast charging China", weight: 1.1}
+      - {type: rss, name: "CnEVPost", url: "https://cnevpost.com/feed/", weight: 1.0}
+      - {type: rss, name: "Electrek", url: "https://electrek.co/feed/", weight: 0.7}
+
+  - id: diamonds
+    title: "Lab-Grown Diamonds"
+    kicker: "Diamonds"
+    max_age_hours: 96
+    max_candidates: 20
+    keywords:
+      high: ["lab-grown", "lab grown", "lgd", "cvd", "hpht", "price", "prices", "de beers", "lightbox"]
+      normal: ["india", "surat", "china", "henan", "wholesale", "retail", "jewellery", "jewelry", "certification", "igi", "gia", "demand"]
+    sources:
+      - {type: gnews, q: "lab-grown diamond", weight: 1.5}
+      - {type: gnews, q: "lab grown diamond prices", weight: 1.8}
+      - {type: gnews, q: "CVD diamond India OR China production", weight: 1.3}
+      - {type: gnews, q: "diamond industry De Beers", weight: 1.0}
+      - {type: rss, name: "Rapaport", url: "https://rapaport.com/feed/", weight: 1.2}
+
+  - id: business
+    title: "Cambodia & Singapore Business"
+    kicker: "Markets & Policy"
+    max_age_hours: 48
+    max_candidates: 30
+    keywords:
+      high: ["cambodia", "phnom penh", "regulation", "law", "decree", "grant", "tax", "investment", "cdc", "sme", "enterprise singapore"]
+      normal: ["singapore", "asean", "trade", "tariff", "fdi", "startup", "accounting", "hr", "labour", "minimum wage", "gdt", "mas", "budget", "export"]
+    sources:
+      - {type: rss, name: "Khmer Times", url: "https://www.khmertimeskh.com/feed/", weight: 1.4}
+      - {type: gnews, q: "Cambodia investment OR regulation business", weight: 1.6}
+      - {type: gnews, q: "Cambodia SME OR startup", weight: 1.5}
+      - {type: gnews, q: "Cambodia tax OR GDT OR ministry new rules", weight: 1.4}
+      - {type: gnews, q: "Singapore SME grant OR Enterprise Singapore", weight: 1.4}
+      - {type: gnews, q: "Singapore companies expand Cambodia OR Southeast Asia", weight: 1.3}
+      - {type: rss, name: "CNA Business", url: "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6936", weight: 1.0}
+      - {type: rss, name: "Straits Times Business", url: "https://www.straitstimes.com/news/business/rss.xml", weight: 1.0}
+
+  - id: food
+    title: "Food & F&B"
+    kicker: "Food"
+    max_age_hours: 72
+    max_candidates: 25
+    keywords:
+      high: ["food tech", "foodtech", "new product", "launch", "trend", "f&b", "restaurant", "southeast asia", "cambodia", "singapore"]
+      normal: ["china", "japan", "korea", "us", "europe", "alternative protein", "plant-based", "cultivated", "snack", "beverage", "supply chain", "distribution", "fmcg"]
+    sources:
+      - {type: gnews, q: "food technology Asia", weight: 1.3}
+      - {type: gnews, q: "F&B industry Southeast Asia", weight: 1.5}
+      - {type: gnews, q: "food trends China OR Japan OR Korea", weight: 1.2}
+      - {type: gnews, q: "new food product launch trend", weight: 1.0}
+      - {type: gnews, q: "Cambodia food OR restaurant industry", weight: 1.3}
+      - {type: rss, name: "Green Queen", url: "https://www.greenqueen.com.hk/feed/", weight: 1.1}
+      - {type: rss, name: "AgFunderNews", url: "https://agfundernews.com/feed", weight: 1.0}
+      - {type: rss, name: "Food Dive", url: "https://www.fooddive.com/feeds/news/", weight: 0.9}
+
+  - id: ai
+    title: "AI"
+    kicker: "Artificial Intelligence"
+    max_age_hours: 36
+    max_candidates: 35
+    keywords:
+      high: ["claude", "anthropic", "openai", "gpt", "gemini", "llm", "agent", "agents", "model", "launch", "release", "open-source", "funding"]
+      normal: ["nvidia", "deepseek", "qwen", "mistral", "llama", "automation", "startup", "raises", "valuation", "chip", "inference", "copilot", "robot"]
+    sources:
+      - {type: hn, min_points: 80, weight: 1.2}
+      - {type: rss, name: "Simon Willison", url: "https://simonwillison.net/atom/everything/", weight: 1.3}
+      - {type: rss, name: "The Decoder", url: "https://the-decoder.com/feed/", weight: 1.2}
+      - {type: rss, name: "TechCrunch AI", url: "https://techcrunch.com/category/artificial-intelligence/feed/", weight: 1.1}
+      - {type: rss, name: "OpenAI", url: "https://openai.com/news/rss.xml", weight: 1.2}
+      - {type: rss, name: "Google AI", url: "https://blog.google/technology/ai/rss/", weight: 1.0}
+      - {type: gnews, q: "AI startup funding round", weight: 1.0}
+      - {type: gnews, q: "Anthropic OR OpenAI OR Google Gemini new model", weight: 1.2}
+
+  - id: markets
+    title: "Markets & Money"
+    kicker: "Markets"
+    max_age_hours: 30
+    max_candidates: 20
+    keywords:
+      high: ["bitcoin", "ether", "ethereum", "crypto", "fed", "stocks", "nasdaq", "s&p", "hang seng", "china stocks", "oil"]
+      normal: ["earnings", "rate", "inflation", "dollar", "yuan", "tech stocks", "alibaba", "tencent", "nvidia", "tesla"]
+    sources:
+      - {type: rss, name: "CNBC Markets", url: "https://www.cnbc.com/id/20910258/device/rss/rss.html", weight: 1.2}
+      - {type: rss, name: "CNBC Top News", url: "https://www.cnbc.com/id/100003114/device/rss/rss.html", weight: 1.0}
+      - {type: gnews, q: "Wall Street stocks today", weight: 1.1}
+      - {type: gnews, q: "China stocks OR Hang Seng today", weight: 1.2}
+      - {type: gnews, q: "bitcoin OR ethereum price", weight: 1.2}
+
+  - id: sports
+    title: "Sport"
+    kicker: "Sport"
+    max_age_hours: 36
+    max_candidates: 25
+    keywords:
+      high: ["canucks", "formula 1", "f1", "grand prix", "premier league", "champions league", "nba"]
+      normal: ["nhl", "verstappen", "hamilton", "norris", "arsenal", "liverpool", "man city", "manchester", "chelsea", "lakers", "warriors", "trade", "injury"]
+    sources:
+      - {type: gnews, q: "Vancouver Canucks", weight: 2.0}
+      - {type: gnews, q: "Formula 1", weight: 1.4}
+      - {type: gnews, q: "Premier League", weight: 1.3}
+      - {type: gnews, q: "Champions League", weight: 1.2}
+      - {type: gnews, q: "NBA", weight: 1.1}
+      - {type: gnews, q: "NHL", weight: 1.0}
+
+  - id: fitness
+    title: "Run & Train"
+    kicker: "Fitness"
+    max_age_hours: 120
+    max_candidates: 20
+    keywords:
+      high: ["running shoe", "running shoes", "super shoe", "li-ning", "li ning", "anta", "xtep", "361", "qiaodan", "bmai", "strength training", "marathon"]
+      normal: ["review", "launch", "carbon plate", "foam", "nike", "adidas", "asics", "hoka", "on running", "saucony", "puma", "gear", "half marathon", "gym"]
+    sources:
+      - {type: gnews, q: "new running shoes launch", weight: 1.3}
+      - {type: gnews, q: "Li-Ning OR Anta OR Xtep OR 361 running shoe", weight: 1.8}
+      - {type: gnews, q: "Chinese running brand shoes", weight: 1.5}
+      - {type: gnews, q: "strength training research runners", weight: 1.1}
+      - {type: rss, name: "Believe in the Run", url: "https://believeintherun.com/feed/", weight: 1.2}
+      - {type: rss, name: "Road Trail Run", url: "https://www.roadtrailrun.com/feeds/posts/default?alt=rss", weight: 1.1}
+      - {type: rss, name: "Doctors of Running", url: "https://www.doctorsofrunning.com/feeds/posts/default?alt=rss", weight: 1.0}
+
+  - id: offduty
+    title: "Off Duty"
+    kicker: "Films, Games & Travel"
+    max_age_hours: 72
+    max_candidates: 20
+    keywords:
+      high: ["marvel", "mcu", "avengers", "sci-fi", "science fiction", "star wars", "dune", "trailer", "trail race", "adventure travel"]
+      normal: ["box office", "netflix", "game", "nintendo", "playstation", "xbox", "steam", "hiking", "ultra", "destination", "cycling"]
+    sources:
+      - {type: gnews, q: "Marvel Studios", weight: 1.5}
+      - {type: gnews, q: "sci-fi movie OR series", weight: 1.2}
+      - {type: gnews, q: "video game news biggest", weight: 0.9}
+      - {type: gnews, q: "adventure travel running race destination", weight: 1.0}
+      - {type: rss, name: "/Film", url: "https://www.slashfilm.com/feed/", weight: 0.9}
+
+# Hard data panels (rendered directly; no editor needed).
+data:
+  weather:
+    - {name: "Phnom Penh", lat: 11.5564, lon: 104.9282}
+    - {name: "Singapore", lat: 1.3521, lon: 103.8198}
+  crypto: ["bitcoin", "ethereum"]
+  fx_base: "USD"
+  fx: ["KHR", "SGD", "CNY"]
+  stooq:                      # free delayed quotes; symbol -> label
+    "^spx": "S&P 500"
+    "^ndq": "Nasdaq"
+    "^hsi": "Hang Seng"
+    "cb.f": "Brent"
+  podcasts:
+    - {name: "The Journal (WSJ)", url: "https://video-api.wsj.com/podcast/rss/wsj/the-journal"}
+    - {name: "Business Daily (BBC)", url: "https://podcasts.files.bbci.co.uk/p002vsxs.rss"}
+  sports:
+    favourite_team: {league: "hockey/nhl", abbr: "VAN", name: "Vancouver Canucks"}
+    scoreboards:
+      - {league: "racing/f1", label: "F1"}
+      - {league: "soccer/eng.1", label: "Premier League"}
+      - {league: "soccer/uefa.champions", label: "Champions League"}
+      - {league: "basketball/nba", label: "NBA"}
+      - {league: "hockey/nhl", label: "NHL"}
