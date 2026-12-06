@@ -1,0 +1,647 @@
+{
+ "mode": "fallback",
+ "cover": {
+  "headline": "Lab-Grown Diamond Prices Fall 96% Since 2020",
+  "dek": "",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQm9Sd0J4aWFiMDJOTExMSmtoWUUtTzJGaGhYNmpRY0Fjb2laaGdaWVVYOGF6RHJRV2tESTlESUFrRzlfWWJBRUlvNW5Fb01EdHl1emxPWUlfOG94SVUtb3NIMXNBcURQQ296bHhTSlRzNEExQ3B5cHNEQnd3M2RhaTRuODNZQQ?oc=5",
+  "source": "Wisevoter",
+  "section": "diamonds"
+ },
+ "take": "",
+ "telegram": [
+  "Charge+ & EV: Battery Giant CATL Nears 3,000 Battery Swap Stations in China",
+  "Lab-Grown Diamonds: Lab-Grown Diamond Prices Fall 96% Since 2020",
+  "Cambodia & Singapore Business: France-Cambodia tax treaty: businesses run the numbers",
+  "Food & F&B: VANTA, MOBLAZE gather experts to examine Cambodia’s 2027 business trends",
+  "AI: Quoting Joint statement from OpenAI and Anthropic",
+  "Markets & Money: Strategy And Other Crypto Stocks Slide As Bitcoin Nears $50k",
+  "Sport: Formula 1 News: F1 to race in Abu Dhabi through 2040",
+  "Run & Train: Lightweight Kids Running Shoes Market To 2035: Youth Sports and School Demand Fuel Forward Growth - News and Statistics"
+ ],
+ "canucks": "",
+ "markets_line": "",
+ "sections": [
+  {
+   "id": "ev",
+   "title": "Charge+ & EV",
+   "kicker": "Charging",
+   "intro": "",
+   "stories": [
+    {
+     "id": "aa844cb7fa",
+     "headline": "Battery Giant CATL Nears 3,000 Battery Swap Stations in China",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU0ZXV1lwLWIwbndYYUlWTnB2YnI1amNFSFJuZTVOYjVyRl9jMWdPZkI4aE5vbU1IRjZaeWxwSXIyMlRTZG5NcWp0MGM1UWpBcy13RnVtTDBqX1RQdk8zaXdvVFFxUTVfdDNIRkRWNkExMm90bDBvcVBaUU1nU3U1QnJ3TTgtOVY2WUZ1WmFqdVFGSUVIcUZYbXRsVQ?oc=5",
+     "source": "Electric Vehicles",
+     "published": "2026-12-05T07:59:00+00:00"
+    },
+    {
+     "id": "df9ccc610c",
+     "headline": "CATL, BYD lead ex-China EV battery market as Chinese suppliers' share jumps to 57.1% in January-October",
+     "summary": "The 6 Chinese suppliers in the top 10 saw their combined share jump 12.8 percentage points year-on-year. For details, please visit CnEVPost (cnev.co).",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://cnevpost.com/2026/12/06/ev-battery-market-share-ex-china-jan-oct-2026/",
+     "source": "CnEVPost",
+     "published": "2026-12-06T03:48:29+00:00"
+    },
+    {
+     "id": "5cfee4c4c1",
+     "headline": "Cambodia celebrates UNESCO recognition of traditional Khmer weddings",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdVJrbmRqZVZFR3Q2M2o5bnJ4Y3FYWVphRHowbGJLbkE5WTZVR2xYcWtGMjlpVk5WZUd6ZW9pWk5neGFveTF0UE5VRUVCVVliSk9NWmlLTE9ZZ3k5N2liejRUazM5ZTBaNU1wYi1NRXc0emVnWEhXcHdSdExqSlJpSVd6blozVlpvVkVVNDlfc2l4UVJlU19nOXFGbW90cHJXcDBCb0xB?oc=5",
+     "source": "联合早报",
+     "published": "2026-12-06T09:18:19+00:00"
+    },
+    {
+     "id": "07a191cec5",
+     "headline": "CATL SAIC-GM-Wuling Launch Battery Swapping Network Expansion",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNTFIb083WW5KQ2ItZnc3bFJxc3RraTFwcy1ielBpLVk4bElJbnRIZmNDbU1pTm96dzlaQ01HRGJzeFYzT1hOeTZtZXh6MHpKTFNFMHZYR3NmZXg1WkYyVFA3YzNwTGVWeUV5LW54a1VhRjhBUktoaXZMU3VCaTkxSklSWmEtNVJxalcyZjZBUFl3VXpmekNWdGRxZFM5NktWcFR1Sk8wQWNxck92Y0VwUktKNkd0VmFRUVNEd2IydHJ0Z1VVN2xKS2JwVTk1d0JCT3NBZm9YaEhBMUVSSXNaeA?oc=5",
+     "source": "Fuel Cells Works",
+     "published": "2026-12-04T15:10:00+00:00"
+    },
+    {
+     "id": "03d4e2d384",
+     "headline": "Inside Norway's Fast-Charging Solid-State Battery Push — And Why U.S. Factories Keep Hitting Permitting Delays",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOY0FjUG1QdFVsZnhzaTNOT29BRklQUlVHOWN0bVlIVXBSOEk1eUlLNy1qc3NzOGhHUXBkU0NwS2JpaV9pZEZac1NDV1VRZ3pqb2xsTTY1VElvekRXZG43UzVMdkh5TnIyME9DQ0JnejZCYjRzYUVmYUFocDYtLWpkb0xR?oc=5",
+     "source": "Engineerine",
+     "published": "2026-12-05T12:08:20+00:00"
+    }
+   ]
+  },
+  {
+   "id": "diamonds",
+   "title": "Lab-Grown Diamonds",
+   "kicker": "Diamonds",
+   "intro": "",
+   "stories": [
+    {
+     "id": "82b06bf0e1",
+     "headline": "Lab-Grown Diamond Prices Fall 96% Since 2020",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQm9Sd0J4aWFiMDJOTExMSmtoWUUtTzJGaGhYNmpRY0Fjb2laaGdaWVVYOGF6RHJRV2tESTlESUFrRzlfWWJBRUlvNW5Fb01EdHl1emxPWUlfOG94SVUtb3NIMXNBcURQQ296bHhTSlRzNEExQ3B5cHNEQnd3M2RhaTRuODNZQQ?oc=5",
+     "source": "Wisevoter",
+     "published": "2026-12-06T08:43:00+00:00"
+    },
+    {
+     "id": "af1144f828",
+     "headline": "Rare Carat and IGI Introduce Light Performance Report for Lab-Grown Diamonds",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNal9neHowUHgwMngxNHZ3clpyR0FFeFlfOGtkeTgybGtnYU5ZU2doU2FOOXFLdnNTa0FEdjQwZXlfcW1yaWNLTEh1NWZVSi0wRFg1bklwVGs4cXc1T3dQTjVXNmcza2hnaVVON0VCMktWLWo2R3hFUVNQTElBYmw4OVZ5eHdVTWRMUU5udVBoRzUwSVBadWlVUzViZDVkVHB2SDIyVTFaRTNmTkRaUnZNcTlSMGY3TWZtMWRaTmMtOWNpQWgx?oc=5",
+     "source": "Centurion Jewelry Show",
+     "published": "2026-12-05T16:14:35+00:00"
+    },
+    {
+     "id": "ced95e0ba7",
+     "headline": "This affordable brand is bringing lab-grown diamond jewellery to the high street",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWXJKMVYzYlFkeWpfaUFVTWFfczFjM3hQWWdPSkNhdHlvdmlCeDJsSnR4Qk9nMWNyZlVORFNOTXRRUndRaW9EekhSMGRjU01NU0xOMm9FWE5CeXJlblRMNDNVWGp2ZDZPMjFULW01QkstUnE3TnNtY0MxSTE4MzVPVlZnNUFzMHgwWDZwU0pLYjNXUWdGX0s2RHRZWldRZjQ?oc=5",
+     "source": "London Evening Standard",
+     "published": "2026-12-05T15:11:53+00:00"
+    },
+    {
+     "id": "636ed3bff8",
+     "headline": "Selling Your Old Gold Jewellery? You Could Be Losing Hundreds of Pounds in 'Wild West' Market",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbERReXRsOUhXRFdjNE1fejlRbm1jQXZSVVdqc0RqQ0w4OFR4UGwxYlQyZDBTY3B0N3gwaGVYVVhUUzRKMmQwazBWTDJVeXRNdE5zZlI5Tm81MW5naEpYeGhKZDF2dTh3amxERndtUHpfOW5pM0ZtSG5OcnQzN1E5UDhZc2FUQmY5VHBzU2F3?oc=5",
+     "source": "Fashion Times UK",
+     "published": "2026-12-05T16:02:09+00:00"
+    },
+    {
+     "id": "b595ad7ae4",
+     "headline": "2026 Wholesale Diamond Guide Released for Houston Buyers and Sellers",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSG1HRWFrcEhaOGFqTEZBZVUxQ3hpbUQ1cUFqZ2cwclYwTWdkS2IxaVRCbnNFSnhFcmVpOTMtdno4TGFCYmNzTG93cDg2aEc3V0l1NzRkc1BvYVpDeFNEc0R3eTNpRGoxNnBDN3NjdWxoNU5JeTMyUjA5YkV5MXlRMDlzSEFrVFBLYk9fOXBvWHhWTXhEWTNPdlNhNUZFUHdKRVdDdTQ3VnJQaWlwUHpoX3JnOXItdkFsNnMxbnVObw?oc=5",
+     "source": "TradingView",
+     "published": "2026-12-05T01:17:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "title": "Cambodia & Singapore Business",
+   "kicker": "Markets & Policy",
+   "intro": "",
+   "stories": [
+    {
+     "id": "04fa796315",
+     "headline": "France-Cambodia tax treaty: businesses run the numbers",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTVNhdHpSVlVvcWFUamVDa3RYd0czQmtNQ05KdjFpbU1WeU0xaXBsNFZIN1pyQ0VpMFlma2EwXzZNZ3Z3VFpvMHRNWTVTWHBhU0ppVFAyQkZJbjZUUmV5N1k0a3N6TDRlWnZtaWZTbEZCaUxpUWU0MVBfcVZ1Ym1YVDFnUlVHZnFjRTNyRk53RGxwZ1E?oc=5",
+     "source": "Cambodgemag",
+     "published": "2026-12-06T02:17:39+00:00"
+    },
+    {
+     "id": "0f4d62f188",
+     "headline": "Cambodia joins GMS talks in Hanoi on regional investment and digitalisation",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMnEtQ2k5Tzh5OTBCemhYNG5XdFFqNGRmczdUN3dHTkF4dTVMcWlDTThfYkI0M2xFTGtyRUM3amhSZHlCLXR1QXo5UTJfTXJBcGVLRVpBVGRFeFhlTzZHejJSSUFTRjRidWFjNzQzdUw2OS1jQlBJajVGUjVQM1hYZ1JkS3FXcEthRnZhRV83MFZnVk04WldJbUI1SDhCcDYxSjBaT21xczRpc0VjbEpiejBORQ?oc=5",
+     "source": "Khmer Times",
+     "published": "2026-12-04T23:42:07+00:00"
+    },
+    {
+     "id": "39e75f5f36",
+     "headline": "MoC engages universities to boost student participation in Cambodia trade expo",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNelBmR1BjTnRHSE9vdHFCdm1FQ2t0OGNKOGpWeng3dXFTS1FoclJQMmJDLUZIZHg4YUpCUFNtZU1Nems3d2pGQkN1dC15UFdvVllqd0htSEM2ZkRmeXg0c0hhdGhRZExmc0wwdWVVb1RQd3N4eFdWNlhnNlZYUzBkWUx5ZVJBUkk1VDFpMlNxb1lrRC1wNUY2YUZLN0hpTEJ3OFdOa0FMRmR6S29FMWVpWXBrc0I5SXcxTGc?oc=5",
+     "source": "Khmer Times",
+     "published": "2026-12-05T23:04:32+00:00"
+    },
+    {
+     "id": "13f0307083",
+     "headline": "VANTA, MOBLAZE gather experts to examine Cambodia’s 2027 business trends",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQREZsd1dBMTVRTm11SXJFVVhjWVJMRm8yWnQwcm95WHZGMTI4VVl4LTl0S0lZdkZGSWNOLTZXbVFSdXZCSEtOVTZ2RXZqNHg2T1AtU1VnQWZCZXFmMTZwRFBjRjBmVnpkZEFielRpaTkzZm5OUFc0Rl9ub213STM2SDFlaHl5djNsNDZBckpJalpPVndURkcxMWpNTUJCbWZqOHM4dXhVYXdUQ2M1MDFj?oc=5",
+     "source": "Khmer Times",
+     "published": "2026-12-06T13:13:32+00:00"
+    },
+    {
+     "id": "a1ecacc2b1",
+     "headline": "Oman and Singapore: expanding trade, investment herald a new era of strategic economic cooperation",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcmFiY2psbWJSSnVZOWkyZ3loNU1feHJQclRBNVBrTEU2Vk5ZUHBMVFlZVGlaVUhLTUFvQmREZlhCb1RZWUtNMkhIZG8xbE9KbXpxMTdmX2lib0t4SS1STG43ZUEzUkI3WXM5c1hkMDY3NmMxY2pmZk5ES3N1VHFuTlRzR3pVYTUwc2ZhR1lLRFFRMV9Qd2NMMTN0c2QyWXV2UnhDV2RReW9jOW5HbjctUzY4R2dvYWNOMFptZmVtemp3OEZmajVVWmhDWGZMdEhr?oc=5",
+     "source": "Times of Oman",
+     "published": "2026-12-05T03:35:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "food",
+   "title": "Food & F&B",
+   "kicker": "Food",
+   "intro": "",
+   "stories": [
+    {
+     "id": "13f0307083",
+     "headline": "VANTA, MOBLAZE gather experts to examine Cambodia’s 2027 business trends",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQREZsd1dBMTVRTm11SXJFVVhjWVJMRm8yWnQwcm95WHZGMTI4VVl4LTl0S0lZdkZGSWNOLTZXbVFSdXZCSEtOVTZ2RXZqNHg2T1AtU1VnQWZCZXFmMTZwRFBjRjBmVnpkZEFielRpaTkzZm5OUFc0Rl9ub213STM2SDFlaHl5djNsNDZBckpJalpPVndURkcxMWpNTUJCbWZqOHM4dXhVYXdUQ2M1MDFj?oc=5",
+     "source": "Khmer Times",
+     "published": "2026-12-06T13:13:32+00:00"
+    },
+    {
+     "id": "3214b94de5",
+     "headline": "Cambodian trade official attends BIFOCO product launch in Vietnam",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQX0ktVHpsbElwN3YzRHpNWVdzdUh1OW5KdUR1SGJpVUtYaVNDYm1qUllFT3N1bXpJVTJQU1ZBMHlTM2w4djZiYmhseGRUaDZIbE81a0QtRzlHSV9UY2RFMXdzTkxid1l5aFI0c3owR3BjcnhrR2VPVFRLWUdDX2pJZl8wb3lVdUJidFkyMi1pVkpkNWRNdXg1N1JQTjJEeS1HRU92Qm5iN0o?oc=5",
+     "source": "Khmer Times",
+     "published": "2026-12-06T13:17:57+00:00"
+    },
+    {
+     "id": "44d4855935",
+     "headline": "Aussie tradie warns against trend of importing vital home product from China",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaDZxWWtPemhENnctZW9DVjNBQlZPQmxQUEpqSWNvelNHM1BDaTF0ellLVUxtZVl4S2V4eXdEc1MzbEgxV0ZuUi1LYXhpelV6d2VyMl9tQ0M0Skw4SllUbXl2VmotcDg0OWR3dXJkVUEtNS0wOUh4M3lNTld4UHBCT05jcmRJc2JVMWQxRVU4eE5mYjZKX2pueEZQZmMwbXl5Q3k0VjEwZXk5Z1pmcTA3b3lreTNpTjJY?oc=5",
+     "source": "Yahoo News Australia",
+     "published": "2026-12-06T06:00:00+00:00"
+    },
+    {
+     "id": "5d665456cc",
+     "headline": "The rise of China's 'One Person Companies,' the AI-fueled trend masking youth unemployment",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQcVJVek16Qk9lVHUzbVJVN1lBY0UwUUgydXdna2RlNjdTSzd2c0l1dXowMy11VklXenlyQkRCOFVxMDVBdDJMaS1RdVhOTjRzRGdWOHVLdDNuNlEtZ1FMWG9Vdk5oeVJfNEFtVWlPNjY0T2NCb1cydDFHMTdsR2NsZVQyWmNOVHdjXzhHOW1MOFNobDNRQ0lOUVlDLTh6Q09NZTJUeXZZc25MWEVBZEstMEFxaDBQUEhhd3NzVUE2NWpFaTZvMXNlRlpfWHIwOHA0OE9feDRaY2Ftb2RwalI0RTZ1SnYxTmo5M1k2Wg?oc=5",
+     "source": "Le Monde.fr",
+     "published": "2026-12-06T11:50:07+00:00"
+    },
+    {
+     "id": "e311657c50",
+     "headline": "Japan falls for India's biryani; dish named 'Food Trend of the Year 2026'",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPY2tTOUltQXk1VnN5a2ViellRZm1CWHdYZWdGcjF6c2k1MzdGNzAyUFNUbmdYM2hIakprWkVXdEpULWMyYThjMnlRdVJPZlVWenhoaUVCa2RaQmRUQ1hvSmlzVlFDSkE2emswR0NYaDE5NEdKa1hlMFI4dFJpOE9mSlREenZ0ZW1scmE4Z2xIMUtZNi12ZWNuYW5weEdzQW14NEdQY2U1WFJiZWpkVGstdVZMNjEtYmFzRFpQSkI1YlBhWjDSAcgBQVVfeXFMTXFMVk13SEM5R1gtSUlDNzVLUHhUMkZLVEJRYm02OFZuanhqbTV2QlJZbURreGoxYU50VklCSnFpVTJqeWJtanhpTlltV1Y4Yjd3bWgzdS1FOWR1OUdqeW1Pd0kwLTFSU1dBUTdMR1VvbW5tR3JBWmVuR2U5NkdsWks1SDMzTndtckFxM2xtZ1A0NFNjLUc4SHVDS0FiN2ZYVnZ6TzJqcXdsTmt6dDdvSGRNdVBlaXVHRllyS1NOQnkyWklSUk9MMmM?oc=5",
+     "source": "Mathrubhumi English",
+     "published": "2026-12-06T08:29:38+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI",
+   "kicker": "Artificial Intelligence",
+   "intro": "",
+   "stories": [
+    {
+     "id": "eae8be8904",
+     "headline": "Quoting Joint statement from OpenAI and Anthropic",
+     "summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. [...] We strongly support the government’s…",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+     "source": "Simon Willison",
+     "published": "2026-12-05T18:13:53+00:00"
+    },
+    {
+     "id": "78c9d60c21",
+     "headline": "datasette-llm 0.2a0",
+     "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai # Paste key here Previously you needed to use LLM directly,…",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+     "source": "Simon Willison",
+     "published": "2026-12-05T23:12:52+00:00"
+    },
+    {
+     "id": "ae81766597",
+     "headline": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
+     "summary": "In a joint statement, OpenAI and Anthropic have officially confirmed for the first time that their unreleased models found vulnerabilities in parts of internet encryption. What's new is a concrete deadline: both plan to transition their own systems to NIST post-quantum standards by mid-2027. Which algorithms are affected remains secret. The article OpenAI and Anthropic confirm unreleased AI…",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
+     "source": "The Decoder",
+     "published": "2026-12-05T20:04:56+00:00"
+    },
+    {
+     "id": "e4b510f532",
+     "headline": "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents",
+     "summary": "Freehand gives language models a Bash shell and lets them manage their own memory. In tests with top models from OpenAI, Anthropic, and Google, it beat the developers’ own harnesses in all 11 comparisons at about half the average cost per task. Smaller models scored higher with fixed instructions. The article The \"Bitter Lesson\" lesson now applies to the software that runs AI agents appeared…",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/",
+     "source": "The Decoder",
+     "published": "2026-12-05T20:00:14+00:00"
+    },
+    {
+     "id": "145723ac7c",
+     "headline": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
+     "summary": "Chinese AI developers are increasingly targeting Google’s new Gemini 4 Carbon and Gemini 4 Neon models for distillation after OpenAI and Anthropic tightened safeguards on their latest models, The Information reports. The article Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models appeared first on The Decoder .",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
+     "source": "The Decoder",
+     "published": "2026-12-05T16:07:52+00:00"
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "title": "Markets & Money",
+   "kicker": "Markets",
+   "intro": "",
+   "stories": [
+    {
+     "id": "772759c75d",
+     "headline": "Strategy And Other Crypto Stocks Slide As Bitcoin Nears $50k",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9FZFZUNkg1MS1BUEVhTmloMV9DTXhuRUdqSEtaaU42bnlFTVJaUTBBd0RsV3p0c3cydVc3LVBoTHJNQ0MtWnB0cktCb3ctLXJLSl9oNVFuaGp4aHVBRTNTN2lVenRPU3Y5TnBhRzg4NkFwR0l2X2FxN1VoOA?oc=5",
+     "source": "Bitcoin Magazine",
+     "published": "2026-12-06T11:20:19+00:00"
+    },
+    {
+     "id": "e491e75fdf",
+     "headline": "It’s not just Bitcoin. 6 crypto stocks hit hard by AI fears today.",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5IWE9kZFh5ci1yQ0EtZmJ0Y1ZMSkJFX19NUlV6WGRVZ0FWaTN2T2Y0a0tQd0NWamdXMVdpbDhDRFZJN0E5amJISmxhT3NGZmVTVGszeV9tcjhDTEtqLUZocl9KOUlYeVdHSTRWRV9LYw?oc=5",
+     "source": "Mashable",
+     "published": "2026-12-05T16:52:30+00:00"
+    },
+    {
+     "id": "1721d50f12",
+     "headline": "This Stablecoin Is Now Worth More Than Ethereum Following the Crypto Crash",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOEF0NWlyaFZoS0N0dXVDR3RxWGZGVEJEb0xndnZzdnVCX3pIZFhMS3V5S0poYjZQVVhVdG93YmY1NV9seHVvMVFUcWpfWEZrVm8wTU5obXg3c2JzM1h5QXpmWGxRRnJMc3pOeDBweWs2dEd4NGFaVXMxd0xZbnJiaFR0LW5jSUluR2pHbmRac2tUalNOU1FMRnBvQTdtQnhN?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-05T15:01:08+00:00"
+    },
+    {
+     "id": "13e9f9c3de",
+     "headline": "Why Is Ethereum Down Today? Ether Drops to $1,253.93 as AI Stock Sell-Off and Quantum Fears Hit Crypto",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONFowd05nZHZBcnBlVTExQVpXYUg4UGhtR25KSXVqR3k2WmV6T3o1dy1DdEx1dlFDaVJYZDBsNjlUT2sxYXRnbXVuSFZMZGpsb1BZQk9LTExaaVhIUmw3bmtwSWtPT1Yyc1JoMmo5ZTRVQl9TMDZjb0tsN2VhbTlOMUtnWWVNZ19IQ1VSb3VCWmt0WTllQWc2djQyZTF6ZkQ3UFZrRVBYbzVmUmw3dTlj?oc=5",
+     "source": "Around Prague",
+     "published": "2026-12-05T13:13:17+00:00"
+    },
+    {
+     "id": "16a3118ef7",
+     "headline": "Ethereum Price Prediction: Could ETH Repeat Its 94% Crash From 2018?",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQX2tHa1ZUdnVISlY0MERmWnJpNmM2NUE4REU3bElyREhpZ1BIVlYtMGdoVVBLMHN1bUZ6b3dfRXkxemd0Z2NUd3dkLTZLMG13T091TXJ0Z2huZFJGTXVHOXN0WHBBT0RlX0J3WUJNRWFEOFJ6QXc1dkVCRXVrdkhJZ25QeUR3eVBScVd5VXhUa0hTMEFULWplUA?oc=5",
+     "source": "Coinpaper",
+     "published": "2026-12-06T12:41:54+00:00"
+    }
+   ]
+  },
+  {
+   "id": "sports",
+   "title": "Sport",
+   "kicker": "Sport",
+   "intro": "",
+   "stories": [
+    {
+     "id": "9982baf68d",
+     "headline": "Formula 1 News: F1 to race in Abu Dhabi through 2040",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLUpIdXlaMHpLbGVzSl94Z2Y5V2o5ZUJCQTg5dGlDaVRyNG5UQWJPY1lGRlhIaWUybmpYa0JjU3JaX0dXZllZQnJmSURFRmoxQUY4YXUydGNkN0p6bWZFT3UwcmE5eVlBclhENzBJR1FjOEIwYUgtZHhubmZCUlRLd3kyWVJCODFQdVpFbGNNRllteXFr?oc=5",
+     "source": "AutoRacing1.com",
+     "published": "2026-12-06T13:21:44+00:00"
+    },
+    {
+     "id": "333414be80",
+     "headline": "Canucks Coffee: How the NHL chase consumed Chase Wouters",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQREtGNlNvZ0FUZHJqR0lidVV5MmROZmlPNHk4Wk0zdVJqc2xHSVhIMjRWX3FQSVpLZjZXY0RaMzFfMFVWQkN0YzQ5d0hpWXRvSGgyZ01EWXduelR3cWtVN2hWRUFXRllONUFxbXUyTmdKZWE4bjg5MWdKVWctZ19JOTdKX0FlZGpqREk3bi1nYWJTdEtPTXlCU1N0UWVtRmsySGNzemJBeFJoeVUxUUNHS3ZuZw?oc=5",
+     "source": "Vancouver Sun",
+     "published": "2026-12-06T13:00:00+00:00"
+    },
+    {
+     "id": "1708704943",
+     "headline": "Formula 1 News: Red Bull reserve Iwasa admits F1 dream is running out of time",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTnZXdzU2STBmSUFYMVh1ckFUVERyUVNIY21laF9JVmg2OFdOVEtwSjJ3ajdiTGd5aTAzV3Y2TDNUa3JKZm51S2ZuYl9mWUtZYVdjUzFxN2JtWmozeXU4U0tlTkJld2JON1J2cTdBR2hqaGcxSFBZandWWWNqa29mSTZnRlp5VG9BUEVsUVdVVDM3aFZaSnBGM2VuY1UyZ2JjT2FyaVR1aDVOX3BOX0xR?oc=5",
+     "source": "BVM Sports",
+     "published": "2026-12-06T12:02:27+00:00"
+    },
+    {
+     "id": "f5fca0e905",
+     "headline": "F1 Abu Dhabi GP LIVE: Race updates, results, stream and highlights from final round of 2026 Formula 1 season at Yas Marina Circuit",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPNkVMVXYwemtYbmtrUEcwbU1iZEJMdHBIOWVVV3I4SHZ3dzgyZW1kVHRyT1lnWkdqOThZbnRRaWF2OHBvd2p3Z2dDcUJadERaN0FWeHF4LU5XVjNNYXNBNHlRY2V3dF9JQXJPbTRHRTdNd04zbW5UbV9jVmExZ1Yza1JCT3Byb2phRnJiX3h6R0pHUE85NF8zanFweWZtTUxwN2dmeHhhdkFJT1MzMUpEYkNlczg0ZEpFckpCRE9rX3ZDaVo4WF95X08zdy05OFRPOVpLTTRsVUFINFI0YWc1OTFCN2prZ18xWXdPcnE2R1dXM1BqVkRaZUFlLVdMbVcxY2h5bHpB?oc=5",
+     "source": "Sky Sports",
+     "published": "2026-12-06T11:28:08+00:00"
+    },
+    {
+     "id": "ed6047c02e",
+     "headline": "Abu Dhabi Grand Prix extends Formula 1 deal through 2040",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTGdZWnU5SWY4MkdSQmdUTWJQR1VldUVrbzlSQndWbzk1VWtadjl4d0Z3U2dJeThnN2pLVHFMVFpmWUhrME9JTnBjRXlIQnkwYlNYUWlDcG95QWRsbUJocVczQ1p6aWdFdXg0RHZFM2VFWEQ1ZUZFOS1FUmR5VUN1TVZUME45YWlFNTZqVndEWEpEbHlEMkNR?oc=5",
+     "source": "Grandprix.com",
+     "published": "2026-12-06T11:22:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fitness",
+   "title": "Run & Train",
+   "kicker": "Fitness",
+   "intro": "",
+   "stories": [
+    {
+     "id": "e61716c8e7",
+     "headline": "Lightweight Kids Running Shoes Market To 2035: Youth Sports and School Demand Fuel Forward Growth - News and Statistics",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNSmZIUlhlYW5MTldWbjRUUDEyRFh6aWRkV0k4LUdTMThMclhQR2N4ODBZbUR1LTBYZ3pPX0drcENPNHRJS3hac3Y3RHo5ek1OTmQ1bXhBcDlwenJUaF9tdFNOY25uTks4c2hpYjJZenJTVlk2TDgwTEZNV01sNl9EZlI2c1JITkJFcXc0cjRVMTVpc3BmaV9RZWZ1QU9IVHVLNDJIUGUwZVlfcHNIcV9xMnZfM0gyZnpIQllrY3Zmb1NXMjFRTFowT1NvbVJSbWRISGlXOS13dnRUbUFSRVRnZlE3NTdUMVlCcXYyVTlB?oc=5",
+     "source": "IndexBox",
+     "published": "2026-12-04T20:06:05+00:00"
+    },
+    {
+     "id": "4fa679f665",
+     "headline": "On Transforms LightSpray Technology from Elite Running Shoes into Scalable Global Business | The Frontline",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB1dDJXZzduYVJfLTFPVVBmcG5VWC1pQUV4amUyVHpIQTBUbmtVRjU2czhMc1FlRExDcjdPOENjdlBCcUxaeWEwOTJRZEVPV3VZUFpF?oc=5",
+     "source": "36Kr",
+     "published": "2026-12-05T12:55:10+00:00"
+    },
+    {
+     "id": "cd76e8cb9f",
+     "headline": "361 Mega3 Pro | Video Review",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1JcjdRYk5PSFViaGFqNGh2QW1TVk9KcnJQTHJIQ0N5RnVBZTRkajl0eUNYSk9CXzY5MjdSNGJSRWtHdmtfSU4wT2syT3pXRGhFcGZvV1RnVDU5NWFnd2pJRXNrWl9fbnl3dDk1Z3FtOA?oc=5",
+     "source": "Believe in the Run",
+     "published": "2026-12-05T17:10:32+00:00"
+    },
+    {
+     "id": "9228564a9f",
+     "headline": "Qiaodan Leili 2.0 GT Review",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9icnVwbVRwaWtrbllaU0ZLNEhkTnhXbDVmRlJnRDdlaWJPR29RS0xRRmhRMXotN3VTcG9BWjVoaFdHeWlRQkwyNFdtUndJUjNmWHV5RVRuaDVaRTh3c3FGdG9SZUswWGFRMWJfeE51MHliU1k?oc=5",
+     "source": "RTINGS.com",
+     "published": "2026-12-05T02:39:05+00:00"
+    },
+    {
+     "id": "3a134a55cf",
+     "headline": "Nike Extends Shanghai Marathon Partnership to 2031",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPT1VRNXVvU2lVV3E5a0hOSjR0UWJKSWVDQVZ4LUJLLU1nZzZmSlpUdmNUQXpaWG84TUZ5b2l0eGM0SHlpVVBnZERuNzNEbHNGdG9fZzZKTHhfVEZ3MmlNTEItVGV6OEZTMUpMWElVUXA4VExRVUM4QW53ZTJLb2dxQmVTeDBXMnVKbTE5WXc4VDlLb1NyU2ZmV1dWWG1KbE5URU5GR3dB?oc=5",
+     "source": "WWD",
+     "published": "2026-12-04T17:25:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": "offduty",
+   "title": "Off Duty",
+   "kicker": "Films, Games & Travel",
+   "intro": "",
+   "stories": [
+    {
+     "id": "7173de8114",
+     "headline": "Marvel's Wildest \"Avengers: Endgame\" Callback Revealed: Shang-Chi Was the Online Gamer Thor Bullied to Tears",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9MN0R6Smp1RjFmTjNCSFR2WFYzZzBoeG5lWnRnRDViYkZ6NWEzZ1dZUHRXelJTS2x6UE9VdHN0VWl0Tm5mcjhqV19MODNxcnp0?oc=5",
+     "source": "玩具人 TOY PEOPLE",
+     "published": "2026-12-05T21:05:12+00:00"
+    },
+    {
+     "id": "984d92a26f",
+     "headline": "‘Avengers: Doomsday’ and ‘Dune: Part Three’ Eye Huge Box Office Openings",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNM3pmNTd3M2xxWTgtMUJ3QllFY3dWa1dhaUlCbUZqSmFmVHZ6VVlOWHQ4YmNRSktTek4yM2U2ZklVRnM3UVd2dmwzekhhNmI0b0tGOXVFQ3gzaHVyNWw3V05kNDZzSzBYc2pudkh1bHRZSHBGWjgzV2cxREp3VXd6TldDZFh4a004WFRpN2gyai1CUQ?oc=5",
+     "source": "Popped News",
+     "published": "2026-12-05T17:00:00+00:00"
+    },
+    {
+     "id": "2a7e001e09",
+     "headline": "AVENGERS SUNBAENIM 🫰 Hollywood stars Chris Hemsworth and Chris Evans arrived in South Korea on Sunday for the global promotional tour of their much-anticipated film, \"Avengers: Doomsday.\" The Marvel movie is set to hit…",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNal91SGxwV0hOV3YxY0p5SG9HQU1DZE9pTEIwZEhGY1ppYVVBcHlrYTZPVENjUFdvVEs1Rl9nRWdfcGpsX3E5OXRZdFJuby1mS2JGb1pjbXN5QVpuX0JydWVqTENaRnUzX3ZJREU4RGdRV3RkUDh3VzdlZksyMklYWWE4eVhzSE9qZ2g0R09Cb3JaZy1FMU9Bb0JhWXd5SXRHWURXZF9SeW42ajh4RVJDVVg2bkdfR281SVhpS0NfUGFGQUkyZzlLd3FudHJnX2VoLXBFTE91RElaZ2gx?oc=5",
+     "source": "Google News",
+     "published": "2026-12-06T11:46:36+00:00"
+    },
+    {
+     "id": "a2092d80b8",
+     "headline": "Avengers: Doomsday: Marvel Fans Are Convinced They've Spotted A Telltale Sign Of Reshoots",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBvYzNtbzN3NU5RcmMxYlVpeW5TSThOMTJVY05TUk43X1Zab2dtNW9MQW5LV3c0TnNzdG5KNXl2OTF5WDg0b1ZmeUd6MnVGTkxyVHF4UjkyWTN4Z19mYmpjSQ?oc=5",
+     "source": "IMDb",
+     "published": "2026-12-06T09:01:52+00:00"
+    },
+    {
+     "id": "46d67336e1",
+     "headline": "Avengers Doomsday Trailer Signals Danger for Loki at CCXP",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBmbnZSYlotNVVPTHdnR0J3WG11QW9PZ1JKRHZPVDRNU0xlR0JydFlJYmRoZzFIazdIaGF4QldKdzhvSjRDdm9jY1l1SDRRU1l1SjFmbFk4bHcyUTlQZGhj?oc=5",
+     "source": "Peradaban.id",
+     "published": "2026-12-06T07:35:03+00:00"
+    }
+   ]
+  }
+ ],
+ "date": "2026-12-06",
+ "date_label": "Sunday 6 December 2026",
+ "edition_name": "The Morning Edition",
+ "tagline": "Nick's daily read: EV, diamonds, business, food, AI, sport",
+ "goatcounter": "",
+ "generated_label": "6 Dec 20:29 +07",
+ "data": {
+  "sports": [],
+  "weather": [
+   {
+    "name": "Phnom Penh",
+    "hi": 34,
+    "lo": 25,
+    "rain": 55,
+    "label": "Showers",
+    "icon": "🌦️"
+   },
+   {
+    "name": "Singapore",
+    "hi": 33,
+    "lo": 24,
+    "rain": 100,
+    "label": "Showers",
+    "icon": "🌦️"
+   },
+   {
+    "name": "Vancouver",
+    "hi": 7,
+    "lo": 4,
+    "rain": 62,
+    "label": "Light rain",
+    "icon": "🌧️"
+   }
+  ],
+  "crypto": [
+   {
+    "label": "BTC",
+    "price": 46539,
+    "change": 11.32
+   },
+   {
+    "label": "ETH",
+    "price": 1428.08,
+    "change": 11.17
+   }
+  ],
+  "fx": [
+   {
+    "label": "USD/SGD",
+    "price": 1.295252
+   },
+   {
+    "label": "SGD/USD",
+    "price": 0.7720505353398411
+   },
+   {
+    "label": "USD/KHR",
+    "price": 4081.130861
+   }
+  ],
+  "indices": [],
+  "podcasts": [
+   {
+    "show": "The Journal (WSJ)",
+    "title": "Jensen Huang’s Rough Week in Washington",
+    "url": "https://video-api.wsj.com/podcast/rss/wsj/the-journal",
+    "summary": "The CEO of Nvidia faced grueling hearings before lawmakers this week, answering questions about illegal chip smuggling to China and his affair with a suspected Chinese intelligence asset. WSJ’s Amrith Ramkumar breaks down the testimony,…",
+    "date": "2026-12-04"
+   },
+   {
+    "show": "Business Daily (BBC)",
+    "title": "Taking Stock: Jensen Huang in the Senate and remembering Warren Buffett",
+    "url": "http://www.bbc.co.uk/programmes/w3ct8gbb",
+    "summary": "Jensen Huang, the embattled boss of US chip designer Nvidia, testifies before senators about what he knows about the smuggling of highly sensitive Nvidia computer chips to China. He was also grilled about his relationship with Alice…",
+    "date": "2026-12-03"
+   }
+  ],
+  "team": null
+ },
+ "health": {
+  "ok": 61,
+  "failed": {
+   "Rapaport": "https://rapaport.com/feed/: HTTP 403",
+   "Khmer Times": "https://www.khmertimeskh.com/feed/: HTTP 403",
+   "Green Queen": "https://www.greenqueen.com.hk/feed/: HTTP 403",
+   "Doctors of Running": "https://www.doctorsofrunning.com/feeds/posts/default?alt=rss: HTTP 404",
+   "data:indices": "https://stooq.com/q/d/l/: ConnectTimeout: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=%5Espx&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(host='sto",
+   "data:team": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/van/schedule: HTTP 403",
+   "data:F1": "https://site.api.espn.com/apis/site/v2/sports/racing/f1/scoreboard: HTTP 403",
+   "data:Premier League": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard: HTTP 403",
+   "data:Champions League": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard: HTTP 403",
+   "data:NBA": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard: HTTP 403",
+   "data:NHL": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard: HTTP 403",
+   "editor": "no GEMINI_API_KEY set: headline-only edition"
+  }
+ },
+ "stats": {
+  "candidates": 225,
+  "sources_ok": 61
+ }
+}
