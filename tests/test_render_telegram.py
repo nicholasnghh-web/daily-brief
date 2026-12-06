@@ -10,7 +10,7 @@ def edition(date="2026-12-07", **over):
         "date": date, "date_label": "Monday 7 December 2026", "edition_name": "The Morning Edition",
         "tagline": "t", "goatcounter": "", "generated_label": "7 Dec 06:31 +07", "mode": "claude",
         "cover": {"headline": "EV imports <surge>", "dek": "Big jump", "url": "https://a", "source": "KT", "section": "ev"},
-        "take": "Watch imports & prices.", "telegram": ["EV imports up 40%", "BTC <100k>"],
+        "take": "Watch imports & prices.", "telegram": [{"text": "EV imports up 40%", "url": "https://a?x=1&y=2"}, "BTC <100k>"],
         "canucks": "Lost again.", "markets_line": "Quiet.",
         "sections": [{"id": "markets", "title": "Business & Markets", "kicker": "Money", "intro": "",
                       "stories": [{"id": "m", "headline": "Stocks rally", "summary": "", "why": "", "deep_dive": "",
@@ -43,7 +43,7 @@ def test_build_site(tmp_path):
     assert "EV imports &lt;surge&gt;" in html            # escaped
     assert "<script>alert(1)</script>" not in html        # no injection
     assert "The take" in html and "Curated by Claude" in html
-    assert "Vancouver Canucks" in html and "USD/KHR" in html
+    assert "USD/KHR" in html and "board canucks" not in html
     assert "Wall Street Journal" in html and "Fed holds rates" in html
     assert (tmp_path / "site" / "d" / "2026-12-06.html").exists()
     assert "2026-12-06" in (tmp_path / "site" / "archive.html").read_text()
@@ -65,11 +65,13 @@ def test_formatters():
 
 def test_telegram_message():
     msg = telegram.build_message(edition(), "https://nick.github.io/daily-brief/")
-    assert "• BTC &lt;100k&gt;" in msg
+    assert '• <a href="https://a?x=1&amp;y=2">EV imports up 40%</a>' in msg
+    assert "• BTC &lt;100k&gt;" in msg                      # old plain-string bullets still work
     assert "Watch imports &amp; prices." in msg
     assert "BTC 97,123 (-1.2%)" in msg
-    assert "💱 USD/KHR 4,016 · USD/SGD 1.3412 · SGD/USD 0.7456" in msg
-    assert "🌦️ Phnom Penh 33°/25°" in msg
+    assert "\n\n💱 <b>Exchange rates</b>\nUSD/KHR 4,016\nUSD/SGD 1.3412\nSGD/USD 0.7456\n" in msg
+    assert "📈 <b>Markets</b>\nBTC 97,123 (-1.2%)" in msg
+    assert "🌦️ Phnom Penh 33° / 25°" in msg
     assert msg.rstrip().endswith('Read the full edition →</a>')
 
 

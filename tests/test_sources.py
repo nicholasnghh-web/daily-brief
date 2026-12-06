@@ -70,15 +70,7 @@ def test_data_panels(fake_http, cfg, now):
     assert d["podcasts"][0]["title"] == "Why Everyone Is Buying Gold"
     assert [h["outlet"] for h in d["headlines"]] == ["Wall Street Journal", "New York Times", "CNBC", "CNA"]
     assert d["headlines"][0]["items"][0]["title"].startswith("BYD unveils") and len(d["headlines"][0]["items"]) <= 5
-    t = d["team"]
-    assert t["last_result"] == "L" and t["form"] == "WL"
-    assert t["next"]["name"] == "Vancouver Canucks @ Seattle Kraken"
-    assert t["last"]["teams"][1] == {"name": "Vancouver Canucks", "abbr": "Canucks", "score": 2, "home": True,
-                                     "winner": False}
-    nhl = next(b for b in d["sports"] if b["label"] == "NHL")
-    assert [g["name"] for g in nhl["results"]] == ["Edmonton Oilers @ Vancouver Canucks"]  # old game dropped
-    assert [g["name"] for g in nhl["upcoming"]] == ["Boston Bruins @ Toronto Maple Leafs"]  # far future dropped
-    assert nhl["upcoming"][0]["status"] == "Mon 7 Dec 07:00 PP"
+    assert "team" not in d and not d.get("sports")  # score boxes dropped
     assert not h.failed
 
 

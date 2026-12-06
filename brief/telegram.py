@@ -18,23 +18,27 @@ def build_message(edition: dict, url: str = "") -> str:
     if edition.get("take"):
         lines += [f"🧠 <i>{esc(edition['take'])}</i>", ""]
     for b in edition.get("telegram", []):
-        lines.append(f"• {esc(b)}")
+        if isinstance(b, dict):
+            text, link = b.get("text", ""), b.get("url", "")
+        else:  # older editions stored plain strings
+            text, link = b, ""
+        lines.append(f'• <a href="{html.escape(link)}">{esc(text)}</a>' if link else f"• {esc(text)}")
     data = edition.get("data", {})
     ticks = []
     for t in (data.get("crypto") or []) + (data.get("indices") or []):
         ch = t.get("change")
         ticks.append(f"{esc(t['label'])} {t['price']:,.0f}" + (f" ({ch:+.1f}%)" if ch is not None else ""))
+    if ticks:
+        lines += ["", "📈 <b>Markets</b>", *ticks]
     fx_bits = [f"{esc(t['label'])} {t['price']:,.0f}" if t["price"] >= 100 else f"{esc(t['label'])} {t['price']:.4f}"
                for t in data.get("fx") or []]
-    if ticks:
-        lines += ["", "📈 " + " · ".join(ticks)]
     if fx_bits:
-        lines.append("💱 " + " · ".join(fx_bits))
-    wx = [f"{w['icon']} {esc(w['name'])} {w['hi']}°/{w['lo']}°" for w in data.get("weather") or []]
+        lines += ["", "💱 <b>Exchange rates</b>", *fx_bits]
+    wx = [f"{w['icon']} {esc(w['name'])} {w['hi']}° / {w['lo']}°" for w in data.get("weather") or []]
     if wx:
-        lines.append(" · ".join(wx))
+        lines += ["", "🌤 <b>Weather</b>", *wx]
     if edition.get("canucks"):
-        lines.append(f"🏒 {esc(edition['canucks'])}")
+        lines += ["", f"🏒 {esc(edition['canucks'])}"]
     if edition.get("mode") == "fallback":
         lines.append("⚠️ Headline-only edition today (editor unavailable).")
     if url:

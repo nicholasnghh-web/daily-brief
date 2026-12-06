@@ -90,30 +90,6 @@
   </div>
   {% endif %}
 
-  {% if s.id == "sports" %}
-  <div class="boards">
-    {% if ed.data.team %}{% set t = ed.data.team %}
-    <div class="board canucks">
-      <h4>🏒 {{ t.name }}{% if t.record %} · {{ t.record }}{% endif %}</h4>
-      {% if ed.canucks %}<p style="margin:0 0 8px">{{ ed.canucks }}</p>{% endif %}
-      {% if t.form %}<div class="form">{% for r in t.form %}<span class="{{ r }}">{{ r }}</span>{% endfor %}</div>{% endif %}
-      {% if t.last %}<div class="game"><span>Last: {% for tm in t.last.teams %}{{ tm.abbr }} {{ tm.score }}{% if not loop.last %} – {% endif %}{% endfor %}</span><small>{{ t.last_result }}</small></div>{% endif %}
-      {% if t.next %}<div class="game"><span>Next: {{ t.next.name }}</span><small>{{ t.next.status }}</small></div>{% endif %}
-    </div>
-    {% endif %}
-    {% for b in ed.data.sports %}
-    <div class="board">
-      <h4>{{ b.label }}</h4>
-      {% for g in b.results %}
-      <div class="game"><span>{% for tm in g.teams %}<span class="{{ 'w' if tm.winner }}">{{ tm.name }}{% if tm.score is not none %} {{ tm.score }}{% endif %}</span>{% if not loop.last %} · {% endif %}{% endfor %}{% if not g.teams %}{{ g.name }}{% endif %}</span><small>{{ g.status }}</small></div>
-      {% endfor %}
-      {% for g in b.upcoming %}
-      <div class="game"><span>{{ g.name }}</span><small>{{ g.status }}</small></div>
-      {% endfor %}
-    </div>
-    {% endfor %}
-  </div>
-  {% endif %}
 </section>
 {% endfor %}
 

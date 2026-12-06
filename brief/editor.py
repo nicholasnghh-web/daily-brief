@@ -51,9 +51,10 @@ substance. Empty string otherwise.
 - The page is public, so never mention private business details; only reason from the public stories.
 - cover: the single most important story of the day for Nick (also include it in its section).
 - take: Claude's take, 2 to 3 sentences: what to pay attention to or act on today, across everything.
-- telegram: 6 to 8 punchy bullets (max ~20 words each, no leading bullet characters) covering the best of \
+- telegram: 6 to 8 punchy bullets, each {{text, id}}: text max ~20 words with no leading bullet character, id = \
+the candidate id of the story it's about (so it can be linked). Cover the best of \
 the edition across sections, most important first.
-- canucks: one wry line about the Canucks from the team data (empty if no data).
+- canucks: one wry line about the Canucks from the Canucks stories in the candidates (empty if none).
 - markets_line: one line reading the market numbers (empty if no data)."""
 
 SCHEMA = {
@@ -66,7 +67,9 @@ SCHEMA = {
             "properties": {"id": {"type": "string"}, "headline": {"type": "string"}, "dek": {"type": "string"}},
         },
         "take": {"type": "string"},
-        "telegram": {"type": "array", "items": {"type": "string"}},
+        "telegram": {"type": "array", "items": {
+            "type": "object", "additionalProperties": False, "required": ["text", "id"],
+            "properties": {"text": {"type": "string"}, "id": {"type": "string"}}}},
         "canucks": {"type": "string"},
         "markets_line": {"type": "string"},
         "sections": {
@@ -104,7 +107,7 @@ def build_prompt(candidates: dict[str, list[Item]], sections: list[dict], data: 
             when = it.published.strftime("%d %b %H:%M UTC") if it.published else "undated"
             blurb = it.summary[:300]
             lines.append(f"- {it.id} | {it.source} | {when} | {it.title} | {blurb}")
-    panel = {k: data.get(k) for k in ("crypto", "fx", "indices", "team") if data.get(k)}
+    panel = {k: data.get(k) for k in ("crypto", "fx", "indices") if data.get(k)}
     lines += ["", "DATA PANELS (for canucks and markets_line only):", json.dumps(panel, default=str)[:4000]]
     return "\n".join(lines)
 
@@ -207,7 +210,9 @@ def assemble(raw: dict, candidates: dict[str, list[Item]], sections: list[dict])
                  "source": it.source, "section": it.section}
     return {
         "mode": "claude", "cover": cover, "take": raw.get("take", ""),
-        "telegram": [b.strip().lstrip("•-– ").strip() for b in raw.get("telegram", []) if b.strip()][:8],
+        "telegram": [{"text": b["text"].strip().lstrip("•-– ").strip(),
+                      "url": by_id[b["id"]].url if b.get("id") in by_id else ""}
+                     for b in raw.get("telegram", []) if isinstance(b, dict) and b.get("text", "").strip()][:8],
         "canucks": raw.get("canucks", ""), "markets_line": raw.get("markets_line", ""),
         "sections": out_sections,
     }
@@ -225,7 +230,7 @@ def fallback(candidates: dict[str, list[Item]], sections: list[dict], per_sectio
                          "url": it.url, "source": it.source,
                          "published": it.published.isoformat() if it.published else None} for it in items],
         })
-        bullets.append(f"{s['title']}: {items[0].title}")
+        bullets.append({"text": f"{s['title']}: {items[0].title}", "url": items[0].url})
     top = max((it for items in candidates.values() for it in items[:1]), key=lambda i: i.score, default=None)
     cover = {"headline": top.title, "dek": top.summary[:200], "url": top.url, "source": top.source,
              "section": top.section} if top else None

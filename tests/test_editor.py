@@ -54,7 +54,7 @@ def payload(candidates):
     return {
         "cover": {"id": ev.id, "headline": "EV imports surge", "dek": "Big jump."},
         "take": "Watch the import numbers.",
-        "telegram": ["• EV imports up 40%", "Claude toolkit out"],
+        "telegram": [{"text": "• EV imports up 40%", "id": ev.id}, {"text": "Claude toolkit out", "id": "made-up"}],
         "canucks": "They lost. Again.", "markets_line": "Quiet day.",
         "sections": [
             {"id": "ev", "intro": "Busy day.", "stories": [
@@ -75,7 +75,8 @@ def test_claude_edition_maps_ids_and_drops_hallucinations(candidates):
     assert [s["headline"] for s in ev["stories"]] == ["EV imports surge"]
     assert ev["stories"][0]["url"] == "https://a"
     assert ed["cover"]["url"] == "https://a"
-    assert ed["telegram"][0] == "EV imports up 40%"  # leading bullet stripped
+    assert ed["telegram"][0] == {"text": "EV imports up 40%", "url": "https://a"}  # bullet stripped, linked
+    assert ed["telegram"][1] == {"text": "Claude toolkit out", "url": ""}  # unknown id: kept, no link
     req = client.calls[0]
     assert req["model"] == editor.MODEL
     assert req["output_config"]["format"]["type"] == "json_schema"
@@ -92,7 +93,7 @@ def test_no_api_key_gives_fallback(candidates):
     ed = editor.edit(candidates, SECTIONS, {}, "Mon", h)
     assert ed["mode"] == "fallback" and "editor" in h.failed
     assert ed["cover"]["headline"] == "Cambodia EV imports jump"
-    assert ed["telegram"][0].startswith("Charge+ & EV:")
+    assert ed["telegram"][0]["text"].startswith("Charge+ & EV:") and ed["telegram"][0]["url"]
 
 
 @pytest.mark.parametrize("client", [

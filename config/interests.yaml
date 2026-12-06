@@ -211,11 +211,3 @@ data:
   podcasts:
     - {name: "The Journal (WSJ)", url: "https://video-api.wsj.com/podcast/rss/wsj/the-journal"}
     - {name: "Business Daily (BBC)", url: "https://podcasts.files.bbci.co.uk/p002vsxs.rss"}
-  sports:                     # TheSportsDB league ids
-    favourite_team: {name: "Vancouver Canucks"}
-    scoreboards:
-      - {id: 4370, label: "F1"}
-      - {id: 4328, label: "Premier League"}
-      - {id: 4480, label: "Champions League"}
-      - {id: 4387, label: "NBA"}
-      - {id: 4380, label: "NHL"}
