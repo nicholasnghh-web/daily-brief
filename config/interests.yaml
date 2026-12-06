@@ -189,9 +189,9 @@ data:
   weather:
     - {name: "Phnom Penh", lat: 11.5564, lon: 104.9282}
     - {name: "Singapore", lat: 1.3521, lon: 103.8198}
+    - {name: "Vancouver", lat: 49.2827, lon: -123.1207}
   crypto: ["bitcoin", "ethereum"]
-  fx_base: "USD"
-  fx: ["KHR", "SGD", "CNY"]
+  fx_pairs: ["USD/SGD", "SGD/USD", "USD/KHR"]   # any BASE/QUOTE pair; rates via open.er-api.com
   stooq:                      # free delayed quotes; symbol -> label
     "^spx": "S&P 500"
     "^ndq": "Nasdaq"

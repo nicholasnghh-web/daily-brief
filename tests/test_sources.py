@@ -62,7 +62,10 @@ def test_data_panels(fake_http, cfg, now):
     d = data.collect_data(cfg, h, now)
     assert d["weather"][0] == {"name": "Phnom Penh", "hi": 33, "lo": 25, "rain": 40, "label": "Showers", "icon": "🌦️"}
     assert d["crypto"][0]["label"] == "BTC" and d["crypto"][0]["change"] == -1.23
-    assert {f["label"] for f in d["fx"]} == {"USD/KHR", "USD/SGD", "USD/CNY"}
+    assert [w["name"] for w in d["weather"]] == ["Phnom Penh", "Singapore", "Vancouver"]
+    fx = {f["label"]: f["price"] for f in d["fx"]}
+    assert set(fx) == {"USD/SGD", "SGD/USD", "USD/KHR"}
+    assert fx["USD/SGD"] == pytest.approx(1.3412) and fx["SGD/USD"] == pytest.approx(1 / 1.3412)
     assert d["indices"][0]["change"] == pytest.approx(1.0, abs=0.01)
     assert d["podcasts"][0]["title"] == "Why Everyone Is Buying Gold"
     t = d["team"]
@@ -71,6 +74,12 @@ def test_data_panels(fake_http, cfg, now):
     nhl = next(b for b in d["sports"] if b["label"] == "NHL")
     assert nhl["results"][0]["name"] == "EDM @ VAN" and nhl["upcoming"][0]["name"] == "BOS @ TOR"
     assert not h.failed
+
+
+def test_fx_pairs_cross_rates(fake_http):
+    out = {f["label"]: f["price"] for f in data.fx(["SGD/KHR", "usd/sgd", "XXX/USD"])}
+    assert out["SGD/KHR"] == pytest.approx(4015.5 / 1.3412)
+    assert "USD/SGD" in out and "XXX/USD" not in out  # unknown currency skipped
 
 
 def test_data_panel_failure_is_isolated(fake_http, cfg, now):

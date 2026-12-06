@@ -18,7 +18,8 @@ def edition(date="2026-12-07", **over):
                                    "published": "2026-12-06T20:00:00+00:00"}]}],
         "data": {"weather": [{"name": "Phnom Penh", "hi": 33, "lo": 25, "rain": 40, "label": "Showers", "icon": "🌦️"}],
                  "crypto": [{"label": "BTC", "price": 97123.4, "change": -1.2}], "indices": [],
-                 "fx": [{"label": "USD/KHR", "price": 4015.5}, {"label": "USD/SGD", "price": 1.34}],
+                 "fx": [{"label": "USD/KHR", "price": 4015.5}, {"label": "USD/SGD", "price": 1.3412},
+                        {"label": "SGD/USD", "price": 0.7456}],
                  "podcasts": [], "sports": [], "team": {"name": "Vancouver Canucks", "record": "10-14-3", "form": "WL",
                                                         "last": None, "last_result": "", "next": None}},
         "health": {"ok": 40, "failed": {"Rapaport": "HTTP 403"}}, "stats": {"candidates": 120, "sources_ok": 40},
@@ -61,7 +62,9 @@ def test_telegram_message():
     msg = telegram.build_message(edition(), "https://nick.github.io/daily-brief/")
     assert "• BTC &lt;100k&gt;" in msg
     assert "Watch imports &amp; prices." in msg
-    assert "BTC 97,123 (-1.2%)" in msg and "USD/KHR 4,016" in msg and "USD/SGD" not in msg
+    assert "BTC 97,123 (-1.2%)" in msg
+    assert "💱 USD/KHR 4,016 · USD/SGD 1.3412 · SGD/USD 0.7456" in msg
+    assert "🌦️ Phnom Penh 33°/25°" in msg
     assert msg.rstrip().endswith('Read the full edition →</a>')
 
 

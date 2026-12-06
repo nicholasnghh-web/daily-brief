@@ -44,11 +44,18 @@ def crypto(ids: list[str]) -> list[dict]:
             for i in ids if i in d]
 
 
-def fx(base: str, symbols: list[str]) -> list[dict]:
-    d = http.fetch_json(f"https://open.er-api.com/v6/latest/{base}")
+def fx(pairs: list[str]) -> list[dict]:
+    """Exchange rates for BASE/QUOTE pairs (e.g. SGD/USD = how many USD one SGD buys)."""
+    d = http.fetch_json("https://open.er-api.com/v6/latest/USD")
     if d.get("result") != "success":
         raise http.FetchError(f"fx: {d.get('error-type', 'failed')}")
-    return [{"label": f"{base}/{s}", "price": d["rates"][s]} for s in symbols if s in d["rates"]]
+    rates = {**d["rates"], "USD": 1.0}
+    out = []
+    for pair in pairs:
+        base, _, quote = pair.upper().partition("/")
+        if base in rates and quote in rates:
+            out.append({"label": f"{base}/{quote}", "price": rates[quote] / rates[base]})
+    return out
 
 
 def stooq(symbols: dict[str, str]) -> list[dict]:
@@ -157,7 +164,7 @@ def collect_data(cfg: dict, health, now: datetime | None = None) -> dict:
     jobs = {
         "weather": lambda: weather(dc.get("weather", [])),
         "crypto": lambda: crypto(dc.get("crypto", [])),
-        "fx": lambda: fx(dc.get("fx_base", "USD"), dc.get("fx", [])),
+        "fx": lambda: fx(dc.get("fx_pairs", [])),
         "indices": lambda: stooq(dc.get("stooq", {})),
         "podcasts": lambda: podcasts(dc.get("podcasts", [])),
     }

@@ -24,11 +24,15 @@ def build_message(edition: dict, url: str = "") -> str:
     for t in (data.get("crypto") or []) + (data.get("indices") or []):
         ch = t.get("change")
         ticks.append(f"{esc(t['label'])} {t['price']:,.0f}" + (f" ({ch:+.1f}%)" if ch is not None else ""))
-    for t in data.get("fx") or []:
-        if t["label"].endswith("KHR"):
-            ticks.append(f"{esc(t['label'])} {t['price']:,.0f}")
+    fx_bits = [f"{esc(t['label'])} {t['price']:,.0f}" if t["price"] >= 100 else f"{esc(t['label'])} {t['price']:.4f}"
+               for t in data.get("fx") or []]
     if ticks:
         lines += ["", "📈 " + " · ".join(ticks)]
+    if fx_bits:
+        lines.append("💱 " + " · ".join(fx_bits))
+    wx = [f"{w['icon']} {esc(w['name'])} {w['hi']}°/{w['lo']}°" for w in data.get("weather") or []]
+    if wx:
+        lines.append(" · ".join(wx))
     if edition.get("canucks"):
         lines.append(f"🏒 {esc(edition['canucks'])}")
     if edition.get("mode") == "fallback":

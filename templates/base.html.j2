@@ -26,13 +26,19 @@ a:hover{text-decoration:underline;text-decoration-color:var(--accent);text-under
 .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
 .topbar{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;justify-content:space-between;
   font-size:13px;color:var(--muted);padding:12px 0;border-bottom:1px solid var(--rule)}
-.chips{display:flex;flex-wrap:wrap;gap:6px 14px}
 .masthead{text-align:center;padding:26px 0 14px;border-bottom:3px double var(--ink)}
 .masthead h1{font:800 clamp(40px,8vw,84px)/0.95 var(--serif);letter-spacing:-0.02em;margin:0}
 .masthead p{margin:10px 0 0;color:var(--muted);font-size:14px;letter-spacing:.04em;text-transform:uppercase}
 nav.sections{display:flex;gap:6px 18px;flex-wrap:wrap;justify-content:center;padding:10px 0;
   border-bottom:1px solid var(--rule);font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.06em}
 nav.sections a{color:var(--muted)}
+.weather{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;padding:14px 0;border-bottom:1px solid var(--rule)}
+.wx{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:10px 14px}
+.wx-icon{font-size:30px;line-height:1}
+.wx b{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.wx-t{display:block;font:600 22px/1.2 var(--serif)}.wx-t small{font:400 15px var(--sans);color:var(--muted)}
+.wx small{color:var(--muted);font-size:12px}
+@media (max-width:620px){.weather{grid-template-columns:1fr}.wx{padding:8px 12px}}
 .ticker{display:flex;gap:10px;overflow-x:auto;padding:12px 0;border-bottom:1px solid var(--rule);scrollbar-width:none}
 .tick{flex:0 0 auto;background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:6px 12px;font-size:13px}
 .tick b{font-weight:600;margin-right:6px}.up{color:var(--up)}.down{color:var(--down)}
