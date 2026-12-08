@@ -1,0 +1,626 @@
+{
+ "mode": "gemini",
+ "cover": {
+  "headline": "BYD's Flash Charging Proves Brutal -22°F Cold is No Match for 12-Minute Refuels",
+  "dek": "BYD's ultra-fast chargers hit 97% capacity in 12 minutes even when the battery is completely frozen.",
+  "url": "https://electrek.co/2026/12/07/byd-proves-flash-charging-game-changer-22-f-video/",
+  "source": "Electrek",
+  "section": "ev"
+ },
+ "take": "Tech stocks took a beating on Wall Street as the failed Tesla-SpaceX merger and Nvidia scrutiny rattled sentiment, but Asian markets are trying to shake it off. Meanwhile, AI labs are pushing deeper into enterprise workflows while facing mounting legal and security scrutiny over autonomous models. Keep your eyes on execution in your own yards while the public markets sort out the noise.",
+ "telegram": [
+  {
+   "text": "BYD's new 1,500 kW Flash Chargers replenished frozen EVs to 97% in just 12 minutes at minus 22 degrees Fahrenheit.",
+   "url": "https://electrek.co/2026/12/07/byd-proves-flash-charging-game-changer-22-f-video/"
+  },
+  {
+   "text": "US stocks slumped as Tesla shares tumbled 10.4% following the unexpected collapse of its merger talks with SpaceX.",
+   "url": "https://www.wsj.com/finance/stocks/spacex-tesla-merger-fails-to-launch-d6bea000?mod=pls_whats_news_us_business_f"
+  },
+  {
+   "text": "CATL unveiled the V5000 Matrix passenger eVTOL featuring a hybrid range of up to 1,500 km.",
+   "url": "https://cnevpost.com/2026/12/08/catl-powers-autoflight-v5000-matrix-passenger-evtol/"
+  },
+  {
+   "text": "DatologyAI raised $100 million at a $1 billion valuation as demand for custom AI model training data surges.",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxON1dta29mT0FxMHFWbUxxNkltc09UQVl3SFNxVFZTa1dzcVBNSjd3ajVnYlNqdG5MOEhCZWJlV1d1XzQ5UGxzdGVqTlRxaFVGOEhaS0pBaXE3U2NwSFp2aGJINHg3U0FUQzNFYjNiRkxEUGFhbWROWXRVdEQzb1EzUHVTcHlqd29VbVlaOU1SbWtIUWNYTkNEMjFKMkVHczJGMDdhYw?oc=5"
+  },
+  {
+   "text": "Cambodia granted Minebea an exclusive 10-year ball bearing operating right.",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOX3VLZk5Ca19xamlkMklOZmc5aloxQUR4ZVNOWE94YnZGY1JHQ3pINUltTVRmbEFGQXZ1Ym96dkFLWDdtN0sxMHRBdDZ3cldjcWdxb1QwcDJsT0d1VVc3VjBHVjFQN0JGd084ZGRWdTBfZWVaeXdYbzlMTEZySW95Mk0yRUtkaXVYSEVqUE5yZmlaemVVWmNaYlFEVXQ?oc=5"
+  },
+  {
+   "text": "Marvel boss Kevin Feige confirmed no AI was used in Avengers Doomsday, though future MCU projects remain open to it.",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSnZ5RmltNnF3em5FU0YxZkZLOE9iVWx3WWpqWEw2WUs2b2FfemV3eVY3alphZS1VWmhkOUtFZURPc0M1QnU2Yzd4Y3AtZTA1dDZtNi1UMW1iUkNhN3ZLaEppdUttUU9CSkhOaFVLUC1xY1J4SnpqRUszTkxOU09YZEhfSWhZS3ZTWGk4?oc=5"
+  },
+  {
+   "text": "Cohere released Transcribe 2 and a nano variant, topping open-weight speech recognition benchmarks.",
+   "url": "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/"
+  }
+ ],
+ "canucks": "The Canucks dropped another 4-2 decision to the Capitals, proving once again that watching them requires serious emotional fortitude.",
+ "markets_line": "S&P 500: 7,222.54 (-1.02%) | Nasdaq: 23,826.04 (-1.49%) | Hang Seng: 22,590.51 (+1.07%) | Brent: $89.44 (-0.5%) | BTC: $47,515 (-1.25%) | ETH: $1,436.27 (-3.64%)",
+ "sections": [
+  {
+   "id": "ev",
+   "title": "Charge+ & EV",
+   "kicker": "Charging",
+   "intro": "Heavy developments in ultra-fast charging tech and regional EV manufacturing pushes.",
+   "stories": [
+    {
+     "id": "45a0179741",
+     "headline": "BYD's Flash Chargers Defeat Extreme Cold with 12-Minute Refuels",
+     "summary": "BYD's new Flash Chargers deliver up to 1,500 kW, successfully recharging frozen EVs from dead to 97% in just 12 minutes at minus 22 degrees Fahrenheit.",
+     "why": "Crucial benchmark data for high-power DC infrastructure operating in punishing weather conditions.",
+     "deep_dive": "The system relies on advanced liquid-cooled architecture to manage high thermal loads during massive current delivery, mitigating internal resistance issues common in frozen cells.",
+     "url": "https://electrek.co/2026/12/07/byd-proves-flash-charging-game-changer-22-f-video/",
+     "source": "Electrek",
+     "published": "2026-12-07T19:58:32+00:00"
+    },
+    {
+     "id": "c26eb00d04",
+     "headline": "CATL Powers 1,500-km Range Passenger eVTOL Matrix",
+     "summary": "CATL is providing battery tech for AutoFlight's new V5000 Matrix 5-ton passenger eVTOL, which hits ranges up to 1,500 km in its hybrid configuration.",
+     "why": "Highlights CATL's aggressive push to dominate high-capacity energy storage well beyond traditional automotive chassis.",
+     "deep_dive": "",
+     "url": "https://cnevpost.com/2026/12/08/catl-powers-autoflight-v5000-matrix-passenger-evtol/",
+     "source": "CnEVPost",
+     "published": "2026-12-08T02:51:25+00:00"
+    },
+    {
+     "id": "432bfc88cf",
+     "headline": "China NEV Retail Penetration Crosses 72% Milestone",
+     "summary": "China's New Energy Vehicle retail penetration reached 72.6% in November, with wholesale penetration also topping 70% for the first time.",
+     "why": "Shows that domestic EV adoption in your manufacturing backyard continues to accelerate past traditional combustion alternatives.",
+     "deep_dive": "",
+     "url": "https://cnevpost.com/2026/12/08/china-nev-retail-penetration-tops-70-first-time/",
+     "source": "CnEVPost",
+     "published": "2026-12-08T06:30:37+00:00"
+    },
+    {
+     "id": "7cac9826fe",
+     "headline": "Thailand EV Tax Hike Triggers Pre-Price Hike Buying Rush",
+     "summary": "An upcoming adjustment to Thailand's EV tax structure has sparked a sudden rush among consumers to purchase vehicles before retail prices climb.",
+     "why": "Important regulatory cadence shifts to track if you are monitoring cross-border EV demand across ASEAN markets.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZndmYTBrNHQ2LWYwUTI3WFp5TVd3VmxhQXZYckJXQlkwQlNwOUl4eEt5TS1DNkd4S0ZhMWdtbzI5MTR0TzhvTFczNFR6dFJYZVBVeHhMbTVmRlpZNWNncllha3kyVnJJN2w5SHhCMk51M1lkMlZ1eTRrQlhINVZQY3AwQnRVbXJTLTZXb3VnOVhDRXZJbnNobGl1YngzamZHUDZpbmg2aENEZHJpbld5RTdJblFuLVhmQWZGbUtMOA?oc=5",
+     "source": "Free Malaysia Today",
+     "published": "2026-12-07T01:38:51+00:00"
+    }
+   ]
+  },
+  {
+   "id": "diamonds",
+   "title": "Lab-Grown Diamonds",
+   "kicker": "Diamonds",
+   "intro": "Retail strategies and market positioning as lab-grown stones cement their footprint.",
+   "stories": [
+    {
+     "id": "9af92bb3d7",
+     "headline": "Jewelry Retailers Expand Lab-Grown Inventories to Meet Demand",
+     "summary": "More mainstream jewelry retailers are aggressively scaling up their lab-grown collections as consumer acceptance and margin profiles prove too strong to ignore.",
+     "why": "Validates the ongoing structural shift toward lab-created inventory across retail channels.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbjlyc2lvd3IwUWVoLTJ0enVVdUpEc2VnZTVYYmdhR2lLalBWT1JaejM5eEFIRjNNNmdfcko0R0RHVFcwdFVoMFkwSEdUdkFRTFk2a0xuaWg5WHo0Ui1jUU5LYngwVEwwSzBfZHZsa1VIa01RWVplZU92UlFrRXA0cHloSkczcHM5VTU4MFh1YXBkOWhVYUtheUJhcDd2b2JsRHBXeElUbFA1dWs2eFBkZER4QWtfVUVSeW43Nm1B?oc=5",
+     "source": "Retail Insider",
+     "published": "2026-12-07T02:05:40+00:00"
+    },
+    {
+     "id": "5f6d64a57c",
+     "headline": "Brands Pitch Lab-Grown Diamonds as Everyday Wear",
+     "summary": "Jewelry brands are shifting marketing campaigns away from traditional milestone framing to position lab-grown diamond pieces as accessible everyday accessories.",
+     "why": "Direct insight into how major players are expanding the total addressable market through casualization.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeGowX0dvUUk4RjY4Z3hhR3RzazZkOVNYYXVNckRDSXJLU3NlZzRuaS0zODNVV2V4WGpXRWpVNjhKWGx0aVc3TUUtOS1GVEZncHpCVmVmNnJhVFktZzJvemNrZTBsTUNaRWN4ZU9zRkkzbVQxVnk1dmsxMkxSNU5SSmtSc2xWV0pyOVIydjlBOG1faWNaTkVQS3oxdw?oc=5",
+     "source": "instoremag.com",
+     "published": "2026-12-08T02:32:35+00:00"
+    },
+    {
+     "id": "4c1c985f8a",
+     "headline": "Swarovski Ups Luxury Ambitions with Lab-Grown Champs-Élysées Store",
+     "summary": "Swarovski is leaning hard into its luxury ambitions by showcasing lab-grown diamond lines in an immersive new flagship store on the Champs-Élysées.",
+     "why": "Demonstrates how legacy crystal brands are validating lab-grown stones within high-end retail footprints.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONDVIOWpKanhuRTl1TFZ4N3o0Ukw5cW4zRlVQQ3BqU0dLcV9BczhNYUNLQnh4ZjZlenl6dl82NzBjdnhRcFVyclJfWkdzU3NlV2VzbnlFTy1CeEVxa215aXZjSW5POGREeU56MXVYN3hpZmlCUF9lZ1o4SkFycHd4TFd6QjdnckxWeFpF?oc=5",
+     "source": "Yahoo Finance Singapore",
+     "published": "2026-12-07T13:16:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "title": "Cambodia & Singapore Business",
+   "kicker": "Markets & Policy",
+   "intro": "Regional policy adjustments, industrial rights, and tech infrastructure moves in Cambodia and Singapore.",
+   "stories": [
+    {
+     "id": "7db754b1d1",
+     "headline": "Cambodia Grants Minebea Exclusive 10-Year Ball Bearing Rights",
+     "summary": "The Cambodian government has awarded Minebea an exclusive ten-year operating agreement for ball bearing production and rights in the country.",
+     "why": "A major anchor manufacturing commitment that anchors industrial supply chain depth locally.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOX3VLZk5Ca19xamlkMklOZmc5aloxQUR4ZVNOWE94YnZGY1JHQ3pINUltTVRmbEFGQXZ1Ym96dkFLWDdtN0sxMHRBdDZ3cldjcWdxb1QwcDJsT0d1VVc3VjBHVjFQN0JGd084ZGRWdTBfZWVaeXdYbzlMTEZySW95Mk0yRUtkaXVYSEVqUE5yZmlaemVVWmNaYlFEVXQ?oc=5",
+     "source": "Kiripost",
+     "published": "2026-12-08T06:18:51+00:00"
+    },
+    {
+     "id": "a53c346275",
+     "headline": "EuroCham Forum Spotlights 5G, AI, and Cybersecurity Priorities",
+     "summary": "EuroCham's latest digital economy forum in Cambodia emphasized the urgent need to scale up 5G infrastructure, artificial intelligence integration, and corporate cybersecurity.",
+     "why": "Direct read on where enterprise technology adoption and regulatory focus are heading in the Cambodian market.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNFlFd2lQd1V4cUUwLVM2QUZsX3dacTFocGY1YUhuUk1YWWtibHVZVF81LUFIU0w1SUZZUlVDdWVTVXFmSmNJWDNPNUhleDVjQTNNcEZrQU1XU3VlbG8wUjVJSGY1LWRSQlNmLUppVllyLVZFbnZIMFBEX3RRb0htUGkyVHlqVm1Dbi1PdV9vbk1YcXRhMVNYa2ZvRl9UOFF1d25vRWlHZHBuY2FVT2xtZDE2SlJRa2dWOUg3TVZpc2hNWVlVUmlYTUdUTnZ6dUVVLUR6Mm9R?oc=5",
+     "source": "Cambodia Investment Review",
+     "published": "2026-12-07T23:02:24+00:00"
+    },
+    {
+     "id": "bd6ae456f4",
+     "headline": "StarHub and Eset Partner on Singapore SME Cybersecurity Training",
+     "summary": "StarHub has teamed up with Eset to roll out specialized cybersecurity training aimed at helping Singapore SMEs fortify their human operational layers.",
+     "why": "Relevant context if you are tracking operational risk management for businesses operating out of Singapore.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVmxiOC1uQ1lETEV1SC1EbWJjNjNIRXBBUXJaY05YZC1LMjhVVTBrUEhiUmRtX3FLcllHYVEzVDk1blZpZ2prZHl2LWJSWXdkd1BuSVBWUW5BbmRMRHFvVHpaVk5SN0V4RnA0M3RESGdVZ1VLMEdzbVdDQWFvOHFRVk1MSE14dUhrYU9lZFBzakc4RnIyNV9LQ0pMMlpyMkl0cjFhZTN3V2ZEOHZOeWNQN3NxNGliQ0pwN3cw?oc=5",
+     "source": "Telecompaper",
+     "published": "2026-12-07T06:18:17+00:00"
+    },
+    {
+     "id": "e3c81138da",
+     "headline": "Envision Energy Deepens Engagement in Cambodian Energy Systems",
+     "summary": "Envision Energy is expanding its footprint in Cambodia to help advance future energy infrastructure and modern power systems across Southeast Asia.",
+     "why": "Signals growing foreign capital interest in upgrading regional grid and renewable power capabilities.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQaDFHN1VjUUNxTk41M0xxV29ST2lqV01aWm4yRVM4STRjYXhUWGZaYWVXdmY5SG1qMHpZUGV1eEhLcVViMVFKX2tpRUQ4RDVtWXA3eG1DZHhqdFFnNzZwSldZdVMxSFQ5cnBCNmJsQXVEa1p1UXBVdEdsdmI0azI4OXNGZjVOUDJJWm9zUGEtVmhJLUpIYWF2WmQzRkRUQ3dIUWREVXdYSEdTLVNZTWdDOHpLNzVzT29QNktQeVY0S21kcDJaMG1mOUpROUpkWDUzQ3FJeVUxejE?oc=5",
+     "source": "Thailand Business News",
+     "published": "2026-12-08T03:22:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "food",
+   "title": "Food & F&B",
+   "kicker": "Food",
+   "intro": "F&B sector shifts, cost pressures, and emerging consumer trends.",
+   "stories": [
+    {
+     "id": "ee64d2fd96",
+     "headline": "Singapore F&B Sales Edge Up 0.8% to $1.7B in October",
+     "summary": "Singapore's food and beverage sales posted a mild 0.8% increase in October, reaching $1.7 billion amid ongoing margin pressures in the local hospitality space.",
+     "why": "Provides a baseline health check on consumer spending velocity in the Singapore F&B sector.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBoem5OLTI2WGQxQ0FMRmEwSk5QY1dHS1MzcUhPSVM1QXFpV2NZTjhkRjRBR1hjSTVOLXExMXlrRkxMUy1NbldET2xVRVJENFpVRE15VE5KbjBsbVQ5YmFFb0hiM0FVZGQ5dlNvNktCeU5VYUd6eVZ2Rw?oc=5",
+     "source": "Singapore Business Review",
+     "published": "2026-12-08T00:42:15+00:00"
+    },
+    {
+     "id": "88b3700fae",
+     "headline": "Papaya Secures $3 Million to Scale AI Restaurant Tools",
+     "summary": "Restaurant tech startup Papaya has raised $3 million in fresh funding to expand its suite of artificial intelligence tools built for food service operations.",
+     "why": "Highlights continued investor appetite for vertical AI automation targeting back-of-house restaurant workflows.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNc0dCWHBIdndTV2VSclg5MFJ4LW9ybGlxX2hZUTV0TXBTNVB4c1VDZ1lZdDZmbVRvN05sLXR3dHNnd0JjX2w2ZUtHTFBxb1FZajZNVjlWYzA1N3U1Ym8zWXZqUnFzU05ZRnlnZlk2SmZIX3pld0xnNW9tNGhxa0IwVGZyYUNiVWVFVGg1Nw?oc=5",
+     "source": "CFOtech Asia",
+     "published": "2026-12-07T07:43:00+00:00"
+    },
+    {
+     "id": "787dc808e8",
+     "headline": "Established Chain Privé Shuts All Outlets Amid Industry Struggles",
+     "summary": "Longstanding Singapore F&B chain Privé has closed all of its outlets, underscoring the severe operating headwinds facing traditional hospitality operators.",
+     "why": "A stark reminder of the brutal margin environment facing physical F&B operators right now.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPSWpWcUtFLWVZdDVsY2V3bV9kRWhmTHlaRl9tc3JJWGJPRDVMRjFjSEp4NzhXUlNiR3JvQVI3TkxqcDZTSDNJWmNnVzI5NDZTY01PYlZMdWJEMFdkR05FWGk1MXAyVlRCNHpCbXU0cUVRRmRKcHhobHhpOXN3YVcyVElrenlIcllyRHZoaWNWZVJNX2FZTmZ5dkFvcXFuVkxUWm1xVWlfaTZDN2xQOEhiT1cxSl9XUzlLRzhlVEwxd0pUNzZNd0dER0VrUllzejBLdDVZQVdnUUxRQlZ1OTRRY0xyZkNDeGZDSW5MMllWYnFlWWFvVWhRQmhybDNrR1lYOEdRLVlURHkxOTg?oc=5",
+     "source": "CNA",
+     "published": "2026-12-07T04:57:14+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI",
+   "kicker": "Artificial Intelligence",
+   "intro": "Frontier model updates, agentic framework expansion, and rising regulatory scrutiny.",
+   "stories": [
+    {
+     "id": "ea25a7e4b1",
+     "headline": "Cohere Drops Transcribe 2 and Nano Variants to Top Open Benchmarks",
+     "summary": "Cohere has released Transcribe 2 and a smaller nano variant, featuring speech cleaning modes and taking the top spot on open-weight automatic speech recognition benchmarks.",
+     "why": "Valuable open-weight tooling for building local voice and transcription workflows without relying on closed APIs.",
+     "deep_dive": "The models incorporate advanced acoustic filtering for dictation workflows under Apache 2.0, offering strong on-prem deployment potential for low-latency voice applications.",
+     "url": "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/",
+     "source": "The Decoder",
+     "published": "2026-12-07T18:34:50+00:00"
+    },
+    {
+     "id": "c5dd06f709",
+     "headline": "DatologyAI Nabs $100 Million at $1 Billion Valuation",
+     "summary": "DatologyAI has closed a massive $100 million funding round valuing the company at $1 billion as enterprise demand for custom AI model training data explodes.",
+     "why": "Signals that data curation and custom model plumbing remain massive venture priorities.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxON1dta29mT0FxMHFWbUxxNkltc09UQVl3SFNxVFZTa1dzcVBNSjd3ajVnYlNqdG5MOEhCZWJlV1d1XzQ5UGxzdGVqTlRxaFVGOEhaS0pBaXE3U2NwSFp2aGJINHg3U0FUQzNFYjNiRkxEUGFhbWROWXRVdEQzb1EzUHVTcHlqd29VbVlaOU1SbWtIUWNYTkNEMjFKMkVHczJGMDdhYw?oc=5",
+     "source": "TechStory",
+     "published": "2026-12-07T17:20:46+00:00"
+    },
+    {
+     "id": "01841f0ae3",
+     "headline": "Marvel Denies AI Use in Avengers Doomsday Amid Future Openness",
+     "summary": "Marvel Studios insisted that no artificial intelligence was used in the production of Avengers: Doomsday, though leadership noted future MCU projects might evaluate its use.",
+     "why": "A notable data point on Hollywood's cautious and legally fraught relationship with generative media tooling.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSnZ5RmltNnF3em5FU0YxZkZLOE9iVWx3WWpqWEw2WUs2b2FfemV3eVY3alphZS1VWmhkOUtFZURPc0M1QnU2Yzd4Y3AtZTA1dDZtNi1UMW1iUkNhN3ZLaEppdUttUU9CSkhOaFVLUC1xY1J4SnpqRUszTkxOU09YZEhfSWhZS3ZTWGk4?oc=5",
+     "source": "Kotaku",
+     "published": "2026-12-07T14:30:09+00:00"
+    },
+    {
+     "id": "40049c5edf",
+     "headline": "US Intelligence Eyes Limits on Crypto-Cracking AI Research",
+     "summary": "The NSA is weighing restrictions on AI-assisted cryptography research following unexpectedly rapid progress by major labs in mathematical methods capable of breaking encryption.",
+     "why": "A stark reminder of the geopolitical and security bottlenecks heading toward foundational cryptography.",
+     "deep_dive": "",
+     "url": "https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/",
+     "source": "The Decoder",
+     "published": "2026-12-07T09:37:20+00:00"
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "title": "Business & Markets",
+   "kicker": "Money",
+   "intro": "Wall Street sell-offs, merger deal collapses, and shifting Asian equities.",
+   "stories": [
+    {
+     "id": "6932330603",
+     "headline": "Tesla-SpaceX Merger Fails to Launch as Valuation Dispute Kills Deal",
+     "summary": "U.S. stocks pulled back sharply after Tesla and SpaceX officially abandoned high-profile merger talks at the eleventh hour due to a valuation disagreement.",
+     "why": "Major macro volatility driver that dragged down tech valuations across U.S. exchanges.",
+     "deep_dive": "",
+     "url": "https://www.wsj.com/finance/stocks/spacex-tesla-merger-fails-to-launch-d6bea000?mod=pls_whats_news_us_business_f",
+     "source": "WSJ Business",
+     "published": "2026-12-07T21:28:00+00:00"
+    },
+    {
+     "id": "be58e02e4a",
+     "headline": "Asian Stocks Broadly Gain, Shrugging Off Wall Street Tech Slump",
+     "summary": "Asian equity markets mostly traded higher in morning sessions, showing resilience and shaking off the severe tech sell-off seen on Wall Street.",
+     "why": "Provides a useful decoupling signal for regional Asian assets while U.S. tech undergoes digestion.",
+     "deep_dive": "",
+     "url": "https://www.wsj.com/finance/stocks/asian-stocks-mixed-after-tesla-spacex-merger-talks-collapse-d99d421d?mod=rss_markets_main",
+     "source": "WSJ Markets",
+     "published": "2026-12-08T06:43:00+00:00"
+    },
+    {
+     "id": "018eb4cea8",
+     "headline": "Nasdaq and NYSE Shift to 23-Hour Trading in Historic Overhaul",
+     "summary": "Both the Nasdaq and NYSE have officially transitioned to a 23-hour trading schedule in the biggest market structure overhaul seen since 1985.",
+     "why": "Fundamentally changes liquidity flow mechanics and extended-hours risk management for global equity holders.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOY29rcjZURjdFMU5lNUFxX2pTcmdDZ21OOGhOdTk4VlFBeVpwOUJmc2VKVFItcTRfMU5HMVRKV1lYNVRSSTQ2T0RPQWQ2SmZKN3dtdlloQmppZnJSTk1wVnphN0FzQklsb1E4R2NpaEhLTEpGZ3JCRVNBSldmWjMwYzQ2Z2MwMGFFNTZhN2Y4RlFwamZm?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-07T02:53:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "sports",
+   "title": "Sport",
+   "kicker": "Sport",
+   "intro": "Season closures, milestone farewells, and injury updates.",
+   "stories": [
+    {
+     "id": "61761f14b1",
+     "headline": "Abu Dhabi Grand Prix Brings 2026 F1 Season to a Thrilling Close",
+     "summary": "The 2026 Formula 1 season officially wrapped up under the lights at the Abu Dhabi Grand Prix, concluding a massive regulatory transformation year for the sport.",
+     "why": "The curtain falls on the first year of F1's new engine and chassis rulebook.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVTlWd2tleERFeWhkMm1zZWdVNWVkMF9ERUs3N3IzNkxKY2w5U1RDejhQWlpZS2JZR3ZFRDV6UFFNbGpDVTFYMGVqVktzbU5kTWdCdTlSQ2VUVE5BYnVQQUk1c3cwYkU5dzRTWXZjVkhCRTFPcnFnSFFYVkhBbjdGaHJHU21sTWdXdTBtcXB5TURWcGJaQ29xaUhoN0U?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-07T15:35:00+00:00"
+    },
+    {
+     "id": "1d78a3f2c8",
+     "headline": "Canucks Honor Alex Ovechkin with Tribute and Vintage Wine",
+     "summary": "The Vancouver Canucks paid tribute to Alex Ovechkin during his final game at Rogers Arena, presenting him with vintage draft-year wine and a special video package.",
+     "why": "A classy send-off for one of the greatest goalscorers in NHL history during his farewell tour.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOV1g1T2I5bjlKemNtN09PRVhhUmo3Qkp5RkxSRWJFdlBEQmJVVWg2MXNHdG9KUjRKa0V6U3RuVmFETkFiMFNDM3FCUEtLbXhCcGljN3I5NTUzb185aG5NbHlJT3dZSUEtTUxMSGNTNVpKQUZfZHFEYWo2Sjl5RG1DNkFFMU1JaVItT216amtrUGxGdC0wOHl2MjR1b3hiQy1OV01QQ2UyRVhOekJYUGpUZVhCaFdvcExZSmpNM3J3TW90Qm1OMFRSdA?oc=5",
+     "source": "RMNB",
+     "published": "2026-12-08T07:12:01+00:00"
+    },
+    {
+     "id": "41fd66457b",
+     "headline": "Canucks Report Buium Out Long-Term as Injury List Mounts",
+     "summary": "Vancouver announced that defenceman Buium will miss an extended period of time due to injury, adding to an already battered roster.",
+     "why": "More brutal injury news compounding an already painful Canucks campaign.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUV81bGRFdWNXTGZUemJONTVyZFhYUzN6eDFkeXNWc0FlcXhtMUxqU3I1eGZoeVdYdTZWNWlUZlRQQnJxazhSMXFkMl9KUjI0ek9sYmZhaWpvMWZvYWc3THJqWkpCWk5ZMG5XdUMzVVczWnc3Y1BUNE9QWEdBcEY5ZVg3Z0FCTmhqQktNQzl0ZkF0c3ZtMFJhUndxYWlfWi1zVWRjR0pVN0pnaW9ETDRqbm5sWEk4eF8yM21RRnhlSUVIYUhJaXQtWVZuc3pnQVRNaVVsX1VSMDY0RnNVZUxlZ0FrU1ZUSWM?oc=5",
+     "source": "The Hockey News",
+     "published": "2026-12-07T19:02:55+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fitness",
+   "title": "Run & Train",
+   "kicker": "Fitness",
+   "intro": "Footwear evolution, foam technology, and strength training insights.",
+   "stories": [
+    {
+     "id": "290d4a88f6",
+     "headline": "Salomon Introduces Radical 59mm Stack Height Trainer",
+     "summary": "Salomon has broken convention with a wild new running trainer featuring a massive 59mm stack height and hollowed-out midsoles designed for long recovery efforts.",
+     "why": "More unconventional geometry pushing the absolute boundaries of maximalist running shoe design.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZzlPQ2JVdXJFcGZ5a3NaQmxzLUxZdmVHQ081U3pabXA5eWZlR0hWY2xJbkpvcTVjR29CVElOZDBsOHdQbHUwWXBZVEE4Sm1OdUpXUHc5WE9ESl9KNHdvOF91bDRBTFdZWV9ENkRBLUhoenZKRzlOREpIYmhkTUxhV1BJcl92N3JYTmFQREdSamp1T0xCc0JPVHhYZDY0S28?oc=5",
+     "source": "Yahoo",
+     "published": "2026-12-07T09:45:00+00:00"
+    },
+    {
+     "id": "6d2dd9bec4",
+     "headline": "Mount to Coast Previews R1 V2 with New JetCell Foam",
+     "summary": "Early previews of the 2027 Mount to Coast R1 V2 highlight an update featuring proprietary JetCell foam at an accessible $170 price point.",
+     "why": "Good radar item for alternative running brands challenging legacy market share with novel foam compounds.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tUHBicG9XVTVjaHk0bXhRVU5wODB2Y3IySGduYUFUR1RVZlVYbmVzT0QtZWkwU0lNamJoVUZNOUlEV3BrX0FvRFJ0d0J6X1RGanVIMFZoTExxX0VYd0FVcktEZUctTy1uX2F1WkRKaDhieDZGWHc?oc=5",
+     "source": "Marathon Journal",
+     "published": "2026-12-07T21:43:03+00:00"
+    },
+    {
+     "id": "5b6e73d78f",
+     "headline": "Adidas Adizero Dropset Pro Reviewed as Hybrid Gym Performer",
+     "summary": "The Adidas Adizero Dropset Pro is earning praise as a versatile hybrid shoe that bridges heavy lifting stability with light agility work on the gym floor.",
+     "why": "Relevant gear option if you are mixing heavy strength training blocks with functional conditioning.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNmJwUW1UazlSRUxqUDZiRjhNNm1INXNLT0JuWGtibHhJT3M3WGk1Vno0aVh5eHdVZ0Vob1FjRVlwVnhkWmhtZjVOdmF1WXByMWJ6bnJRQ09OYTVITnlLbkFxM29JMjU4MzAwd05jSjJucHZCUURoWnBVcjlZenBWWjJQODViTzdzTmY4bEx6REM?oc=5",
+     "source": "Runner's World",
+     "published": "2026-12-08T01:11:19+00:00"
+    }
+   ]
+  },
+  {
+   "id": "offduty",
+   "title": "Off Duty",
+   "kicker": "Films, Games & Travel",
+   "intro": "Marvel cinematic countdowns and high-stakes trailer drops.",
+   "stories": [
+    {
+     "id": "e6318977d2",
+     "headline": "Marvel Drops Final Avengers: Doomsday Trailer Amid MF DOOM Tribute Rumors",
+     "summary": "Marvel Studios has released the final promotional trailer for Avengers: Doomsday, sparking intense fan discussion and rumors regarding musical tributes.",
+     "why": "The final marketing push before the December box office heavyweight hits theaters.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcUtnTFgwZzdiaE1oOGtSYk10TW1aMHhzc1VIYVJPVk10TEotMTlLX0g1b3YxNjFndGtRblZ5cjJYS2lNZzdDeC1zU3NCa09vNFZtTVJrbk5USHFUa1pBM0FUekpPMnpjQUNrRWdiZUZteGtBX0VqaXVzMEdaMWZQS3hxYnJjZ3BSR2FsSXg0ZTUtdURrZTAzUGFoZ29Dd3JfV25IcWtNRzVvZy13UEY2VFlMS01hRzZ4a21KaQ?oc=5",
+     "source": "The Source Magazine",
+     "published": "2026-12-08T01:16:15+00:00"
+    },
+    {
+     "id": "cea8468b6b",
+     "headline": "Avengers: Doomsday Presales Explode Past Endgame Levels",
+     "summary": "Early ticket presales for Avengers: Doomsday have officially shattered Endgame records as Marvel gears up for a historic theatrical opening.",
+     "why": "Signals massive global appetite for the next major MCU crossover event.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5hclJEY2ZuYjA2eUtQQkowc3JRQnotUENRdkRSRU1yVlBWM0FybjJiSlp0V3JnMFEyZEZCeTZKN21jMVpDSmo2bFVaUVpuV1RBbHNQUWJMeEdmR3o1LW9ZcQ?oc=5",
+     "source": "IMDb",
+     "published": "2026-12-07T10:18:45+00:00"
+    },
+    {
+     "id": "3463a6f1d6",
+     "headline": "Joe Russo Confirms Doomsday Hides Many Unrevealed Characters",
+     "summary": "Director Joe Russo has confirmed that Avengers: Doomsday contains numerous surprise character appearances that Marvel has kept completely hidden from promotional trailers.",
+     "why": "Builds anticipation for the narrative scope of the upcoming MCU tentpole.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wMHNDeHVqN1NJZ29Yemt4SWM4OUo0NEJsQTJ5Qy0xdm16eGdFU19lZ2NHdnF4RU5JQ1E2TDZIVkU5TWhLRGxjUkR1bmtXdnY5NTVwZ0NPQlFVWGFjYVJFTnl1ZWQ3WlE?oc=5",
+     "source": "IMDb",
+     "published": "2026-12-08T07:32:31+00:00"
+    }
+   ]
+  }
+ ],
+ "date": "2026-12-08",
+ "date_label": "Tuesday 8 December 2026",
+ "edition_name": "The Morning Edition",
+ "tagline": "Nick's daily read: EV, diamonds, business, food, AI, sport",
+ "goatcounter": "",
+ "generated_label": "8 Dec 14:36 +07",
+ "data": {
+  "sports": [],
+  "weather": [
+   {
+    "name": "Phnom Penh",
+    "hi": 33,
+    "lo": 26,
+    "rain": 71,
+    "label": "Drizzle",
+    "icon": "🌦️"
+   },
+   {
+    "name": "Singapore",
+    "hi": 33,
+    "lo": 25,
+    "rain": 100,
+    "label": "Showers",
+    "icon": "🌧️"
+   },
+   {
+    "name": "Vancouver",
+    "hi": 10,
+    "lo": 6,
+    "rain": 66,
+    "label": "Cloudy",
+    "icon": "☁️"
+   }
+  ],
+  "crypto": [
+   {
+    "label": "BTC",
+    "price": 47515,
+    "change": -1.25
+   },
+   {
+    "label": "ETH",
+    "price": 1436.27,
+    "change": -3.64
+   }
+  ],
+  "fx": [
+   {
+    "label": "USD/SGD",
+    "price": 1.292936
+   },
+   {
+    "label": "SGD/USD",
+    "price": 0.773433487813782
+   },
+   {
+    "label": "USD/KHR",
+    "price": 4073.388924
+   }
+  ],
+  "indices": [
+   {
+    "label": "S&P 500",
+    "price": 7222.5400390625,
+    "change": -1.02
+   },
+   {
+    "label": "Nasdaq",
+    "price": 23826.0390625,
+    "change": -1.49
+   },
+   {
+    "label": "Hang Seng",
+    "price": 22590.509765625,
+    "change": 1.07
+   },
+   {
+    "label": "Brent",
+    "price": 89.44000244140625,
+    "change": -0.5
+   }
+  ],
+  "podcasts": [
+   {
+    "show": "The Journal (WSJ)",
+    "title": "Could AI Break Crypto?",
+    "url": "https://video-api.wsj.com/podcast/rss/wsj/the-journal",
+    "summary": "The price of bitcoin is tanking on fears that artificial intelligence could manage to decode the underlying encryption that keeps each bitcoin secure. WSJ’s Alexander Osipovich reports on what we know about the AI threat to cryptocurrency…",
+    "date": "2026-12-07"
+   },
+   {
+    "show": "Business Daily (BBC)",
+    "title": "Follow the Money: Why do real Christmas trees cost so much this year?",
+    "url": "http://www.bbc.co.uk/programmes/w3ct8grx",
+    "summary": "Most of Europe's Nordmann firs begin with a seed picked by hand from the top of a forty-metre tree in Georgia, around fifteen years before reaching your living room. This year, growers are getting more for their trees while some retailers…",
+    "date": "2026-12-07"
+   }
+  ],
+  "headlines": [
+   {
+    "outlet": "Wall Street Journal",
+    "items": [
+     {
+      "title": "How Jensen Huang and His Top Lawyer Differed in Their Testimony",
+      "url": "https://www.wsj.com/politics/policy/how-jensen-huang-and-his-top-lawyer-differed-in-their-testimony-1bf584b8?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "How the Iran War Is Pushing ‘Shadow Tankers’ to Go Legit",
+      "url": "https://www.wsj.com/business/logistics/how-the-iran-war-is-pushing-shadow-tankers-to-go-legit-ccefd4b3?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "A Valuation Hurdle Torpedoed the Tesla-SpaceX Merger at the 11th Hour",
+      "url": "https://www.wsj.com/business/deals/a-valuation-hurdle-torpedoed-the-tesla-spacex-merger-at-the-11th-hour-9f34f42c?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "Carmakers Brace for Another Chip Shortage as AI Data Centers Soak Up Supply",
+      "url": "https://www.wsj.com/business/autos/carmakers-brace-for-another-chip-shortage-as-ai-data-centers-soak-up-supply-444f4dee?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "What Nvidia’s Legal Chief Told Congress About the Jensen Huang Saga",
+      "url": "https://www.wsj.com/politics/policy/what-nvidias-legal-chief-told-congress-about-the-jensen-huang-saga-18090c58?mod=pls_whats_news_us_business_f"
+     }
+    ]
+   },
+   {
+    "outlet": "New York Times",
+    "items": [
+     {
+      "title": "The New York Times Sues SpaceX’s A.I. Unit for Copyright Infringement",
+      "url": "https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html"
+     },
+     {
+      "title": "Can Pakistan Deliver on Its Pledge to Protect a Crucial Industry?",
+      "url": "https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html"
+     },
+     {
+      "title": "The Women Who Built Japan’s Economy Now Struggle to Get By",
+      "url": "https://www.nytimes.com/2026/12/08/business/japan-women-pension-poverty.html"
+     },
+     {
+      "title": "Meta Ends Confidentiality Agreements for Data Center Projects",
+      "url": "https://www.nytimes.com/2026/12/07/technology/meta-data-center-nda.html"
+     },
+     {
+      "title": "Funding Cuts Force Housing Watchdog to End 150 Fraud Investigations",
+      "url": "https://www.nytimes.com/2026/12/07/business/economy/housing-watchdog-fraud-pulte.html"
+     }
+    ]
+   },
+   {
+    "outlet": "CNBC",
+    "items": [
+     {
+      "title": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
+      "url": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html"
+     },
+     {
+      "title": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
+      "url": "https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html"
+     },
+     {
+      "title": "Treasury yields little changed ahead of Fed’s December meeting",
+      "url": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html"
+     },
+     {
+      "title": "U.S. State Department payment system hacked, shut down: NBC",
+      "url": "https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html"
+     },
+     {
+      "title": "Indian carrier SpiceJet's auditor quits, flights grounded as Iran war takes a toll",
+      "url": "https://www.cnbc.com/2026/12/08/india-airline-grounded-iran-war-spicejet.html"
+     }
+    ]
+   },
+   {
+    "outlet": "CNA",
+    "items": [
+     {
+      "title": "DBS begins selling tokenised physical gold via its Digibank app in first for Singapore",
+      "url": "https://www.channelnewsasia.com/singapore/dbs-gold-tokenised-first-retail-investors-6631331"
+     },
+     {
+      "title": "Japan may intervene alone if yen sinks well beyond 160, ex-BOJ's Shirai says",
+      "url": "https://www.channelnewsasia.com/business/japan-may-intervene-alone-if-yen-sinks-well-beyond-160-ex-bojs-shirai-says-6631246"
+     },
+     {
+      "title": "New York Times sues Musk's SpaceXSI for copyright infringement over AI training",
+      "url": "https://www.channelnewsasia.com/business/new-york-times-sues-musks-spacexsi-copyright-infringement-over-ai-training-6630101"
+     },
+     {
+      "title": "India markets regulator partners with WhatsApp on investment scam alerts",
+      "url": "https://www.channelnewsasia.com/business/india-markets-regulator-partners-whatsapp-investment-scam-alerts-6629181"
+     },
+     {
+      "title": "South Korea's NHN Payco says data breach exposed personal information of about 6 million users",
+      "url": "https://www.channelnewsasia.com/business/south-korea-nhn-payco-data-breach-6627271"
+     }
+    ]
+   }
+  ]
+ },
+ "health": {
+  "ok": 76,
+  "failed": {}
+ },
+ "stats": {
+  "candidates": 235,
+  "sources_ok": 76
+ }
+}
