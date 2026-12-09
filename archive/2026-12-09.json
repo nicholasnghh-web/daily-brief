@@ -1,0 +1,782 @@
+{
+ "mode": "fallback",
+ "cover": {
+  "headline": "Signet Jewelers' lab-grown diamonds could support margins despite falling prices, says UBS",
+  "dek": "",
+  "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdUI1dEpLUHQwYnQyelA5OFhxNHJ2SjhOZnZ4dFIyQlhqT2hVYTZaamVoWFZyNW84dU5UYUhiakk2NnNPdU1yb1lxX1pFZnFtVXA4RkZZLUJiN3R1VWVKenIweVdGZ0d1c1FWS1BmN2Frd2FzbTNFVUJwMUFKQm92UzExdUtwYnFKWlNhNmlyYmJ6RXR2TjBMblJGTHFVa0ZXazgzVFVhQ1VDejFRQWdvazkwLTZEQ0t5MFFhUllVRDNNVEFpeDRsUHM0cW9aODFwNkJ0T0REc29mVWdaczFLdGpjSXN1dFBhaTc4UG1Bb1g?oc=5",
+  "source": "Proactive financial news",
+  "section": "diamonds"
+ },
+ "take": "",
+ "telegram": [
+  {
+   "text": "Charge+ & EV: BYD Megawatt Chargers Work in Extreme Cold",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAwdUhXeGh4Z2IwdHEycFpiWktlZUJyUV9ZWWFCcUFQTGF0aUpwamFZazVGbkMyUFJWbXRsNzFpTEhMRno0YlFWdU0zZ29yYzRsdnktU190QldJUS1kX3pBREFEWkxmTGlVa0FENDg0cmM3VnY0Z0s5V0V1c0lEUQ?oc=5"
+  },
+  {
+   "text": "Lab-Grown Diamonds: Signet Jewelers' lab-grown diamonds could support margins despite falling prices, says UBS",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdUI1dEpLUHQwYnQyelA5OFhxNHJ2SjhOZnZ4dFIyQlhqT2hVYTZaamVoWFZyNW84dU5UYUhiakk2NnNPdU1yb1lxX1pFZnFtVXA4RkZZLUJiN3R1VWVKenIweVdGZ0d1c1FWS1BmN2Frd2FzbTNFVUJwMUFKQm92UzExdUtwYnFKWlNhNmlyYmJ6RXR2TjBMblJGTHFVa0ZXazgzVFVhQ1VDejFRQWdvazkwLTZEQ0t5MFFhUllVRDNNVEFpeDRsUHM0cW9aODFwNkJ0T0REc29mVWdaczFLdGpjSXN1dFBhaTc4UG1Bb1g?oc=5"
+  },
+  {
+   "text": "Cambodia & Singapore Business: CDC-approved investment capital hits almost $1 billion in November",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZEtmYldYc3JjTDBuMDZLV2hJRmJoRmlONzUxdXZzVjYtQVdLRmNJQjhoNWFFcGZhazJNZE5OVm5uZS1uc09Ja2NSZ3NLSmVkQVJBcy1UNkQyY0JjeGVfSDg0MmJEYy1qRkRpZHFYTGpYN1VWNUc3TllldGNzNXFEYjVpMG1BWjFXTVFWdEFjVlVibXJHZjlabENmZXZxM3V1RUNj?oc=5"
+  },
+  {
+   "text": "Food & F&B: Japanese sushi chain Hama-Sushi opens first Singapore outlet, with two more planned",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRVRhZnpaOU5TNVF3VnV6ZnVsSElYLWFqWEF5MXVqZ0JvNUNaSjhJamRtMEZuRHU3TWJpSzIwSjhaOU03U0JTeXlYMk9pQTdlT2JNRTdOYmNVQjAtNGZ0RmxHdEw3MHJqVGZ5RWF5ZnBHV1RKa3ktZ0Y1eUplTzBtUXViS3VNcU1HVFF3UGNkdUNtRXFBTTAxY0dtUWpmNjdSeHhGQ2FuUU1vUHNEQXQtNVhYbEJaLXR0MnlPazdfUndHWTVmdk9CbDJreFg4cXEyaWJDRkdSWXdNbUU?oc=5"
+  },
+  {
+   "text": "AI: Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory",
+   "url": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/"
+  },
+  {
+   "text": "Business & Markets: U.S. Stocks Up Ahead of Fed Decision",
+   "url": "https://www.wsj.com/finance/stocks/u-s-stocks-up-ahead-of-fed-decision-d6270cb5?mod=rss_markets_main"
+  },
+  {
+   "text": "Sport: F1 Driver Ratings: Kimi Antonelli, Max Verstappen, Lando Norris, Lewis Hamilton and rest of 2026 Formula 1 grid rated",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNdk9sNk40S2Z5TWIxSGl4eDVnUXJKcHFpbk8zbUotVktWMzAtMHE4UnRYR2VKRDJrcE1kYUkyRVd4ODdnNGxfSUpLWXJ5VlpsQU9KMV9qSS1OSEFwN1dXeEZjcnlsLThnc0RVMGx3eXk1MDh0Y1hPZG9adzVSaHNVYksybHkyX290eG9lZ2ttb2FPVXllUEluZUZtcE04emR0d2xxTzQxMHVXM3p2U01oTi0xZnRubDltNF9jNHpRclVlVFFXR2dIM0xQa2xtai1mX0pIdDZKVWp5eDQ1eGRhb2pEdWRrZkl3OTk1NQ?oc=5"
+  },
+  {
+   "text": "Run & Train: The 6 Best On Running Shoes of 2026: Reviews",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iZXFwR1diRExrc3lsNjFlRnFlaEdJelQ0MW1vUjFhSi1BLWlpY1ZNNUFmRjBNdXRsbllQb18xSzV4TWxfb0JBb2lwYUFaRzRib0Y1SUtQNmk3cDQ?oc=5"
+  }
+ ],
+ "canucks": "",
+ "markets_line": "",
+ "sections": [
+  {
+   "id": "ev",
+   "title": "Charge+ & EV",
+   "kicker": "Charging",
+   "intro": "",
+   "stories": [
+    {
+     "id": "9375793a26",
+     "headline": "BYD Megawatt Chargers Work in Extreme Cold",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAwdUhXeGh4Z2IwdHEycFpiWktlZUJyUV9ZWWFCcUFQTGF0aUpwamFZazVGbkMyUFJWbXRsNzFpTEhMRno0YlFWdU0zZ29yYzRsdnktU190QldJUS1kX3pBREFEWkxmTGlVa0FENDg0cmM3VnY0Z0s5V0V1c0lEUQ?oc=5",
+     "source": "GreenCars",
+     "published": "2026-12-08T16:04:40+00:00"
+    },
+    {
+     "id": "d2272eed70",
+     "headline": "BYD's Megawatt Chargers Faced -22°F Cold. They Still Charged EVs In 12 Minutes",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUU9xN0dVU2I1SU1faUY2UzBDOV9lc1ZmNzdpUnhMa2NKN2dCMlB4TjRXNjQ0cWRKUmRYbkYzZDkxWndSVHNxMFBHd1A4by1pQTd6ekhsQXhBbFNnTmVNTEQ4UFFQWF9kM2FLMmVXNndaRld0WW9KWG9Pc2NpUWt3SjJMVlJmMlVfUE5OYkpvMUZzcWkzTk1mQkVLMnYwcnc?oc=5",
+     "source": "Yahoo Autos",
+     "published": "2026-12-07T09:57:50+00:00"
+    },
+    {
+     "id": "f9699b1689",
+     "headline": "BYD Is Building Its Ultra-Fast Flash Charging Network At A Ferocious Pace",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8wMmU2SmtydTBaZlNVNEJBN2lERUNwODUzY1dSVXQzUm1BY1p3MjZlb2p0WDRxRlJnYUZPZEtSMkVpaW51Ui0tVlVKQk5oYTZjQnpybHRpME1QeFg5cFgzRUdNc3dRZzFNbUdRYVZ5UQ?oc=5",
+     "source": "InsideEVs",
+     "published": "2026-12-08T14:18:46+00:00"
+    },
+    {
+     "id": "d00ec2e264",
+     "headline": "Tesla's Megawatt Chargers Are Coming Soon. Here's Where The First Ones Will Go",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5zRVUtNndlbWl0bW9SQkdqQmdsb292LUZJaDAweXFpUUVPZTN5cUhNelJoZUpUZ3dxTUV4T1RHVk4xdEg2amNoY3JMRFRWYXR2WEFBaVRsOVI4eXEyZllLY29zS2ZSTFExR3ltel9RdDBNWEY2U1RN?oc=5",
+     "source": "InsideEVs",
+     "published": "2026-12-08T14:17:47+00:00"
+    },
+    {
+     "id": "8a74c7de22",
+     "headline": "There's Finally A U.S. Alternative To Chinese 'Megawatt' Chargers. But It Has One Big Issue: Worse Cars",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YSUd4b1pmVXkyTlp1b3dDMlVLNTQyZkl4SldWek1YYTJPTVJ6U05mMVFaVDRXeDlTdUNNazdpYWRYeFdQVWlWSVNTYndqTjMwQTViUjlmZTRaN0pEYzgxaTYyeTV3UVZTOE5qZzA5Q2NSRVJtUHdPekNXSUtzbms?oc=5",
+     "source": "InsideEVs",
+     "published": "2026-12-08T09:48:43+00:00"
+    }
+   ]
+  },
+  {
+   "id": "diamonds",
+   "title": "Lab-Grown Diamonds",
+   "kicker": "Diamonds",
+   "intro": "",
+   "stories": [
+    {
+     "id": "3e1f8c2f7d",
+     "headline": "Signet Jewelers' lab-grown diamonds could support margins despite falling prices, says UBS",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdUI1dEpLUHQwYnQyelA5OFhxNHJ2SjhOZnZ4dFIyQlhqT2hVYTZaamVoWFZyNW84dU5UYUhiakk2NnNPdU1yb1lxX1pFZnFtVXA4RkZZLUJiN3R1VWVKenIweVdGZ0d1c1FWS1BmN2Frd2FzbTNFVUJwMUFKQm92UzExdUtwYnFKWlNhNmlyYmJ6RXR2TjBMblJGTHFVa0ZXazgzVFVhQ1VDejFRQWdvazkwLTZEQ0t5MFFhUllVRDNNVEFpeDRsUHM0cW9aODFwNkJ0T0REc29mVWdaczFLdGpjSXN1dFBhaTc4UG1Bb1g?oc=5",
+     "source": "Proactive financial news",
+     "published": "2026-12-08T19:00:00+00:00"
+    },
+    {
+     "id": "63710f17c5",
+     "headline": "The Paradox Of India’s Lab-Grown Diamond Boom",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBlRWpsUC1lYUlkT2p4R0VpNE1WRHBFb2VOWDNnbnVEeVZVdDN4VUR1UHhqYmJaRUVBdm1ZYWMyUndHZXdwX1BES0hUOC04RVRJVjgxOGZ5aUJjT1llVWpqTUhya3RDMjhjUm50ZWhlUkdrU1hpX3lBOElNY0M?oc=5",
+     "source": "Inc42",
+     "published": "2026-12-08T05:30:06+00:00"
+    },
+    {
+     "id": "16ab7bc615",
+     "headline": "Lab-grown vs. natural diamonds: What to know before buying jewelry this holiday season",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNTQ5VUlQMzZmVEhULUVIY0VJZmsyNFowelJfX1M2TlhsdHd4VktaMFpqZEFnT01BZkZrXzJGbVlGLTlNaDJTZjdaNWxKUEN6UVVWVzFtVlhkMmlvdVRNUjlNME00TEFBbzFqMWpSdEgzVWdLdmJaS3hQNjBNdFN2NjZLYUpka0RSWlVFaTN0MUtpeER0NHd6c2J3Q1hhZmQ4ZVdLT2JpelBGbjFsS3hpV19jOFNid2FQTl9EVFZXTkpUYVBiUjhv?oc=5",
+     "source": "KSAT",
+     "published": "2026-12-08T13:38:26+00:00"
+    },
+    {
+     "id": "abb9c34b65",
+     "headline": "Surat Lab-Grown Diamond Producers Get Just 3% of Rs.2.20 Lakh Crore Market",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObTFHXzkxSmQyT1o4VzdYRGV3dHh3NDlYdGwzQWE2MF8zOGUtblRGb3diaWJDRjdDRzRvTFNZVkY5bDZUUndQazFqVHVfSjVBd3dILVZlZUlidkttTFNRRl9oNFZPdVBNcnVPTzNwbHZDQWt4NURILS0tVGxrcEVYdTJSREd4RU1wclVnLUsxalBfM0QxY3ZkZDJGRmlvc0w4aEpPZHgtUjE?oc=5",
+     "source": "The Blunt Times",
+     "published": "2026-12-08T10:18:39+00:00"
+    },
+    {
+     "id": "4d74bd7fd6",
+     "headline": "The Future Of Diamonds Is Lab-Grown: Why Consumer Trust Will Define India’s Next Big Leap",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZjhqOUU5MVlXX3hYcXg0dnZjYUhEWXdBSjZFZG9fMnFPUS1TbGxQM2FUNFZqbjdfMDM1MnNuSW4yY09hMGtxczRKLXFFRVhkUVRwQ2xfem5kaEducUZYTF9qbWlGQldmUW1JaEZzZjFBLW5iSUNBV1piUFBDNEVMQzRFUFk5RUlCc3lqLWZweEtWemowcm9XZnFmbkdJNmdmc2p4Qkw5NWdpZEJXd0tWV1g4NUstZmFTWWpOUmZmVmdwc0dVak53S0UzRzZlZw?oc=5",
+     "source": "Goodreturns",
+     "published": "2026-12-08T06:23:40+00:00"
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "title": "Cambodia & Singapore Business",
+   "kicker": "Markets & Policy",
+   "intro": "",
+   "stories": [
+    {
+     "id": "3bb9fc4b03",
+     "headline": "CDC-approved investment capital hits almost $1 billion in November",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZEtmYldYc3JjTDBuMDZLV2hJRmJoRmlONzUxdXZzVjYtQVdLRmNJQjhoNWFFcGZhazJNZE5OVm5uZS1uc09Ja2NSZ3NLSmVkQVJBcy1UNkQyY0JjeGVfSDg0MmJEYy1qRkRpZHFYTGpYN1VWNUc3TllldGNzNXFEYjVpMG1BWjFXTVFWdEFjVlVibXJHZjlabENmZXZxM3V1RUNj?oc=5",
+     "source": "Phnom Penh Post",
+     "published": "2026-12-09T05:41:46+00:00"
+    },
+    {
+     "id": "70c12515c6",
+     "headline": "Minebea targets $1.9B Cambodia investment by 2029",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT2gyc2Utc3NWVDNuM1RLdnBFc0xsSDU2VF96dGhTdkRwbFJJMXRWSXNNZG95STdIUS1mNndORk03NS1LNTl5NWFYOGxNVHp3ZnloQnFrQmZuYVdYMkdrYzJwRDdJaklVTUZjc3hOYUZDMnhVcU5KZExzUlllRlVNQzJpRlRUeVcwTTF0VHJjak82Zw?oc=5",
+     "source": "Khmer Times",
+     "published": "2026-12-09T00:40:16+00:00"
+    },
+    {
+     "id": "edb1f16a0f",
+     "headline": "Francophonie: Cambodia opens four new investment corridors",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaDhjSnkyLVU1bFk1TFFMay1qYWhHbHd2dE5RN3JRMnQteUxYdGhqZGZvZlh2aWpiUTlVUWtEUENSb2ZVUlJrR2hfOVgtOVVOOVdJMjV4Z3JERzh0R1dFVnM2eFZCemQwbTBaZ3VEOXFfbHB4R2tkU2VVUFlDT3JqT280aWhiQjY3M1RWTGZON2lRYjU0WHRKVA?oc=5",
+     "source": "Cambodgemag",
+     "published": "2026-12-09T00:22:08+00:00"
+    },
+    {
+     "id": "63b3d56239",
+     "headline": "Cambodia grants Minebea 10-year exclusive rights to produce ball bearings",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc1FxYldLRG5oUkF2TDgyUkRFNV9UMU82d3E2N0tGcHF0d0hvN2prb0hqanE4aDlfc2R4WExtejRDRnNGdHlCMFJpS2w1WkJuSDNKaHdnVHlkc3BsdVZlOVF3eTNZMHhsSlVpYjlyd1lvQzJMUzJxOTNESjFZekdHbnRLRXh5T0phTGlubGxQdmc2OExSSEptejZPeG8xMUVRM3ZzUWZYWlVEeUpTSGhzNmZzNA?oc=5",
+     "source": "Khmer Times",
+     "published": "2026-12-08T17:20:58+00:00"
+    },
+    {
+     "id": "fa410b9097",
+     "headline": "Cambodia, Philippines eye deeper trade and investment ties",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSmFDZ21nSk9heThuMmJ4OGhrVXBud0p1Q2E1VWo0WEh3OWxXQnFFNk5OVURiOWs0WjBQbUxZRDJ3SHdpM3pDaGVhLVZjdlU2R2NndEFBaUgwUnRqbFlneEVtbXhJaHZJTUhfN0JlS2ZaOUc2YXhnaUthMzNXRkVKczFPbkNuM2tSaDk4OWxobFdKMFpJSHQ2SmNiSE9KQQ?oc=5",
+     "source": "Khmer Times",
+     "published": "2026-12-07T17:15:15+00:00"
+    }
+   ]
+  },
+  {
+   "id": "food",
+   "title": "Food & F&B",
+   "kicker": "Food",
+   "intro": "",
+   "stories": [
+    {
+     "id": "df1d531281",
+     "headline": "Japanese sushi chain Hama-Sushi opens first Singapore outlet, with two more planned",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRVRhZnpaOU5TNVF3VnV6ZnVsSElYLWFqWEF5MXVqZ0JvNUNaSjhJamRtMEZuRHU3TWJpSzIwSjhaOU03U0JTeXlYMk9pQTdlT2JNRTdOYmNVQjAtNGZ0RmxHdEw3MHJqVGZ5RWF5ZnBHV1RKa3ktZ0Y1eUplTzBtUXViS3VNcU1HVFF3UGNkdUNtRXFBTTAxY0dtUWpmNjdSeHhGQ2FuUU1vUHNEQXQtNVhYbEJaLXR0MnlPazdfUndHWTVmdk9CbDJreFg4cXEyaWJDRkdSWXdNbUU?oc=5",
+     "source": "VnExpress International",
+     "published": "2026-12-09T00:12:44+00:00"
+    },
+    {
+     "id": "8996b8b163",
+     "headline": "Fewer Chinese businesses plan to increase investment in Singapore next year: Survey",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd2ZYTFhqVmdybWJYbkVMa1NWYU9obDNQRzFRRDBSdHpKb2tZLXZfSTh5TjJ1SzFjVjhfV2FtUmI1eVZKcFlxYWpLdmdKanh3TG1GZVp4d09lZWNmZ1VBUUFITmxNSXI2RE1VQk5FRXo4TzlZbUR3b3RCemJmd1EtRHl5bS1LOTY5Y0ppMXc4RU5wMzdBRlFYUWpVS2lEVFlMUHhXNHJxclNnRXIxOWVmUUJLQnlaNE5WYklNV1RR?oc=5",
+     "source": "The Straits Times",
+     "published": "2026-12-08T08:30:00+00:00"
+    },
+    {
+     "id": "d2e210561f",
+     "headline": "From Oatzempic to Beanmania, What Do Waitrose’s 2027 Food Trends Mean for Plant-Based Brands?",
+     "summary": "10 Mins Read UK supermarket Waitrose has released its food trends report for 2027, highlighting how GLP-1 use is fuelling oat consumption while beans have their moment in the sun. Here’s what top plant-based brands think. Between “oatzempic”, “beanmania” and “milk sommeliers”, Waitrose’s 2026-27 trends report sure does have some catchy phrasing. Whether the content itself stays in […] The post…",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://www.greenqueen.com.hk/waitrose-food-trends-2026-2027-glp-1-alpro-oatly-bold-bean-plant-based-milk/",
+     "source": "Green Queen",
+     "published": "2026-12-09T01:00:00+00:00"
+    },
+    {
+     "id": "e63ebe23a8",
+     "headline": "AI Vendtures Heads to CES 2027 as the US Gateway for Autonomous Food Technology",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZE5TRVQzV0ZucGZMVjY4T3E4eHFTTFltelp2bTcxdHRBaTRqd2NVQlB6NGxtNU81V3d2MnFWRk9GaHFhVzhNRlpISWV5UkVDNFptajNSR3l4VXRkMDU3SmFDZHAtek1XUG5LaFc3OVdSMGQwQmp4T0Q1Ujd5bElTdW0wUGZTSzFvR0RHOTV4cl9STWdXbE1GT1AzNm9mVzlnNFRKWVEwSXZaNUZXNWg3YVdLMmdhSTcyUFY2SExzQkx1U3otU282VzBVWVRrOU1x?oc=5",
+     "source": "The Detroit News",
+     "published": "2026-12-08T14:49:17+00:00"
+    },
+    {
+     "id": "3fa4356757",
+     "headline": "Gemini, Samsung Electronics Google's 2026 top trending searches in Korea",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbnRvUFhHSlhWY19heTVCbC1jdGdWcGxfRUxkSk1MYmFxWEFPcklZZUJUUl9oM28wVmhyQU1ERkRJems0bS1GdFIydWpxVUUwcmstYUx0dC1kOUFYOERXM3dHMVpPeTlrVXZVZHB5dXA2SG8wWktMN3c3YjBkMVBBV2RGd3ZFTFBsbTc5ajRaS2tHM1psS2Z6RHRoQ1lNYWFKd2Fob0ppUFUyQ0xfY2Jyb3E2ckJUYzd4b2MzTkpQbEQ3d0x4aGfSAcsBQVVfeXFMUFphQjMxMWFCRHRGVTEybjNlMUNnWHF5bC1FVWh1MjJZMFpYcDNfTVlYS3d3T3NjSHg1SWZsTXRzcU5Mak1JeGotREhJb1FVdkg1WXNnR0JObktMQUxOamM0ZmdyNE4wVUctMjBVX3ZFVW40eU1mM0dSS2poaWg0OFROZmwtNUlTRU1iclhISWtqX3BSaXpWaUFjckVIcnczRmUtbVNkX3VGajhtMVU2ZGtRYzZhaWR0RVhnY3VmbGZNeVpydFJ1MmRRbUk?oc=5",
+     "source": "The Korea Times",
+     "published": "2026-12-09T05:43:05+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI",
+   "kicker": "Artificial Intelligence",
+   "intro": "",
+   "stories": [
+    {
+     "id": "4847887451",
+     "headline": "Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory",
+     "summary": "Anthropic now bars the use of Claude for cryptanalysis after reports that AI models found a weakness in widely used internet encryption. It warns that its filters could also block number theory research. Meanwhile, Anthropic mathematician Levent Alpöge has announced more AI-assisted proofs, calling the result of his work with Claude “quite sci-fi to actually have in hand.” The article Anthropic…",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/",
+     "source": "The Decoder",
+     "published": "2026-12-08T21:03:07+00:00"
+    },
+    {
+     "id": "ae2745b244",
+     "headline": "Quoting Anthropic",
+     "summary": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. — Anthropic , Updates to our Usage Policy and cyber safeguards for cryptanalysis Tags: anthropic , claude , ai , llms , ai-ethics , generative-ai , ai-security-research , cryptography",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+     "source": "Simon Willison",
+     "published": "2026-12-08T19:17:25+00:00"
+    },
+    {
+     "id": "5e4ccf7946",
+     "headline": "Google lets Gemini agents change the rules mid-chat without starting over",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeTRjeWVhekNMSk1ON1hLV1lFTFBfTHIyZ21NajJ1c2tqS3E4TUlXOGx2X0lLWDlYZ2gxZ0htTkdpNVNFTWlhQ1hyT3ZUUWdIRVZmbjBRRllRdXpLRUFEWFBCWWNjRm1zdHVaQURyN3ZWRGl0Q1NrR2dSdkJTRk0zZXpHZ3psQVF3R3AzaVFjXy0zTmxVLWc?oc=5",
+     "source": "PPC Land",
+     "published": "2026-12-07T21:00:15+00:00"
+    },
+    {
+     "id": "353d791e9e",
+     "headline": "Anthropic tells companies to check whether simple code will do before building an AI agent",
+     "summary": "Anthropic has published a practical guide to taking AI agents into production, based on its work with customers. Building a prototype takes a few days, but most of the effort goes into system access, security reviews, and approvals. The company recommends a five-phase process and says teams should first check whether simple code can do the job. The article Anthropic tells companies to check…",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/",
+     "source": "The Decoder",
+     "published": "2026-12-08T13:11:17+00:00"
+    },
+    {
+     "id": "6e8df023f6",
+     "headline": "Obin AI raises funding for AI agents at financial institutions",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeHUxaHVLeTUzOHd5bVRTaWhmWUxIb3R2TUNPN2puV2hrVFp1akxVM0cyb2xnNmEyTldxNjkxOG5EY3JSNnZLdWRtQVBsQm1wM1haQ2hFNHJZa0dYQU8zOHh4d0QxSEZDbFRjTXd6VEU5cnZRdXBBZGdjTVoxYVZqX252blBQelJmS3lFWElLTV93UQ?oc=5",
+     "source": "Axios",
+     "published": "2026-12-08T13:03:14+00:00"
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "title": "Business & Markets",
+   "kicker": "Money",
+   "intro": "",
+   "stories": [
+    {
+     "id": "1f68803d9a",
+     "headline": "U.S. Stocks Up Ahead of Fed Decision",
+     "summary": "U.S. stocks rose ahead of Wednesday’s Federal Reserve decision, as traders awaited signals from the central bank and artificial-intelligence bellwether Nvidia.",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://www.wsj.com/finance/stocks/u-s-stocks-up-ahead-of-fed-decision-d6270cb5?mod=rss_markets_main",
+     "source": "WSJ Markets",
+     "published": "2026-12-08T21:46:00+00:00"
+    },
+    {
+     "id": "a01e17420c",
+     "headline": "Technology stocks rebound, pushing the S&P 500, Dow and Nasdaq higher",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQa1VwSFg2ZlVBeFBOcHJhdVh4MWFxTWFfZjljNTRKT1hvNFhpWTJ1VlBfaFc3QVk1TTRZUzlrUzhyalVzdjR3RHpFazJvS3BDMHFxNk02YXVuVlZFcUo2b05CUXlXNWZKbXFxYzk5RWpRSWRQZ0cwRk5RWjdYLTdZNE5iNU1ZSFo1RnQycUtpRmpTZ2dEVXU2VGg2QlE?oc=5",
+     "source": "BNN Bloomberg",
+     "published": "2026-12-08T21:10:06+00:00"
+    },
+    {
+     "id": "c3f93a2f3d",
+     "headline": "Asian Stocks Fall as Markets Await Fed Rate Decision",
+     "summary": "Markets are awaiting the central bank’s signals regarding the rate path next year.",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://www.wsj.com/finance/stocks/asian-stocks-fall-as-markets-await-fed-rate-decision-96a9f138?mod=rss_markets_main",
+     "source": "WSJ Markets",
+     "published": "2026-12-09T05:56:00+00:00"
+    },
+    {
+     "id": "22c44e8726",
+     "headline": "Hang Seng Index Falls Over 220 Points as US Fed Rate Hike Concerns Weigh on Hong Kong Stocks",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWi1uZ0ZCazlwMFJaYXBBX0tELS1KTTBxUWR2VlgyYXJYVDRnUF9BSmg2Qnhhb1dwYi1idGJsU25hMmExSURPR2NGcllBZlZRT1Ntdldmb2daS2o2RUFyZzhSZzVnd3BxZkRnZzlQSHFwVDVWdlRBaXp3aVFiSFF2bjU4aERfMHI3VFQtZUtOdTEzSFFvX19mMjUwM3FDUHVVdkZDWjQzVlkwVmN3SlhXcmJxSnBVUDQzS1BMZk5kMTUzY3lVemN4TngxNkxhS1hpYXgzOQ?oc=5",
+     "source": "Kotak Neo",
+     "published": "2026-12-09T05:35:56+00:00"
+    },
+    {
+     "id": "8d0b64f2b7",
+     "headline": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcnVsZmRFZ3NXSWNzNnRrNG1xYkhSRE82LU0ydzdFZG50dlQwNGZUMXRWcWdDakZDcEJVeEFhQjdST0g4d0Fud0NvR1d6WHF5a0p2QmljMjJ1VVZ1THExd2psVG52NFE2cEFreXE3c0hvVjVtQlZpaWsyUElmcHdVOUdreDJ6TFltdWRWZWRVelJ6dWV6VWU2R0Y2MHJYWTZaSENvM3VuSUsydUJoR1NSSjdGQjRRdw?oc=5",
+     "source": "24/7 Wall St.",
+     "published": "2026-12-08T14:15:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "sports",
+   "title": "Sport",
+   "kicker": "Sport",
+   "intro": "",
+   "stories": [
+    {
+     "id": "e1d393a827",
+     "headline": "F1 Driver Ratings: Kimi Antonelli, Max Verstappen, Lando Norris, Lewis Hamilton and rest of 2026 Formula 1 grid rated",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNdk9sNk40S2Z5TWIxSGl4eDVnUXJKcHFpbk8zbUotVktWMzAtMHE4UnRYR2VKRDJrcE1kYUkyRVd4ODdnNGxfSUpLWXJ5VlpsQU9KMV9qSS1OSEFwN1dXeEZjcnlsLThnc0RVMGx3eXk1MDh0Y1hPZG9adzVSaHNVYksybHkyX290eG9lZ2ttb2FPVXllUEluZUZtcE04emR0d2xxTzQxMHVXM3p2U01oTi0xZnRubDltNF9jNHpRclVlVFFXR2dIM0xQa2xtai1mX0pIdDZKVWp5eDQ1eGRhb2pEdWRrZkl3OTk1NQ?oc=5",
+     "source": "Sky Sports",
+     "published": "2026-12-09T06:00:57+00:00"
+    },
+    {
+     "id": "cd51ca3d74",
+     "headline": "F1: McLaren seek to overturn Lando Norris' five-second penalty at Abu Dhabi Grand Prix",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10bkdYemZVTTVCTnZsNjVkUXcxd0t2SU5QRnpxNkp3NndqcW92WVRhX3NrYkhyR2pRZHRhT3BNa3E1TWFPcV9YSDhTbmtOM2d4c050UEgxNlJfejB3eGVFa1RtanlJbUQ3?oc=5",
+     "source": "BBC",
+     "published": "2026-12-08T20:53:55+00:00"
+    },
+    {
+     "id": "fbf4167905",
+     "headline": "4 Trade Ideas for the Canucks' Elias Pettersson Amid NHL Trade Rumors",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYmtJOXFFTlBCOFhnLTdma3pBS2FNOV9pazVrMlM4MXc1U0k0aXRHcklmTzgyV2JrZ0Jmc3VqOUZETE0yZDhaN2JJLVBMUkFNQW1QUUdwdmJ6TzBDRnB2ZHYzQlc2ZU50Q2V4VnVyMXNKcHpYenAxY0RnQll4Q0p6QmdCcldITGJHNEUtV3J0SUpVQWRoV2llNF84dUNyVUVfaXBKMVNmdjI?oc=5",
+     "source": "Bleacher Report",
+     "published": "2026-12-08T16:15:48+00:00"
+    },
+    {
+     "id": "4bff987597",
+     "headline": "Ranveer Singh Picks Baazigar's Madan Chopra For Formula 1 Abu Dhabi Grand Prix Winner, Dalip Tahil Reacts",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcW00MUVpRGdFS0wtOTl0Z2t4R19ieHBDNTZRTXlwOGphbTlLTDRySDlkd3I3OVdfZTJQMWp6MmhZMEh6QnVTTEZncHRIR1hhSFhtYVQ0NElhMGp0SnhjZjNmb0ZkRENqUUR3WmlyOWo0UEh6dTA4T3BwTUI2MlphM0MtVk9UNHYwUURJUDdOZ0d3RlV4SFNhTmNDSlk2Y2RGN1hLVFkxdVpUTFlmOVlkeWRiZ2E1U05zZzV6WTdkUEVVSmkwenFsekRPUXdHMkIwbWREalpUUFNGWngtVHh4Y9IB6AFBVV95cUxQVk50ZFdsOHlDWGRxWS1LTGsyaGNld0N5dFgtazh2VkxORWhMOEMxLTZpOTBTSUg3QW8yV2ZxOW9SYTV1ZVJqcE9paXAxWVBDRmlwUERqWVktWUtEcmJCMmpSYUhhTFdjcUlwVDNRS0t1VEtpSlpKNm9UcEVaSS1ZdThPLUhZWkpnZ0FnX1FINGs4ckpwUW4xaTlpbkRQRXZpUmEzb2dHOEVtZjlXV2FLVTU0NXY4VGtCc2Q5eTlwSUFRUDVIbVRULU5zT1RKanpoWTBXX1BMdlJSWHJER3h5ZnBlRzkxWElU?oc=5",
+     "source": "NDTV",
+     "published": "2026-12-09T05:20:02+00:00"
+    },
+    {
+     "id": "bb0329e428",
+     "headline": "Canucks provide injury update as Pettersson returns to 'practice'",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc2ptd2NJR2NYNlUtS3BRdUZFbndNRldHYjJoTHNFbGU1cHE5U2R3SExqbFAteEVtMEdYeklCOUYwVmVsUlVmdFl4RWlOcVgtdlZETXFMUHNodnF0c2x2d2ZGcUtfamQ2YWhWdm15bnE4OWFNRDBYMFZqWEhzN0M2ZXU5bHhJd3Na?oc=5",
+     "source": "Daily Hive",
+     "published": "2026-12-08T22:13:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fitness",
+   "title": "Run & Train",
+   "kicker": "Fitness",
+   "intro": "",
+   "stories": [
+    {
+     "id": "3ff3d41419",
+     "headline": "The 6 Best On Running Shoes of 2026: Reviews",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iZXFwR1diRExrc3lsNjFlRnFlaEdJelQ0MW1vUjFhSi1BLWlpY1ZNNUFmRjBNdXRsbllQb18xSzV4TWxfb0JBb2lwYUFaRzRib0Y1SUtQNmk3cDQ?oc=5",
+     "source": "RTINGS.com",
+     "published": "2026-12-08T15:55:01+00:00"
+    },
+    {
+     "id": "48d422629d",
+     "headline": "Brooks Cascadia 11 Mens 2015 - Women s Brooks Ghost 15 Running Shoes Marathon Sports",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93QUhhODBIU1B6dnVhMjVnQWlVeENJUkVIa1NYeWJKNjBfcUpaT19EdXN5VXZ5WFU1S1RxUVNaVjRXSFRIWUJCdWR3QXhfTkpsU3c?oc=5",
+     "source": "tmnotizie.com",
+     "published": "2026-12-08T13:38:49+00:00"
+    },
+    {
+     "id": "464001a07e",
+     "headline": "The Running Shoes We’re Most Excited About for 2027 (and Beyond)",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNM3Z4dk4yQ0JjaktzZWlUUkdqVExCQUNqMU0wNFlWT2VpMThOa3Q4T2dmTnU1d3RNWG1ldDVTWW5SWXBYQm5DWm1DclNVejNVVEh5NnR5NXFTdTExQVBQcm1Zb2RxWTZpUVZndTViMDNtckRXTmRONTFpaHZqQmIzeGNLREM?oc=5",
+     "source": "Men's Health",
+     "published": "2026-12-07T14:42:00+00:00"
+    },
+    {
+     "id": "9e6f2f0b64",
+     "headline": "HOKA’s Bondi 9 running shoe on sale is selling fast",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOc3N5N1QzYmVpanRMSlBMcUFuWXZ0LTZuR2Q1TTc2ckwxTjVheS1ONTdWeWhkb0hvODl2TUJEX19WUkh2N2lhWFJXSlRaMm5FdWlKVmExcFlkaHpBR0tGYjBVZkZfRFhsSC1SRi1ZWlBVTVItS2tRWnVPMjdFUmpVU1Q0UGlYelUwLTVXUjFkRy02ekVfemc?oc=5",
+     "source": "Yahoo",
+     "published": "2026-12-07T18:22:34+00:00"
+    },
+    {
+     "id": "45a07903dc",
+     "headline": "Anta: The Next Chinese Disruptor",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9lTVk0Q0wwOHp4X2JTc2VabVpPMkxMLWxZaFd1ZWRuOEwwMWtCVkktUG0zdWpRMm5IQVpyd2VldjBsNlctNXNvRzR5bkg0bzZuWjhWQml5VDRyYjJmc1V2djlMQkFQWHFhMGxR?oc=5",
+     "source": "The Robin Report",
+     "published": "2026-12-08T05:01:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "offduty",
+   "title": "Off Duty",
+   "kicker": "Films, Games & Travel",
+   "intro": "",
+   "stories": [
+    {
+     "id": "aa83c8491c",
+     "headline": "Around 1,300 Marvel fans from South Korea and the Asia-Pacific gathered at the Jangchung Arena to see \"Avengers: Doomsday\" stars Chris Evans and Chris Hemsworth, along with Marvel Studios President Kevin Feige. Link to…",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZEtQUnEyU3NWMlVOc3FmZkJJQnJHVTdERjUtSUZnU19EZU1vVW0yZ0dxM0JZWGFVbXdzTlZQX3phbE91TjlhUjlZTUpnMTVSN3dGdG5HV3NVNHltOEtLb2VkY0dud2VCV1R4bjFSVlFDMy1mS0tiNzRqR09iOG0tWkhzc1ZneXRzNzFZcFpYVDc0MldXdWJNOEZLcGhWMjY2Q29LbWhDS0x2Q3NrZGU0YUJTVktYNjBId2dRTTFBOHVsLXY5VGw2YXVpYVdKMVRtTkNkX21Gbw?oc=5",
+     "source": "Google News",
+     "published": "2026-12-09T06:35:02+00:00"
+    },
+    {
+     "id": "ac31da5b7f",
+     "headline": "The Ultimate Guide To Avengers: Doomsday – Everything To Know Before Watching Marvel's Newest Movie",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tZEZEY2NDYmYwRzNqU2pXUFFNc3R5U2hfbkU1U3R2MjdYYm5IRTdLM2xybE13R2I2d0FkX0FyVUtlVW5oa29VUm1GNHBBdVdPRGlSby00c2IwaHhLTHUwTXR3NHhDdXlXRUtxaTE0UQ?oc=5",
+     "source": "FZINE Singapore",
+     "published": "2026-12-09T04:38:32+00:00"
+    },
+    {
+     "id": "57869dabea",
+     "headline": "Geek Giveaway: Marvel Studios’ Avengers: Doomsday Movie Premiums",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNekRFSmRObURpOHctVzNpeGFWZHNmT1hzakxEQkFQR0cxQVcwaDVVSGdmcXpsT3dVMzF6TVZMZDEtUzBMQjhyWW8zam14ZjV1OHlDNnZzMl9Wa3kzcEwyZUY4MDk5b3FIV0JOR1hEaGRiTnhmMU8zQW85WnU0Zkg4X0FadTNKRWZnQ1BBaVRB?oc=5",
+     "source": "Geek Culture",
+     "published": "2026-12-09T04:30:00+00:00"
+    },
+    {
+     "id": "77af255bd6",
+     "headline": "LUCKY KAI! Kapamilya star Kai Montinola was able to do a sit-down interview with Marvel superstars Chris Hemsworth and Chris Evans as part of the Asia-Pacific press tour for \"Avengers: Doomsday.\" Link to full story in…",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWXg1NS1VS0tFTWFEM2Exd19ONnlETWRvX3lzNnJVdGNwMDdHN0dLQUtrbXVDSnhLc05xWTh1RmR2YkQ1RktrQVJqTlJ4cHRocWx6T0ZkYWJHYjE0OXNLSlpaMHE0X2kyOXdXRmIxWXg4WXZtcTBsM0YzRUJpczdOQUplbDNwQmRKeUF1Qm1uNGtibjVWN0hLVVZJdWtYM2Z3amIxV2Npd1FTdDR5UC1YNl9xeURYeUpFaWl0QlZ4OWpPZ3dtQ3AtOUJ2aGM1T1VUVmk1dGtn?oc=5",
+     "source": "Google News",
+     "published": "2026-12-09T01:45:02+00:00"
+    },
+    {
+     "id": "3c3259c42f",
+     "headline": "Brothers test their limits with new Marvel epic Avengers: Doomsday",
+     "summary": "",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLTJLVjIzVUR2V2FhRFlfRF9JbFhCMTdBSDBLUXA3U1dDWndIVm1ObmwxUENWWEtlTXFpRHBWUHhkTTBaWmJfeTR0YjRmYzhUTE9hRHE1bkN0QWwzUWZrSUViXzRLUW8zOEJrczY4N0RfVDBBbGNqSzVfMmsyNnU3WTRQd0dfdm5ZU1Z4QTBKc2gwbjZBVGYxR2c0MG9mLXFWd0ttYlJR?oc=5",
+     "source": "Inner East Review",
+     "published": "2026-12-09T01:31:41+00:00"
+    }
+   ]
+  }
+ ],
+ "date": "2026-12-09",
+ "date_label": "Wednesday 9 December 2026",
+ "edition_name": "The Morning Edition",
+ "tagline": "Nick's daily read: EV, diamonds, business, food, AI, sport",
+ "goatcounter": "",
+ "generated_label": "9 Dec 13:39 +07",
+ "data": {
+  "sports": [],
+  "weather": [
+   {
+    "name": "Phnom Penh",
+    "hi": 33,
+    "lo": 26,
+    "rain": 100,
+    "label": "Thunderstorms",
+    "icon": "⛈️"
+   },
+   {
+    "name": "Singapore",
+    "hi": 34,
+    "lo": 24,
+    "rain": 100,
+    "label": "Showers",
+    "icon": "🌦️"
+   },
+   {
+    "name": "Vancouver",
+    "hi": 10,
+    "lo": 6,
+    "rain": 75,
+    "label": "Rain",
+    "icon": "🌧️"
+   }
+  ],
+  "crypto": [
+   {
+    "label": "BTC",
+    "price": 47528,
+    "change": -0.09
+   },
+   {
+    "label": "ETH",
+    "price": 1417.15,
+    "change": -2.47
+   }
+  ],
+  "fx": [
+   {
+    "label": "USD/SGD",
+    "price": 1.293125
+   },
+   {
+    "label": "SGD/USD",
+    "price": 0.7733204446592556
+   },
+   {
+    "label": "USD/KHR",
+    "price": 4071.413624
+   }
+  ],
+  "indices": [
+   {
+    "label": "S&P 500",
+    "price": 7257.080078125,
+    "change": 0.48
+   },
+   {
+    "label": "Nasdaq",
+    "price": 24026.109375,
+    "change": 0.84
+   },
+   {
+    "label": "Hang Seng",
+    "price": 22399.419921875,
+    "change": -0.68
+   },
+   {
+    "label": "Brent",
+    "price": 88.19999694824219,
+    "change": -2.81
+   }
+  ],
+  "podcasts": [
+   {
+    "show": "The Journal (WSJ)",
+    "title": "The Battle for Wendy’s Future",
+    "url": "https://video-api.wsj.com/podcast/rss/wsj/the-journal",
+    "summary": "Activist billionaire Nelson Peltz wants to buy Wendy’s and take it private. The company’s CEO Bob Wright is standing in his way. WSJ’s Heather Haddon reports on the struggling burger chain, the men at the center of the fight and what…",
+    "date": "2026-12-08"
+   },
+   {
+    "show": "Business Daily (BBC)",
+    "title": "Founders: Caecilia Chu on 200 rejections and building YouTrip",
+    "url": "http://www.bbc.co.uk/programmes/w3ct98t0",
+    "summary": "We meet Caecilia Chu, founder of one of Southeast Asia’s fastest-growing fintech companies, YouTrip.Growing up in a small public housing flat in Hong Kong, she watched her father study at night for years to become an accountant, only to…",
+    "date": "2026-12-08"
+   }
+  ],
+  "headlines": [
+   {
+    "outlet": "Wall Street Journal",
+    "items": [
+     {
+      "title": "The $220,000 VIP Service Offering Exclusive Access at Sporting Events and Concerts",
+      "url": "https://www.wsj.com/business/media/the-220-000-vip-service-offering-exclusive-access-at-sporting-events-and-concerts-9665002a?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "Accenture Didn’t Flinch in Firing Its Americas CEO. He Forfeits Nearly $14 Million.",
+      "url": "https://www.wsj.com/business/accenture-didnt-flinch-in-firing-its-americas-ceo-he-forfeits-nearly-14-million-8622bc01?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "Why Boeing Can’t Make Wings Fast Enough to Keep Up With 737 MAX Orders",
+      "url": "https://www.wsj.com/business/airlines/why-boeing-cant-make-wings-fast-enough-to-keep-up-with-737-max-orders-cbcd3550?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips",
+      "url": "https://www.wsj.com/world/asia/u-s-accuses-chinese-executive-of-helping-megaspeed-divert-nvidia-chips-a3c366c1?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "Federal Agency Scraps Company Race and Sex Reporting Rules",
+      "url": "https://www.wsj.com/business/eeoc-scraps-company-race-and-sex-reporting-rules-76d6e57f?mod=pls_whats_news_us_business_f"
+     }
+    ]
+   },
+   {
+    "outlet": "New York Times",
+    "items": [
+     {
+      "title": "Trump Wrote Directly to Fed Officials to Push for Lower Rates",
+      "url": "https://www.nytimes.com/2026/12/08/business/trump-wrote-directly-to-fed-officials-to-push-for-lower-rates.html"
+     },
+     {
+      "title": "Man Who Posed as Pilot for 245 Free Flights Gets 6 Months in Prison",
+      "url": "https://www.nytimes.com/2026/12/08/us/flight-attendant-sentence-fraud-canada-us-airlines.html"
+     },
+     {
+      "title": "Labor Department Finalizes Rule Allowing Riskier Investments in 401(k)s",
+      "url": "https://www.nytimes.com/2026/12/08/business/401k-private-credit-crypto.html"
+     },
+     {
+      "title": "Sustainable Shopping Tips",
+      "url": "https://www.nytimes.com/2026/12/08/climate/sustainable-shopping-tips.html"
+     },
+     {
+      "title": "Attack on Qatari Gas Tanker Raises Fresh Alarms Over Risks in Gulf",
+      "url": "https://www.nytimes.com/2026/12/08/business/iran-attack-qatar-lng.html"
+     }
+    ]
+   },
+   {
+    "outlet": "CNBC",
+    "items": [
+     {
+      "title": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
+      "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html"
+     },
+     {
+      "title": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
+      "url": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html"
+     },
+     {
+      "title": "Israel is one vote away from a post-Netanyahu era. Here's what could change",
+      "url": "https://www.cnbc.com/2026/12/09/israel-eisenkot-government-policy.html"
+     },
+     {
+      "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+      "url": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html"
+     },
+     {
+      "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
+      "url": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html"
+     }
+    ]
+   },
+   {
+    "outlet": "CNA",
+    "items": [
+     {
+      "title": "Analysis:Yen's quiet unraveling set to test Tokyo's nerve",
+      "url": "https://www.channelnewsasia.com/business/analysisyens-quiet-unraveling-set-test-tokyos-nerve-6646236"
+     },
+     {
+      "title": "Britain to boost offensive cyber capabilities with £2.5 billion investment",
+      "url": "https://www.channelnewsasia.com/business/britain-boost-offensive-cyber-capabilities-ps25-billion-investment-6646226"
+     },
+     {
+      "title": "Japan protests US demands to fund nuclear reactors, mineral projects, FT reports",
+      "url": "https://www.channelnewsasia.com/business/japan-protests-us-demands-fund-nuclear-reactors-mineral-projects-ft-reports-6645511"
+     },
+     {
+      "title": "Japan protests US demands to fund nuclear reactors, mineral projects, FT reports",
+      "url": "https://www.channelnewsasia.com/business/japan-protests-us-demands-fund-nuclear-reactors-mineral-projects-ft-reports-6645256"
+     },
+     {
+      "title": "Claude helped find dwarf planet candidate, Anthropic says",
+      "url": "https://www.channelnewsasia.com/business/claude-helped-find-dwarf-planet-candidate-anthropic-says-6643701"
+     }
+    ]
+   }
+  ]
+ },
+ "health": {
+  "ok": 75,
+  "failed": {
+   "editor": "Gemini HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  }
+ },
+ "stats": {
+  "candidates": 235,
+  "sources_ok": 75
+ }
+}
