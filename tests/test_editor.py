@@ -172,7 +172,7 @@ def test_gemini_is_default_when_key_set(candidates, monkeypatch):
 def test_gemini_failures_fall_back(candidates, monkeypatch, resp):
     monkeypatch.setenv("GEMINI_API_KEY", "GKEY")
     h = Health()
-    ed = editor.edit(candidates, SECTIONS, {}, "Mon", h, gemini_post=lambda *a, **k: resp)
+    ed = editor.edit(candidates, SECTIONS, {}, "Mon", h, gemini_post=lambda *a, **k: resp, sleep=lambda s: None)
     assert ed["mode"] == "fallback" and "editor" in h.failed
     assert "GKEY" not in h.failed["editor"]
 
@@ -181,3 +181,55 @@ def test_gemini_schema_conversion():
     g = editor.gemini_schema(editor.SCHEMA)
     assert g["properties"]["sections"]["items"]["properties"]["stories"]["type"] == "ARRAY"
     assert g["propertyOrdering"][0] == "cover"
+
+
+def scripted_post(responses, calls):
+    """A fake requests.post that returns the scripted responses in order and records which model was hit."""
+    it = iter(responses)
+
+    def post(url, timeout, headers, json):
+        calls.append(url.split("/models/")[1].split(":")[0])
+        return next(it)
+    return post
+
+
+BUSY = GeminiResp(503, {"error": {"message": "This model is currently experiencing high demand."}})
+
+
+def test_gemini_busy_is_retried_with_backoff(candidates, monkeypatch):
+    monkeypatch.setenv("GEMINI_API_KEY", "GKEY")
+    calls, waits = [], []
+    post = scripted_post([BUSY, BUSY, gemini_ok(payload(candidates))], calls)
+    h = Health()
+    ed = editor.edit(candidates, SECTIONS, {}, "Mon", h, gemini_post=post, sleep=waits.append)
+    assert ed["mode"] == "gemini" and ed["editor_model"] == "gemini-2.5-flash"
+    assert calls == ["gemini-2.5-flash"] * 3 and waits == [30, 60]
+    assert "editor" not in h.failed
+
+
+def test_gemini_backup_model_used_when_main_stays_busy(candidates, monkeypatch):
+    monkeypatch.setenv("GEMINI_API_KEY", "GKEY")
+    calls, waits = [], []
+    post = scripted_post([BUSY] * 4 + [gemini_ok(payload(candidates))], calls)
+    ed = editor.edit(candidates, SECTIONS, {}, "Mon", Health(), gemini_post=post, sleep=waits.append)
+    assert ed["mode"] == "gemini" and ed["editor_model"] == "gemini-2.5-flash-lite"
+    assert calls == ["gemini-2.5-flash"] * 4 + ["gemini-2.5-flash-lite"] and waits == [30, 60, 120]
+
+
+def test_gemini_bad_output_skips_retries_and_tries_backup(candidates, monkeypatch):
+    monkeypatch.setenv("GEMINI_API_KEY", "GKEY")
+    calls = []
+    junk = GeminiResp(200, {"candidates": [{"finishReason": "STOP", "content": {"parts": [{"text": "not json"}]}}]})
+    post = scripted_post([junk, gemini_ok(payload(candidates))], calls)
+    ed = editor.edit(candidates, SECTIONS, {}, "Mon", Health(), gemini_post=post, sleep=lambda s: None)
+    assert ed["editor_model"] == "gemini-2.5-flash-lite" and len(calls) == 2
+
+
+def test_gemini_everything_busy_falls_back_to_headlines(candidates, monkeypatch):
+    monkeypatch.setenv("GEMINI_API_KEY", "GKEY")
+    calls = []
+    post = scripted_post([BUSY] * 7, calls)
+    h = Health()
+    ed = editor.edit(candidates, SECTIONS, {}, "Mon", h, gemini_post=post, sleep=lambda s: None)
+    assert ed["mode"] == "fallback" and len(calls) == 7
+    assert "503" in h.failed["editor"] and "GKEY" not in h.failed["editor"]

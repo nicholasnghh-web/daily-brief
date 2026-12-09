@@ -1,7 +1,8 @@
 """The editor: turns ranked candidates into the day's edition.
 
 One LLM call returns structured JSON (picks, summaries, takes, Telegram bullets). Provider order:
-  1. Google Gemini (free tier) if GEMINI_API_KEY is set: the default, costs nothing at one call a day
+  1. Google Gemini (free tier) if GEMINI_API_KEY is set: the default, costs nothing at one call a day.
+     Busy/overloaded errors are retried with backoff, then a lighter backup model is tried.
   2. Claude if ANTHROPIC_API_KEY is set
   3. otherwise a plain headline edition built from the scores, so a morning never goes missing.
 """
@@ -17,6 +18,12 @@ log = logging.getLogger(__name__)
 
 MODEL = os.environ.get("BRIEF_MODEL", "claude-opus-5-5")
 GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+# Tried only if the main model keeps failing (it is usually less congested when Flash is overloaded).
+GEMINI_BACKUP_MODEL = os.environ.get("GEMINI_BACKUP_MODEL", "gemini-2.5-flash-lite")
+# Waits (seconds) before each retry of the same model when Google is busy (429/5xx/network).
+GEMINI_RETRY_WAITS = (30, 60, 120)
+GEMINI_BACKUP_RETRY_WAITS = (30, 60)
+RETRYABLE_STATUS = {429, 500, 502, 503, 504}
 GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 EFFORT = os.environ.get("BRIEF_EFFORT", "medium")
 
@@ -152,11 +159,62 @@ def gemini_schema(node: dict) -> dict:
     return out
 
 
-def call_gemini(prompt: str, api_key: str, post=None) -> dict:
+class GeminiError(RuntimeError):
+    def __init__(self, msg: str, retryable: bool = False):
+        super().__init__(msg)
+        self.retryable = retryable
+
+
+def call_gemini_resilient(prompt: str, api_key: str, post=None, sleep=None) -> tuple[dict, str]:
+    """Main model with retries on busy errors, then the backup model. Returns (raw, model used)."""
+    import time
+
+    sleep = sleep or time.sleep
+    errors = []
+    plan = [(GEMINI_MODEL, GEMINI_RETRY_WAITS)]
+    if GEMINI_BACKUP_MODEL and GEMINI_BACKUP_MODEL != GEMINI_MODEL:
+        plan.append((GEMINI_BACKUP_MODEL, GEMINI_BACKUP_RETRY_WAITS))
+    for model, waits in plan:
+        for attempt in range(len(waits) + 1):
+            try:
+                return call_gemini(prompt, api_key, post=post, model=model), model
+            except GeminiError as e:
+                errors.append(f"{model}: {e}")
+                log.warning("Gemini %s attempt %d failed: %s", model, attempt + 1, e)
+                if not e.retryable or attempt == len(waits):
+                    break  # bad output or out of retries: move on to the backup model
+                sleep(waits[attempt])
+            except ValueError as e:  # unparseable JSON: one more model may do better, retrying won't
+                errors.append(f"{model}: bad JSON ({e})")
+                break
+    raise RuntimeError(" | ".join(errors[-2:]) if errors else "Gemini failed")
+
+
+def call_gemini(prompt: str, api_key: str, post=None, model: str | None = None) -> dict:
     import requests
 
     post = post or requests.post
-    r = post(GEMINI_URL.format(model=GEMINI_MODEL), timeout=180,
+    try:
+        r = _gemini_post(post, model or GEMINI_MODEL, prompt, api_key)
+    except requests.RequestException as e:
+        raise GeminiError(f"network error: {type(e).__name__}", retryable=True) from e
+    if r.status_code != 200:
+        # Report status and Google's message only; never the key.
+        try:
+            msg = r.json().get("error", {}).get("message", "")[:200]
+        except ValueError:
+            msg = ""
+        raise GeminiError(f"Gemini HTTP {r.status_code}: {msg}", retryable=r.status_code in RETRYABLE_STATUS)
+    data = r.json()
+    cand = (data.get("candidates") or [{}])[0]
+    if cand.get("finishReason") not in (None, "STOP"):
+        raise GeminiError(f"Gemini stopped early: {cand.get('finishReason')}")
+    text = "".join(p.get("text", "") for p in cand.get("content", {}).get("parts", []))
+    return json.loads(text)
+
+
+def _gemini_post(post, model: str, prompt: str, api_key: str):
+    return post(GEMINI_URL.format(model=model), timeout=180,
              headers={"x-goog-api-key": api_key, "Content-Type": "application/json"},
              json={
                  "systemInstruction": {"parts": [{"text": SYSTEM}]},
@@ -165,19 +223,6 @@ def call_gemini(prompt: str, api_key: str, post=None) -> dict:
                                       "responseSchema": gemini_schema(SCHEMA), "temperature": 0.4,
                                       "maxOutputTokens": 32000},
              })
-    if r.status_code != 200:
-        # Report status and Google's message only; never the key.
-        try:
-            msg = r.json().get("error", {}).get("message", "")[:200]
-        except ValueError:
-            msg = ""
-        raise RuntimeError(f"Gemini HTTP {r.status_code}: {msg}")
-    data = r.json()
-    cand = (data.get("candidates") or [{}])[0]
-    if cand.get("finishReason") not in (None, "STOP"):
-        raise RuntimeError(f"Gemini stopped early: {cand.get('finishReason')}")
-    text = "".join(p.get("text", "") for p in cand.get("content", {}).get("parts", []))
-    return json.loads(text)
 
 
 def assemble(raw: dict, candidates: dict[str, list[Item]], sections: list[dict]) -> dict:
@@ -239,7 +284,7 @@ def fallback(candidates: dict[str, list[Item]], sections: list[dict], per_sectio
 
 
 def edit(candidates: dict[str, list[Item]], sections: list[dict], data: dict, date_label: str,
-         health, client=None, gemini_post=None) -> dict:
+         health, client=None, gemini_post=None, sleep=None) -> dict:
     gemini_key = os.environ.get("GEMINI_API_KEY")
     use_claude = client is not None or (not gemini_key and os.environ.get("ANTHROPIC_API_KEY"))
     if not gemini_key and not use_claude:
@@ -250,9 +295,12 @@ def edit(candidates: dict[str, list[Item]], sections: list[dict], data: dict, da
         if use_claude:
             raw, provider = call_claude(prompt, client=client), "claude"
         else:
-            raw, provider = call_gemini(prompt, gemini_key, post=gemini_post), "gemini"
+            raw, used = call_gemini_resilient(prompt, gemini_key, post=gemini_post, sleep=sleep)
+            provider = "gemini"
         edition = assemble(raw, candidates, sections)
         edition["mode"] = provider
+        if provider == "gemini":
+            edition["editor_model"] = used
         if not edition["sections"]:
             raise ValueError("editor returned no usable stories")
         health.success("editor")
