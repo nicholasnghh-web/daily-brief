@@ -1,0 +1,593 @@
+{
+ "mode": "gemini",
+ "cover": {
+  "headline": "Google Opens Gemini Agent Globally with Anthropic and OpenAI Models Inside",
+  "dek": "Google's workspace agent now runs on multi-model support, letting businesses plug in rival models alongside new AI coworker 'Minis'.",
+  "url": "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/",
+  "source": "The Decoder",
+  "section": "ai"
+ },
+ "take": "Google opening up Gemini to rival models like Claude and OpenAI highlights how fast enterprise tech is shifting toward multi-model stacks. Meanwhile, the Fed is holding the line with another rate hike and signaling more pain ahead for 2027, so keep cash management tight across operations in Singapore and Phnom Penh. Watch your supply chain execution as regional EV manufacturing corridors accelerate hard.",
+ "telegram": [
+  {
+   "text": "Google brings rival Anthropic and OpenAI models into its global Gemini business agent rollout.",
+   "url": "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/"
+  },
+  {
+   "text": "Federal Reserve hikes interest rates for the second time under Kevin Warsh, signaling more increases ahead.",
+   "url": "https://www.wsj.com/finance/investing/u-s-stocks-little-changed-after-fed-hikes-rates-hints-at-more-increases-c5af6992?mod=rss_markets_main"
+  },
+  {
+   "text": "Minebea lands a 10-year exclusive ball bearing production right and a $310M investment push in Cambodia.",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc1FxYldLRG5oUkF2TDgyUkRFNV9UMU82d3E2N0tGcHF0d0hvN2prb0hqanE4aDlfc2R4WExtejRDRnNGdHlCMFJpS2w1WkJuSDNKaHdnVHlkc3BsdVZlOVF3eTNZMHhsSlVpYjlyd1lvQzJMUzJxOTNESjFZekdHbnRLRXh5T0phTGlubGxQdmc2OExSSEptejZPeG8xMUVRM3ZzUWZYWlVEeUpTSGhzNmZzNA?oc=5"
+  },
+  {
+   "text": "Gentari and BYD Malaysia open a massive 9,000kW EV charging hub at Petronas KLIA2.",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRndwQkY0bVRmeFZ3WWRMVG5Kd3ZjUFo1TUJZOUlkSnNVR21Xdk9SSUMzR3BDQV92eFNjcjd1TUE3aTFzTnEwSDVoUTBfZ2ViVk1ZcUFrTUgtSzVuaTN0WFRTNVp1alUxcmVpSzlvRWg2Y0lvY0hWbXU4OGN6ZGF1bGwwT2FSaml0YXhiVWl3aw?oc=5"
+  },
+  {
+   "text": "Anthropic updates its usage policy to explicitly block Claude from being used to crack security systems.",
+   "url": "https://simonwillison.net/2026/Dec/8/anthropic/"
+  },
+  {
+   "text": "Richemont reportedly drops out of acquisition talks for De Beers.",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ieDcxN3pYT0Z1RmVaNHB0X3VsUWR1MC1yRFRlbjNRbE9Va3c3TTc3UGlxT1FrblpQV0o0UzhnMElZVUZiNWNpbHBfdjVLMzg5SGM2dHIzdTd0UHpDelNBdWR5TmJuSl93QnAzbllzbXhsMUdDdVMtWUViaF9Sdw?oc=5"
+  }
+ ],
+ "canucks": "The Canucks are sliding toward the wrong side of history with a historically bad season that is testing every ounce of fan patience.",
+ "markets_line": "S&P 500 7,258 (+0.01%) | Nasdaq 24,063 (+0.16%) | Hang Seng 22,553 (+0.90%) | Brent $88.13 (-2.89%) | BTC $50,146 (+5.92%) | ETH $1,504 (+5.08%) | USD/SGD 1.29",
+ "sections": [
+  {
+   "id": "ev",
+   "title": "Charge+ & EV",
+   "kicker": "Charging",
+   "intro": "Regional EV charging hubs scale up while Chinese automakers tighten their grip on export markets.",
+   "stories": [
+    {
+     "id": "14a5eaff71",
+     "headline": "Gentari and BYD Malaysia Open 9,000kW EV Charging Hub at Petronas KLIA 2",
+     "summary": "Gentari and BYD Malaysia have launched Malaysia's largest EV charging hub featuring a massive 9,000kW capacity at the Petronas KLIA2 complex. The infrastructure underscores the aggressive push by regional players to support the soaring adoption of Chinese EVs.",
+     "why": "Massive high-capacity hubs validate the regional infrastructure buildout that underpins the broader Southeast Asian EV ecosystem.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRndwQkY0bVRmeFZ3WWRMVG5Kd3ZjUFo1TUJZOUlkSnNVR21Xdk9SSUMzR3BDQV92eFNjcjd1TUE3aTFzTnEwSDVoUTBfZ2ViVk1ZcUFrTUgtSzVuaTN0WFRTNVp1alUxcmVpSzlvRWg2Y0lvY0hWbXU4OGN6ZGF1bGwwT2FSaml0YXhiVWl3aw?oc=5",
+     "source": "Retail News Asia",
+     "published": "2026-12-09T08:30:01+00:00"
+    },
+    {
+     "id": "eadc6d3316",
+     "headline": "BYD Leads China NEV Exports in November with 30.7% Market Share",
+     "summary": "BYD dominated China's NEV exports in November by shipping 168,429 vehicles, capturing 30.7% of the market and expanding its lead over competitors while Tesla's export share slipped to 5.7%.",
+     "why": "BYD's relentless export volume dictates the rapid deployment speed of charging infrastructure and aftermarket parts across our regional footprint.",
+     "deep_dive": "",
+     "url": "https://cnevpost.com/2026/12/09/automakers-nov-2026-shares-china-nev-exports/",
+     "source": "CnEVPost",
+     "published": "2026-12-09T11:21:39+00:00"
+    },
+    {
+     "id": "726c4986b0",
+     "headline": "GAC to Accelerate Battery-Swap Expansion in Thailand, Plans 20 Stations by Mid-Next Year",
+     "summary": "GAC is ramping up its battery-swap network strategy in Thailand with plans to commission 20 dedicated stations by the middle of next year.",
+     "why": "Alternative refueling and swapping architectures remain a critical variable to watch alongside plug-in fast chargers across ASEAN markets.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQeWR0bG1PMlBtT1VLcTZXQjZHN185X0VmNjYybHZVd2F6WE9yY1RQNjB6SE1HVm1PNTlKbWg5UXg1UlpTWEx4Nk5JWDlJYWk2ZFdfaEkyWWpOd040RnF3QUgwOENiVjRNY05vRUVkVVowOVBrTE9jZHRiOXZRQWFrZjViX1I2NDloUGd2alRkLWE4WEJhanYxTVp6cWdPa1hhMzRoRjR5Q2tkNjB1QUc3NnlucXU3S2FyWFE5bnN5SEV5bEE5MWFlbXpsNW5RWmRIVzhENGE1ajM4Rm5jUGp2NVRKc0Y1QmVIVE13N2F2WQ?oc=5",
+     "source": "Gasgoo",
+     "published": "2026-12-09T10:38:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "diamonds",
+   "title": "Lab-Grown Diamonds",
+   "kicker": "Diamonds",
+   "intro": "Corporate maneuvering shakes up the natural diamond sector while retail demand for lab-grown continues its steady march.",
+   "stories": [
+    {
+     "id": "63197dcd19",
+     "headline": "Richemont Reportedly Drops Out of De Beers Acquisition Talks",
+     "summary": "Luxury conglomerate Richemont has reportedly exited bidding group discussions regarding the acquisition of De Beers from Anglo American as year-end deals stall.",
+     "why": "Major structural shifts at the top of the natural diamond mining hierarchy ripple straight down into wholesale pricing sentiment.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ieDcxN3pYT0Z1RmVaNHB0X3VsUWR1MC1yRFRlbjNRbE9Va3c3TTc3UGlxT1FrblpQV0o0UzhnMElZVUZiNWNpbHBfdjVLMzg5SGM2dHIzdTd0UHpDelNBdWR5TmJuSl93QnAzbllzbXhsMUdDdVMtWUViaF9Sdw?oc=5",
+     "source": "JCK",
+     "published": "2026-12-09T20:02:08+00:00"
+    },
+    {
+     "id": "4d74bd7fd6",
+     "headline": "The Future Of Diamonds Is Lab-Grown: Why Consumer Trust Will Define India’s Next Big Leap",
+     "summary": "Industry analysis highlights consumer trust and certification transparency as the critical levers for scaling lab-grown diamond adoption in high-growth markets like India.",
+     "why": "Trust and standardized grading directly impact margin retention and consumer confidence across wholesale and retail operations.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZjhqOUU5MVlXX3hYcXg0dnZjYUhEWXdBSjZFZG9fMnFPUS1TbGxQM2FUNFZqbjdfMDM1MnNuSW4yY09hMGtxczRKLXFFRVhkUVRwQ2xfem5kaEducUZYTF9qbWlGQldmUW1JaEZzZjFBLW5iSUNBV1piUFBDNEVMQzRFUFk5RUlCc3lqLWZweEtWemowcm9XZnFmbkdJNmdmc2p4Qkw5NWdpZEJXd0tWV1g4NUstZmFTWWpOUmZmVmdwc0dVak53S0UzRzZlZw?oc=5",
+     "source": "Goodreturns",
+     "published": "2026-12-08T06:23:40+00:00"
+    },
+    {
+     "id": "2a066a17ed",
+     "headline": "Limelight Opens Ninth Store in Bengaluru, Expands Lab Grown Diamond Retail Network",
+     "summary": "Limelight has opened its ninth retail outlet in Bengaluru, continuing a rapid retail footprint expansion specifically targeting urban office professionals choosing lab-grown solitaires.",
+     "why": "Physical retail expansion by major lab-grown brands proves the steady mainstreaming of lab-grown jewelry among working professionals.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVlVsYm5nQzdFYVRaVHhYWGw3amtadHF3TFBFU0hZaGR0UEpEWVc0aU5ncV9SZGxuZllPVndKTUhJeF9xdHhjWl94QkpUc1VkQzFMMnhaNDFPUWpOUG9VUW9iNXdBWFZaRHg2bUZydFlrUDRMLXN6eUdSdE1tY1JHODc4Ym91OWRaMzdmVkFXVk9OazZrbVBVWXNaVWNhVERONVFFdmdjUHVjMjExSWEycEVhWFdYUThLbHVIcjhMMk9lbWs3RG12Nm9GSVNhQVd6?oc=5",
+     "source": "Indian Retailer",
+     "published": "2026-12-09T10:46:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "title": "Cambodia & Singapore Business",
+   "kicker": "Markets & Policy",
+   "intro": "Cambodia secures fresh manufacturing and investment commitments while regional tech talent initiatives expand.",
+   "stories": [
+    {
+     "id": "63b3d56239",
+     "headline": "Cambodia Grants Minebea 10-Year Exclusive Rights to Produce Ball Bearings",
+     "summary": "The Cambodian government has granted Minebea a 10-year exclusive operating right to manufacture high-precision ball bearings as part of a larger $310 million investment push into advanced robotics and components.",
+     "why": "Major industrial manufacturing exclusives signal deep government commitment to moving the local export economy up the value chain.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc1FxYldLRG5oUkF2TDgyUkRFNV9UMU82d3E2N0tGcHF0d0hvN2prb0hqanE4aDlfc2R4WExtejRDRnNGdHlCMFJpS2w1WkJuSDNKaHdnVHlkc3BsdVZlOVF3eTNZMHhsSlVpYjlyd1lvQzJMUzJxOTNESjFZekdHbnRLRXh5T0phTGlubGxQdmc2OExSSEptejZPeG8xMUVRM3ZzUWZYWlVEeUpTSGhzNmZzNA?oc=5",
+     "source": "Khmer Times",
+     "published": "2026-12-08T17:20:58+00:00"
+    },
+    {
+     "id": "90f2d5a72c",
+     "headline": "Cambodia’s Two-Speed Economy Raises Growth Concerns, World Bank Says",
+     "summary": "The World Bank has noted that Cambodia's two-speed economic recovery is raising growth concerns as traditional sectors outpace broader domestic consumption recovery.",
+     "why": "A clear-eyed view of domestic economic friction points helps calibrate business expansion and consulting advisory work for SMEs.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMGV3VWJTa3gyeHJoSlpYTktheUgwVGljRG1qTXZraUkwOUsydU91V2txMlRESjBPZ2pxSUdwaFVfSHFmRjlfLWNDb0w1dzNfVm1xT3RNRDVUSHQ0WUtVakRsc3pGMEhoZXB2bjRMM3ItYUNfWjNoY0tacnppbXl1aTBKbnY5LVNneG9FUVJJcUpwYkpaN3ZGdFAzTk1CNXltMnV2LTEtY2hhUQ?oc=5",
+     "source": "Khmer Times",
+     "published": "2026-12-09T17:22:55+00:00"
+    },
+    {
+     "id": "366aabafbf",
+     "headline": "SMEs Urged to Identify Business Challenges Before Chasing AI Adoption: DBS Panel",
+     "summary": "A DBS panel warned regional small and medium enterprises to carefully map out core operational challenges before blindly chasing AI tool adoption.",
+     "why": "Solid operational workflows must always precede automation, a principle essential for both internal system builds and client advisory.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOLW8zVTVra1l4ZExUQmRVeU9rbHJ0OW1NS0lxZjJjelM0bUNySE5hTTVsYXdLVzFKX3pPUkRCODdiUndob0VhZUVLbmtwMUpUQzdaeHNLVVVPTlcwRXAtQ3RtelZQZjhRQXo3U09lU2F3MllWbXZEUG1GTFV6cXVKeFM2d1J1elZFR0VFUEgtODNHVDVpRlhBQV9IVmd3TnA3RHBra25Ranh1QU0wdjJPcklvQXR4Z1ZHYU1reVZzMWtUV0lLYlhJ?oc=5",
+     "source": "The Straits Times",
+     "published": "2026-12-09T20:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "food",
+   "title": "Food & F&B",
+   "kicker": "Food",
+   "intro": "Global beverage and food trends show shifting consumer preferences from functional ingredients to regional breakouts.",
+   "stories": [
+    {
+     "id": "8d0a36796f",
+     "headline": "SBUX's $1B Matcha Business: Can Beverage Trend Sustain the Momentum?",
+     "summary": "Starbucks' matcha product line has crossed the billion-dollar mark, forcing analysts to evaluate whether green tea-based beverage trends have permanent staying power or face consumer fatigue.",
+     "why": "Understanding massive consumer beverage trends offers valuable pattern recognition from decades in food distribution.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOV0NWUEJjYms5dFA3cFJlcDd6UXhzR3hMQ1U5SkppOFhtNzUxcTVCSFZ3NGpWNkFsMk9VZHExX3FrajRoQW1jXzB2OTVnRVlyU2pESndZTUpJeVRkQmd3Nl84bGR1aTFTSEkwblIzRS1WTDBvLW9jM0R6NGJPYW1pVi05NFdaRnY2UzR5NDlvY1RVWXM3MFQ2WHc0NC1qRnV5NzlVWTB5OWpEQkJSRlA4dm9ETEdWRTRkTlJoVjJB?oc=5",
+     "source": "TradingView",
+     "published": "2026-12-09T12:10:00+00:00"
+    },
+    {
+     "id": "38a733ec99",
+     "headline": "Future Food Quick Bites: Oatly in the UAE, Seaweed Caviar & Cultivated Meat in Australia",
+     "summary": "The latest sustainable food roundups highlight Oatly expanding its coconut milk line into the UAE alongside novel protein experiments across global markets.",
+     "why": "Global functional beverage distribution trends map out where alternative ingredients eventually find scale.",
+     "deep_dive": "",
+     "url": "https://www.greenqueen.com.hk/future-food-quick-bites-oatly-in-the-uae-seaweed-caviar-la-vie-sales/",
+     "source": "Green Queen",
+     "published": "2026-12-09T09:00:00+00:00"
+    },
+    {
+     "id": "d07d269905",
+     "headline": "Cambodian Firm KOFI Expands Coffee Processing as Domestic Meets Only 10% of Demand",
+     "summary": "Local Cambodian firm KOFI is scaling up coffee processing operations to capture a domestic market where local production currently satisfies just 10% of total demand.",
+     "why": "Massive supply gaps in local food processing highlight strong import-substitution opportunities across the domestic market.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMFBJMk10LTFSczlRSGotYjdscEJUazEtQWJrelF0ekI2dlo0Zi1xZ1J4R1B6Q2MzR1dMeFdybk9TUVFPeVhoM2s1Y0w4Q2c5LXB3ejYwYi1xVWhUUjFGZ2lPYmFSY3FhaWkxdGpXVkNORnNvUm10Q2pydzhmRmhXM2VnMVFnMDBZMXB5MFo2U0pxa1NvbFF0VklFSFMtMldkT1FWOWM5MjVlLUYxWWk0?oc=5",
+     "source": "Kiripost",
+     "published": "2026-12-09T13:26:57+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI",
+   "kicker": "Artificial Intelligence",
+   "intro": "Google opens Gemini workspaces to rival models while safety policies tighten around security code generation.",
+   "stories": [
+    {
+     "id": "a370e01f28",
+     "headline": "Google Brings Rival AI Models Into Its Gemini Business Agent While Launching 'Minis' as AI Teammates",
+     "summary": "Google is rolling out its enterprise Gemini agent globally with built-in support for Anthropic's Claude and OpenAI models alongside its own, while introducing 'Minis' designed to act as dedicated AI coworkers with corporate email addresses.",
+     "why": "Multi-model orchestration is becoming the enterprise standard, directly changing how we architect internal AI agents and workflows.",
+     "deep_dive": "Google is moving past walled gardens by letting Workspace enterprise customers pipe third-party frontier models directly into Gemini agent loops. The inclusion of 'Minis' points toward a shift from chat interfaces to persistent, credentialed autonomous workers that manage discrete calendars and inboxes.",
+     "url": "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/",
+     "source": "The Decoder",
+     "published": "2026-12-09T17:59:47+00:00"
+    },
+    {
+     "id": "ae2745b244",
+     "headline": "Anthropic Updates Usage Policy to Prohibit Claude from Developing Cryptanalysis Exploits",
+     "summary": "Anthropic updated its safety rules to explicitly ban using Claude models to develop novel methods for breaking widely used cryptography or solving core security math problems.",
+     "why": "As foundational models get sharper at code analysis, safety guardrails are increasingly constraining technical research boundaries.",
+     "deep_dive": "The policy update targets the outer limits of automated code reasoning, explicitly choking off the use of LLMs for cryptographic vulnerability discovery and automated exploit generation.",
+     "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+     "source": "Simon Willison",
+     "published": "2026-12-08T19:17:25+00:00"
+    },
+    {
+     "id": "2a06e2adc7",
+     "headline": "OpenAI Trained Internal Model on Physics and Engineering Simulations to Unlock Frontier Reasoning",
+     "summary": "OpenAI trained an internal model focused on fluid mechanics, structural engineering, and robotics simulations, which doubled its performance on complex unseen tasks when given more time to reason.",
+     "why": "Compute-driven reinforcement learning applied to engineering physics simulations points to major downstream leaps in automated design tools.",
+     "deep_dive": "By training specialized internal models on iterative physics and fluid mechanics simulations, OpenAI successfully leveraged test-time compute to scale reasoning capabilities on complex multi-step technical problems without relying solely on larger base parameters.",
+     "url": "https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/",
+     "source": "The Decoder",
+     "published": "2026-12-09T18:51:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "title": "Business & Markets",
+   "kicker": "Money",
+   "intro": "Wall Street finishes flat after the Federal Reserve delivers another rate hike and signals a hawkish path for 2027.",
+   "stories": [
+    {
+     "id": "03a0cd9df9",
+     "headline": "U.S. Stocks Flat After Fed Hikes Rates, Hints at More ‘27 Increases",
+     "summary": "U.S. equities finished mostly flat as the Federal Reserve raised interest rates for the second time under Chairman Kevin Warsh and signaled that further monetary tightening lies ahead to combat persistent inflation.",
+     "why": "Hawkish central bank signals set the global cost of capital baseline for all upcoming investment rounds and holding valuations.",
+     "deep_dive": "",
+     "url": "https://www.wsj.com/finance/investing/u-s-stocks-little-changed-after-fed-hikes-rates-hints-at-more-increases-c5af6992?mod=rss_markets_main",
+     "source": "WSJ Markets",
+     "published": "2026-12-09T21:52:00+00:00"
+    },
+    {
+     "id": "c78905a2ac",
+     "headline": "Trump Wrote to Fed Officials Pushing for Lower Interest Rates Before December Meeting",
+     "summary": "President Trump directly contacted members of the Federal Reserve Board of Governors ahead of their final policy meeting to advocate for lower borrowing costs.",
+     "why": "Political pressure on central bank independence introduces additional volatility into interest rate trajectories and currency markets.",
+     "deep_dive": "",
+     "url": "https://www.nytimes.com/2026/12/08/business/trump-federal-reserve-interest-rates.html",
+     "source": "NYT Business",
+     "published": "2026-12-09T19:35:28+00:00"
+    },
+    {
+     "id": "e57f13af50",
+     "headline": "AI Hacking Fears Lead Wall Street Rush Into Cybersecurity Stocks",
+     "summary": "Institutional investors are piling into cybersecurity equities amid mounting concerns over sophisticated AI-driven cyber threats and enterprise vulnerabilities.",
+     "why": "Enterprise security spending remains bulletproof as automated attack vectors multiply across cloud and AI infrastructure.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObjNWbF80ZmRKWFA3ZkN3WEZzWE1NSWtRTDEwMkJXNlZBei1sM1g5dEFkUk9PRGlDaUNGWVpVRy10TXpUekNvZGc5eldoNWJwOW1nQUIzQ043UXktOUd5M3JSRkYxQzAzTTl6V3E4MDk5YmQ3VW5sbHZMTXhLQ2F0RDZBeUU2UdIBiwFBVV95cUxPYk9ZOTNuOGtfb01aLVRNejR3cW1WcE9vZy1RaGwzUGhPMDFYaHlHNkdhZGJQTWpTYl9kZkNrSUNmOTBYYndFR2o4SllHUUhtVmV2T1dxWEs1YVNOTUdMbk9sbzFlRWwyTThZVnE0RnFRNFFzRXlSdjlhdjZaZVhoSEUwSHdJaVBPUlNZ?oc=5",
+     "source": "CNBC",
+     "published": "2026-12-09T15:05:14+00:00"
+    }
+   ]
+  },
+  {
+   "id": "sports",
+   "title": "Sport",
+   "kicker": "Sport",
+   "intro": "Trade rumors swirl around the Vancouver Canucks while Formula 1 and football calendars lock in.",
+   "stories": [
+    {
+     "id": "59012cf447",
+     "headline": "NHL Rumor Roundup: Canucks' Potential Trade Candidates and Roster Shakeups",
+     "summary": "Hockey analysts are actively mapping potential trade packages for struggling Vancouver Canucks players as the franchise evaluates a major roster retool amid a historically tough season.",
+     "why": "A must-read update for tracking the long-suffering Canucks as management weighs radical roster surgery.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONEJXeVNsZnhSWUY1amlKTjBMeXJreC1BOXRIandxMFo5bThDYWt1NndqWFdURXdWYjVEUEF3dnA5LTNkTkRHNXdIS0xiU0ZsdFBpOV9QN2ozc1N5b1JUQlZrczMwWVpobjJyR1JUeTMzTkM3TVlQaV9UUFhjVUpiSHE2V1N6bHFHUW9pdjJhSzBQOXVu?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-09T16:14:56+00:00"
+    },
+    {
+     "id": "bda3e837b9",
+     "headline": "Ready for the F1 2027 Season: LEGO Group and Formula 1 Reveal Race Week Calendar Track Build",
+     "summary": "LEGO and Formula 1 have unveiled a collaborative race week calendar track build ahead of the upcoming 2027 racing season.",
+     "why": "Fun crossover merch for tracking ahead of the new F1 calendar kicks off.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE82X2d4T0dMRWRHRUJoUWl6MURkbm0xYUdIcmg1RnRxbThia0VHQ1RISU02YlRTcTJQUEhLRVR1YUdwOUQtSTN0NDBxamIwLTdCT1h0SmJ3d3JnV2RmdHdUcQ?oc=5",
+     "source": "WebWire",
+     "published": "2026-12-09T17:39:30+00:00"
+    },
+    {
+     "id": "d52e607d18",
+     "headline": "Proposed Trade Would Send Canucks' Elias Pettersson to Kraken",
+     "summary": "Trade machine speculation has linked struggling star Elias Pettersson to a potential move to the Seattle Kraken as Vancouver weighs moving core pieces.",
+     "why": "Tracking potential relief options for the Canucks as trade chatter intensifies.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdFZPX1hkdnRvbWhGRWoxaXI2NkprVjI4WW9hTkd6RVJHYlhwNHVwNFhaTkl1ZFZqdzl2SktYSmxzS0hNZXJiMzBpc0JKeC1PNFRjT0pNdndnM2xiY0VuZ3FvdkdVQmttYnFTNUJwUXVDdThVU0RvdU1OMDQ5Wno1OTBUNzNqVVcxeVE?oc=5",
+     "source": "NHL Trade Rumors",
+     "published": "2026-12-09T20:54:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fitness",
+   "title": "Run & Train",
+   "kicker": "Fitness",
+   "intro": "Running shoe innovations and global marathon weekends showcase dominant footwear design trends.",
+   "stories": [
+    {
+     "id": "c1c86aac93",
+     "headline": "Dom Layfield's Key Trends and Most Exciting 2027 Run Shoes from The Running Event",
+     "summary": "Industry roundups from The Running Event in San Antonio highlight the material science breakthroughs, plate geometries, and design trends shaping road and trail running shoes for 2027.",
+     "why": "Essential tracking for new running shoe tech, foam compounds, and emerging brand execution.",
+     "deep_dive": "",
+     "url": "https://www.roadtrailrun.com/2026/12/dom-layfields-key-trends-and-most.html",
+     "source": "Road Trail Run",
+     "published": "2026-12-09T15:24:30+00:00"
+    },
+    {
+     "id": "0bf8096551",
+     "headline": "SATISFY’S Newest Running Shoe References the Cowboy Boot",
+     "summary": "SATISFY has unveiled an unorthodox new running shoe design that blends technical performance runner specs with distinct cowboy boot aesthetic cues.",
+     "why": " Quirky high-end running gear design concepts pushing the boundaries of lifestyle crossover footwear.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT0Zobm9GQnMwb1lHQUJ1S3M0b0dQUzJCSXlaVnJhMmI0VzJFUEg0cmpocHA5YXd5dWs3UGI1WVpsY21HbHpZR0Y5TDVyMWtDd2pWZHJqNjhjdF9MTlZ0MXhBOWtFTHBtT0wzZERBcC15Q0tCQUh6U2Y5Vnp6dF85OG9MaUFaQnFMcTB1eV9PdFEtRFZNZ3dyNU12RkpURTNiUEJVVDJvZWc?oc=5",
+     "source": "Lifestyle Asia Hong Kong",
+     "published": "2026-12-09T04:44:00+00:00"
+    },
+    {
+     "id": "b571bbe790",
+     "headline": "Nike Ramps Up Running Initiatives With New ‘World of Race’ Program",
+     "summary": "Nike is doubling down on grassroots endurance sports by launching a comprehensive new 'World of Race' program targeting global running communities.",
+     "why": "Major brand shifts in community running initiatives impact local race scenes and consumer brand positioning.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRUxvbGZXQzJpY0FaQzNSSElzVFl6WW5RejhmWHRJVUktQ2VyVG92aEtvbEhaaEx6YWVZOU1GSlVwY1lnSkx4WlZfdjJUSnQtVHFBTkswcFhYT1Jtd1V5QnBUMy1DYjBBVTlhbVl6aTRxZXRlb0Y4bmNkVGpFZWtrM255N1VnN0M3X3FnVU5iaDJpWEl0YnNOYmZraw?oc=5",
+     "source": "WWD",
+     "published": "2026-12-09T14:02:50+00:00"
+    }
+   ]
+  },
+  {
+   "id": "offduty",
+   "title": "Off Duty",
+   "kicker": "Films, Games & Travel",
+   "intro": "Marvel drops high-stakes warnings for upcoming releases while sci-fi epics line up new trailers.",
+   "stories": [
+    {
+     "id": "14a81cc4e4",
+     "headline": "Marvel Asks Fans to Please Not Spoil Avengers: Doomsday Ahead of Premiere",
+     "summary": "Marvel executives and directors have issued direct pleas to fans to keep spoiler details under wraps as the world premiere of Avengers: Doomsday approaches.",
+     "why": "Crucial heads-up for keeping timelines clean and avoiding heavy plot leaks before screening.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPb0NuM05TTktaNkZodlQtTERZRHRTU1B2YzRjQm5iOXR0bmFxUVVndlVzNXBjVVR5b1VBVnJjT0FNSDh6bXJNZXpNX3NqY3lzdE5yTDFhOFFnQjVPeFBwUTVEc3FjNUk3cHkzUk5Pdy14VmRkTE8xanRtRFNMalc2cFVvTG1mZw?oc=5",
+     "source": "Kotaku",
+     "published": "2026-12-09T20:00:04+00:00"
+    },
+    {
+     "id": "2ecae5d42e",
+     "headline": "Timothée Chalamet Takes on a New Sci-Fi Epic in Trailer Ahead of 'Dune 3'",
+     "summary": "A brand new trailer has dropped for Timothée Chalamet's post-Dune sci-fi project, offering a look at upcoming cinematic world-building.",
+     "why": "Solid sci-fi viewing material for unwinding off-duty.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE91eUhRNlU3OUY0a280SVR5N2t0eDVLZzhDRFRUbmQ2TFMwSWEzcFZhRktQbkRlakhiZ2lIU2J0Y3owRl9lekhoWHBLU2FlZDExVW93ZmEwSjNFUW9xZk5aRXhfYTQ0UkNNci1tOEJqTQ?oc=5",
+     "source": "MovieWeb",
+     "published": "2026-12-09T19:25:35+00:00"
+    },
+    {
+     "id": "d84414e8fd",
+     "headline": "Marvel Studios President Kevin Feige Confirms Doctor Doom Was Always Part of Master Plan",
+     "summary": "Kevin Feige revealed in interviews that Doctor Doom was always anchored into the overarching narrative roadmap for the Avengers arc, even through prior creative shifts.",
+     "why": "Great behind-the-scenes world-building continuity context for Marvel universe fans.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQMXgtY2JvWnZ5eEpJN0d5VE8xdE1PYVoybW93RDhlYk9MS2wtQ0Fpc1lIcGt4V3pjZGdlUGw2U084bzR3Z1JHejVPbDljdm5EUmY4MFdJVTBzajQwYUdsUVN0dS1KQmJybHpyY29oMmVEeDhUQzFRQnV2NVk3VGtnbmIwbzZSTGtyUElsQkZFR3R0aWJybVVkZ1EwSko3M3J3THVmWnJRZ09YV3dGV0FfZW1HWGVONG5JQmRaajBqaWk5bUZjSmw0SHh6WnczT1Bxc2I1dFdwa3pxYmFTa3hYYlotci1NQkQ2Sm1jUTZySWExRW12ems0?oc=5",
+     "source": "ABS-CBN",
+     "published": "2026-12-09T19:43:26+00:00"
+    }
+   ]
+  }
+ ],
+ "editor_model": "gemini-2.5-flash",
+ "date": "2026-12-10",
+ "date_label": "Thursday 10 December 2026",
+ "edition_name": "The Morning Edition",
+ "tagline": "Nick's daily read: EV, diamonds, business, food, AI, sport",
+ "goatcounter": "",
+ "generated_label": "10 Dec 05:11 +07",
+ "data": {
+  "sports": [],
+  "weather": [
+   {
+    "name": "Phnom Penh",
+    "hi": 33,
+    "lo": 26,
+    "rain": 66,
+    "label": "Drizzle",
+    "icon": "🌦️"
+   },
+   {
+    "name": "Singapore",
+    "hi": 32,
+    "lo": 24,
+    "rain": 97,
+    "label": "Thunderstorms",
+    "icon": "⛈️"
+   },
+   {
+    "name": "Vancouver",
+    "hi": 10,
+    "lo": 6,
+    "rain": 100,
+    "label": "Rain",
+    "icon": "🌧️"
+   }
+  ],
+  "crypto": [
+   {
+    "label": "BTC",
+    "price": 50146,
+    "change": 5.92
+   },
+   {
+    "label": "ETH",
+    "price": 1504.95,
+    "change": 5.08
+   }
+  ],
+  "fx": [
+   {
+    "label": "USD/SGD",
+    "price": 1.293125
+   },
+   {
+    "label": "SGD/USD",
+    "price": 0.7733204446592556
+   },
+   {
+    "label": "USD/KHR",
+    "price": 4071.413624
+   }
+  ],
+  "indices": [
+   {
+    "label": "S&P 500",
+    "price": 7258.06982421875,
+    "change": 0.01
+   },
+   {
+    "label": "Nasdaq",
+    "price": 24063.3828125,
+    "change": 0.16
+   },
+   {
+    "label": "Hang Seng",
+    "price": 22552.779296875,
+    "change": 0.9
+   },
+   {
+    "label": "Brent",
+    "price": 88.12999725341797,
+    "change": -2.89
+   }
+  ],
+  "podcasts": [
+   {
+    "show": "The Journal (WSJ)",
+    "title": "Congrats! You Have an Offer to Play College Football. Is It Fake?",
+    "url": "https://video-api.wsj.com/podcast/rss/wsj/the-journal",
+    "summary": "For high school athletes, getting an offer to play college sports is a big dream. It can also mean a big payday. But it turns out that not all of those offers are real. WSJ’s Harriet Ryan reports on how fake offers became so rampant in…",
+    "date": "2026-12-09"
+   },
+   {
+    "show": "Business Daily (BBC)",
+    "title": "Founders: Caecilia Chu on 200 rejections and building YouTrip",
+    "url": "http://www.bbc.co.uk/programmes/w3ct98t0",
+    "summary": "We meet Caecilia Chu, founder of one of Southeast Asia’s fastest-growing fintech companies, YouTrip.Growing up in a small public housing flat in Hong Kong, she watched her father study at night for years to become an accountant, only to…",
+    "date": "2026-12-08"
+   }
+  ],
+  "headlines": [
+   {
+    "outlet": "Wall Street Journal",
+    "items": [
+     {
+      "title": "Nvidia Files Its Delayed Quarterly Financial Report",
+      "url": "https://www.wsj.com/tech/nvidia-files-its-delayed-quarterly-financial-report-865ca899?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "USDA Starts New Probe Into Two Brazilian Meatpackers",
+      "url": "https://www.wsj.com/business/usda-starts-new-probe-into-two-brazilian-meatpackers-0cd0e568?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "PepsiCo Tried to Put Chips and Soda on the Same Delivery Trucks. It Didn’t Work",
+      "url": "https://www.wsj.com/business/retail/pepsico-tried-to-put-chips-and-soda-on-the-same-delivery-trucks-it-didnt-work-feeecf45?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "Showdown Between Mamdani and Amazon Over Deliveries Coming to a Head",
+      "url": "https://www.wsj.com/us-news/showdown-between-mamdani-and-amazon-over-deliveries-coming-to-a-head-f1b339c0?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "See How Musk Could Hit His $1 Trillion Tesla Pay Target",
+      "url": "https://www.wsj.com/business/autos/see-how-musk-could-hit-his-1-trillion-tesla-pay-target-37fcb168?mod=pls_whats_news_us_business_f"
+     }
+    ]
+   },
+   {
+    "outlet": "New York Times",
+    "items": [
+     {
+      "title": "House Votes to Ban Sales of Chinese Cars in the U.S.",
+      "url": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html"
+     },
+     {
+      "title": "Takeaways from the Fed’s meeting and decision to raise rates.",
+      "url": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/takeaways-from-the-feds-meeting-and-decision-to-raise-rates"
+     },
+     {
+      "title": "VHS-Era Law May Protect Internet Privacy, Supreme Court Rules",
+      "url": "https://www.nytimes.com/2026/12/09/us/politics/supreme-court-privacy-video-streaming.html"
+     },
+     {
+      "title": "Trump Wants Lower Interest Rates. Here’s What’s Driving Them Higher.",
+      "url": "https://www.nytimes.com/2026/12/09/business/economy/trump-interest-rates.html"
+     },
+     {
+      "title": "November Home Sales Plunge to Lowest Point Since 2010 Amid Inflation and High Mortgage Rates",
+      "url": "https://www.nytimes.com/2026/12/09/business/economy/home-sales-interest-rates.html"
+     }
+    ]
+   },
+   {
+    "outlet": "CNBC",
+    "items": [
+     {
+      "title": "Nvidia files delayed 10-Q report after missing last week’s deadline",
+      "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
+     },
+     {
+      "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+      "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html"
+     },
+     {
+      "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+      "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
+     },
+     {
+      "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+      "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html"
+     },
+     {
+      "title": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
+      "url": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html"
+     }
+    ]
+   },
+   {
+    "outlet": "CNA",
+    "items": [
+     {
+      "title": "Commentary: Daily Nvidia revelations expose Jensen Huang’s deep failure",
+      "url": "https://www.channelnewsasia.com/commentary/nvidia-jensen-huang-senate-hearing-company-future-6650181"
+     },
+     {
+      "title": "Commentary: Merging Tesla with SpaceX never made sense",
+      "url": "https://www.channelnewsasia.com/commentary/tesla-spacex-merger-elon-musk-premium-trillion-6650666"
+     },
+     {
+      "title": "US House approves Chinese car ban bill but fate is uncertain in Senate",
+      "url": "https://www.channelnewsasia.com/business/us-house-approves-chinese-car-ban-bill-fate-uncertain-in-senate-6660111"
+     },
+     {
+      "title": "Nvidia says most data posted by hacking group came from third-party supplier",
+      "url": "https://www.channelnewsasia.com/business/nvidia-says-most-data-posted-hacking-group-came-third-party-supplier-6660106"
+     },
+     {
+      "title": "Broadcom forecasts first-quarter revenue above estimates on AI demand",
+      "url": "https://www.channelnewsasia.com/business/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand-6660076"
+     }
+    ]
+   }
+  ]
+ },
+ "health": {
+  "ok": 76,
+  "failed": {}
+ },
+ "stats": {
+  "candidates": 235,
+  "sources_ok": 76
+ }
+}
