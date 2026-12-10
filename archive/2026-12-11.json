@@ -1,0 +1,627 @@
+{
+ "mode": "gemini",
+ "cover": {
+  "headline": "Stocks Sink on Inflation Fears and AI Slowdown Signs",
+  "dek": "Wall Street suffered its worst one-day drop in weeks as inflation fears and AI funding jitters collided.",
+  "url": "https://www.nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html",
+  "source": "NYT Business",
+  "section": "markets"
+ },
+ "take": "Global markets just caught a sharp dose of reality as inflation and rate hike fears hit equities hard. Meanwhile, the enterprise AI stack is consolidating rapidly with Google opening Gemini to rival models, making workflow flexibility the new baseline. Keep an eye on regional supply chains and nimble tech adoption while the macro chop works its way through.",
+ "telegram": [
+  {
+   "text": "S&P 500 drops nearly 3% in its worst session in three weeks amid renewed inflation and rate hike fears.",
+   "url": "https://www.nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html"
+  },
+  {
+   "text": "Google brings rival OpenAI and Anthropic models directly into its enterprise Gemini business agent worldwide.",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRzFCZ2E4WkNsc3lKbFpXbFJOUFU5X3lqa2RweFhmQWRhajB5cVJUOExKS2VRR0tXZ1BGUUZxcnBPN19nYlJBb3VsRFJnWHA3SG9ObHZzYlRITUxCZUxsUjdDa1FKSWFUaVl3QnlDSGlnT1c5QzNueVhfUjRLZlJjdmF1ZTctQlYtNEdVdDRnTXhpbWlSbnBSRTN4RlAtYUVRX3lCejBQYTkzdkNvc0FuVGVBWDRmVmFrV3lGVjhDZGhXbEFvUXZHRGExMXBxOVJ2U1cxdUlZS2Y5SkUtOHdqZHIxT0RBZ294d0FQRG5B?oc=5"
+  },
+  {
+   "text": "Anthropic officially drops the waitlist for Claude Duet, launching its proactive AI work agent in 150+ countries.",
+   "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/"
+  },
+  {
+   "text": "BYD rolls out 1,500 kW Flash Chargers claiming 12-minute charging times even in extreme minus-30-degree cold.",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNUtFZmtzbVlxVTZLNkZvRmNUZzBXUF8ydHFXVzhHOGQ1S2lERUZwZy1jbkJpa1lMWlNZYmV5d1pocFZBdnQ3U05ITlc1WGgzNDJFb2hKQ053VEhwekxULWdZcUtDd1VSdVFHdjNkZ3BtZUNGWW9sb3M4TkJUWEpIRnk1OHphOTFNYjMzWWF4T2ZSLS0wLTZoRGgyNENWems0dXB4dVdjVENicEFra0ZrQURRd2k?oc=5"
+  },
+  {
+   "text": "Nio officially hits 10,000 cumulative power charging and battery-swapping stations across China.",
+   "url": "https://cnevpost.com/2026/12/10/nio-reaches-10000-power-stations-china-4346-swap-sites/"
+  },
+  {
+   "text": "Vietnam officially overtakes Thailand to become Southeast Asia's largest electric vehicle market.",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObWxhblMwVlYzUGV1MVBxVkpEY0hFb3RRTFdFOFBRd0x4MmZCdnBnOXpZYU1DRGxFNElOWGpocFZfWkc1TVc3cGtXUTlZTmJvc1ZOb1FlNXF4MGRCWFhNWmc1YjZWV2xNOXJoSy1TUDJYLU9kS3pmM1oyZ1Q5Y2J6bWVrNjBZMmw0bUQtLVFmM3VMTlVyZHFhVG9vcTlpbFpub0xna3pYVU8tSW5iajEtOFFRYXFKNFZWeUxZNGxFZjZ5NHFobTJwXzhhNlljSjFhVlZr?oc=5"
+  },
+  {
+   "text": "Xtep athletes claim 17 podium finishes highlighting the growing competitive dominance of Chinese running brands.",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVjczTnhkZk40YXdTanM4dVRsOVFjY0tRenluMmRWN1BnNHJKTUNvVmkyTG8zS25RY19EOVJWV1ZJbHBpdWM2ZUk0bzR4dmtfSGFKdlJBcU9kNVc3aXlJX2dTOU15UmxUZEt4TkktNDJSb3NsRTh0Y3BDbmVVQng1a3F3dmJDME9iTlhIUDg2TXZHSXVGc19Zc0FMWWhWdw?oc=5"
+  }
+ ],
+ "canucks": "The Canucks are on the ice against Nashville tonight, which is usually a good excuse to check the scoreboard and sigh.",
+ "markets_line": "S&P 500 7,046 (-2.91%) | Nasdaq 23,334 (-3.03%) | Hang Seng 22,443 (-0.49%) | Brent $89.59 (-0.12%) | BTC $47,379 (-5.49%) | ETH $1,461 (-2.9%)",
+ "sections": [
+  {
+   "id": "ev",
+   "title": "Charge+ & EV",
+   "kicker": "Charging",
+   "intro": "Ultra-fast charging milestones, network expansions, and regional market shifts across Asia and beyond.",
+   "stories": [
+    {
+     "id": "13ec7fa21b",
+     "headline": "BYD’s 1,500 kW Flash Chargers Deliver 12-Minute Charging in Extreme Cold",
+     "summary": "BYD has unveiled 1,500 kW flash chargers capable of powering up EVs in just 12 minutes even in extreme minus-30-degree conditions. The technology marks a massive leap in mitigating cold-weather battery degradation.",
+     "why": "Crucial hardware benchmark for heavy-duty deployment and extreme climate performance across charging networks.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNUtFZmtzbVlxVTZLNkZvRmNUZzBXUF8ydHFXVzhHOGQ1S2lERUZwZy1jbkJpa1lMWlNZYmV5d1pocFZBdnQ3U05ITlc1WGgzNDJFb2hKQ053VEhwekxULWdZcUtDd1VSdVFHdjNkZ3BtZUNGWW9sb3M4TkJUWEpIRnk1OHphOTFNYjMzWWF4T2ZSLS0wLTZoRGgyNENWems0dXB4dVdjVENicEFra0ZrQURRd2k?oc=5",
+     "source": "Electric Cars Report",
+     "published": "2026-12-09T07:37:53+00:00"
+    },
+    {
+     "id": "b18f8664b6",
+     "headline": "Motorist and Charge+ Team Up in Singapore",
+     "summary": "Motorist and Charge+ have partnered up to make EV ownership simpler and more rewarding for drivers across Singapore. The collaboration integrates services to streamline the driver experience.",
+     "why": "Direct commercial expansion and partnership synergy for Charge+ in the competitive Singapore market.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOS0E5d1VHSEtIMFRDa3N1endWdDh2clAxeVNNN2JvY01wNG9pNTNIdHNvUzlNY0w1b2x4MTNvR0tLVWtGdjdXYmlfRUl0Q08ta3FqT2ZlVy00YmJyN3IwcFZnN3BrYXMybk9GYkRYUGRFYWMwWmkxdGplRVctTUpzNFlzZ2pUcjBrdW9zZWpVMGhYU2lhNTFkdG0xSmcyYmpZdkNtcDBJNG1lSlNRWEFsNDVobGhMRG4zZ1lkTGZuUGpUejM3cmNDSGhTdFo2SFRmTG5R?oc=5",
+     "source": "Motorist Singapore",
+     "published": "2026-12-10T08:47:20+00:00"
+    },
+    {
+     "id": "2c5c247496",
+     "headline": "Nio Reaches 10,000 Power Stations in China",
+     "summary": "Nio's charging and battery-swapping network has crossed the 10,000-station milestone in China, including over 4,300 swap sites. The network has powered more than 238 million cumulative sessions.",
+     "why": "Illustrates the massive scale and consumer adoption of integrated charging and swapping infrastructure in the region.",
+     "deep_dive": "",
+     "url": "https://cnevpost.com/2026/12/10/nio-reaches-10000-power-stations-china-4346-swap-sites/",
+     "source": "CnEVPost",
+     "published": "2026-12-10T09:07:17+00:00"
+    },
+    {
+     "id": "57becfe7fb",
+     "headline": "Vietnam Overtakes Thailand as Southeast Asia’s Largest EV Market",
+     "summary": "Vietnam has surged past Thailand to claim the top spot as Southeast Asia's largest electric vehicle market. Rapid domestic adoption and infrastructure rollouts are driving the regional shift.",
+     "why": "Highlights the rapidly evolving EV competitive landscape across ASEAN markets where Charge+ operates.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObWxhblMwVlYzUGV1MVBxVkpEY0hFb3RRTFdFOFBRd0x4MmZCdnBnOXpZYU1DRGxFNElOWGpocFZfWkc1TVc3cGtXUTlZTmJvc1ZOb1FlNXF4MGRCWFhNWmc1YjZWV2xNOXJoSy1TUDJYLU9kS3pmM1oyZ1Q5Y2J6bWVrNjBZMmw0bUQtLVFmM3VMTlVyZHFhVG9vcTlpbFpub0xna3pYVU8tSW5iajEtOFFRYXFKNFZWeUxZNGxFZjZ5NHFobTJwXzhhNlljSjFhVlZr?oc=5",
+     "source": "VnExpress International",
+     "published": "2026-12-10T03:42:33+00:00"
+    },
+    {
+     "id": "d8a961953c",
+     "headline": "CATL Begins Batch Production of Sodium-Ion Energy Storage",
+     "summary": "CATL has shipped its first batch of sodium-ion energy storage systems for a major hybrid pilot project in China. The systems combine LFP and sodium-ion tech to optimize grid storage.",
+     "why": "Indicates the ongoing diversification of battery chemistry away from pure lithium dependency.",
+     "deep_dive": "",
+     "url": "https://cnevpost.com/2026/12/10/catl-begins-batch-production-sodium-energy-storage-systems/",
+     "source": "CnEVPost",
+     "published": "2026-12-10T05:06:39+00:00"
+    }
+   ]
+  },
+  {
+   "id": "diamonds",
+   "title": "Lab-Grown Diamonds",
+   "kicker": "Diamonds",
+   "intro": "Shifting consumer habits toward everyday wear and retail footprint expansions.",
+   "stories": [
+    {
+     "id": "3f33db07eb",
+     "headline": "Why Urban Professionals Are Choosing Lab-Grown Diamonds for Daily Wear",
+     "summary": "Urban professional women in markets like Bengaluru are increasingly ditching heavy natural diamond jewelry from lockers in favor of lab-grown solitaires for daily office wear. The shift is driven by value, versatility, and modern styling.",
+     "why": "Reflects the exact consumer mindset shift powering retail demand for lab-grown jewelry.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOR1hnLXAyUTJCUFFrcHM0UDJxNzRPZmxZSDR5eVJRR3pnbTJTV0Q1cUg2anUzZW5aNk1NY2hYNHNscHItMFZNUXRPak85eHpqd1FQX3VsNHBGcTl0SE9VZzE2UGFEZjEyZDJaSGRWcDZILWJPNk9HZ1lmOEtoY0tCd2F5dXY5WWlqcS1Hdm9hZ3k5Y2JyeFhiTkhUaGFON24xdFdnNlBWaTI0NTBkcm95ODBoOGJGZFNMNkplRWdxeTlMRUxLMTdfVjVtTWpObXJmOXRqVDJEbHRnSUxCRGhyNThiU3ZrUHJQUzFPQmtiV1BiX0pIcnNncE130gH_AUFVX3lxTE43RmtFMDhKNUVsZEhxYlNiaHJPbU9DaGtueldNY0txQm9xd2VrOXRsQ1R0aXl4ckF5aDRqWnJUbW5WUUQzVkR3TmV2a2w1cEg5UHBuRkdhanBMYVhyZUpmSWZULWVxTjMtWjdFTUkxNmZJTmt3UUtWX0xPZ2VXUlBRbDFucTBnWVJ3YjZtbzlmWlg1Q25fRVN2UElBWHBoZVVDMXhUUEV1d1hjdEFfNXhuMVVVZFcwM3p1ZFNZMm5pekMzWTJjRzlldmt5ajBJYW1Cdl8yU0RVMUY0QnlZWTZ6Z3N0QlBlSGFkZXNIRHJLeHJYVTdKdHhNbzlJREtZVQ?oc=5",
+     "source": "Livemint",
+     "published": "2026-12-10T11:11:36+00:00"
+    },
+    {
+     "id": "5b7d96d5f4",
+     "headline": "Limelight Strengthens Presence With New Store Launch",
+     "summary": "Limelight Lab Grown Diamonds has expanded its retail footprint with a new store opening in a key commercial district in Bengaluru. The brand continues to build out physical touchpoints to capture rising wedding and daily-wear demand.",
+     "why": "Demonstrates successful brick-and-mortar retail scaling for dedicated lab-grown diamond players.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRHdENW9LN1pGTzAwdXdoSVJaeDRlUklhQlNDdmE0OXRSaW1qd053d0JJSXJWbFJKcFh0b0UwWEx2aVRvV3YxYXFZU004YVhnb0ZiUWxaYWVOM3pLTGNsTXpvaTFPZ0dOa3BNUjRiSU5fbzU2V3pINEdzZkUyTXNYZFRudlZNRUExaHl0QjdRSlk4ZEdSQ2Z3T0Y4MUFUZXY2OXBUc2FadWtWbzhDd0hmU055WUotcGZwWm1tWnRkNTI?oc=5",
+     "source": "The Retail Jeweller India",
+     "published": "2026-12-10T09:22:52+00:00"
+    },
+    {
+     "id": "748add7fe5",
+     "headline": "Mini Diamonds Secures Major Supply Order",
+     "summary": "Mini Diamonds India has secured a substantial order worth Rs. 14.50 crore for the supply of lab-grown diamonds. The deal highlights robust wholesale pipeline demand.",
+     "why": "A good indicator of healthy B2B wholesale order books in the current market cycle.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBOb05LNWZyNS1vdWdXR2M5elhuZUoyNjBmaXFHS0ZFRjVoU0h2RkxIMzdhSGk3VXNyRXh3?oc=5",
+     "source": "Howl.Link",
+     "published": "2026-12-10T06:50:53+00:00"
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "title": "Cambodia & Singapore Business",
+   "kicker": "Markets & Policy",
+   "intro": "Macro numbers, investment inflows, and industrial updates across Cambodia and Singapore.",
+   "stories": [
+    {
+     "id": "dd047b1d33",
+     "headline": "World Bank Downgrades Cambodia's 2026 Growth to 3.5%",
+     "summary": "The World Bank has lowered Cambodia's 2026 growth forecast to 3.5%, urging the country to lift productivity, cut operational costs, and strengthen local suppliers. Strong exports continue to provide a cushion against broader slowdowns.",
+     "why": "Essential macro context for business planning, cost management, and consulting engagements in Cambodia.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNcXozdEttTHExRl9nX1hTOXdtS1Z0M0pPLWJwazUwZmp1VFVTWjc1bVAtMjRZaHByUTBDS0h2YVBTc0dsY212NWxLRWQ2RUJmM1U3R0RYYmd1dnZZcDJjMVZmYnJFX0ZMWFFzTGFFU0VfMlU1TXM1TVB2YkFmWERZYjRmdUh0TVk3TGxvNkp2aDV1NEhFRm1IV3N0SHBzNXR0VnBDdG16dDY5Um9UcTNxdHlOT0tub0VzSVlxa2poREw5bndwem1nMUlFVzFVZENIc1FDQ3RCRV9qUjFHX2pmZl84OGdHa2VDZ2t6Nmp2QUp3eDNyTEUwbGNRbzNRQklaWmdNbDI2VlRPdVJEX2pDZEx4ZU1rTjNzOTI4?oc=5",
+     "source": "Cambodia Investment Review",
+     "published": "2026-12-10T01:17:00+00:00"
+    },
+    {
+     "id": "c5f524390c",
+     "headline": "Cambodia Advances Into Robotics and AI Component Production",
+     "summary": "Prime Minister Hun Manet announced that Cambodia is actively moving into advanced manufacturing sectors, including robotics and AI component production. The government is pushing for higher-value industrial output.",
+     "why": "Points to the long-term technological upgrading of the Cambodian manufacturing and export base.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQ3ZJaDVjUWdGbDc1aEM4cHdMOXJFRkFXMXI5NzFsZFJNT1dsazlBd3pJSlFsemU1bC1tbzNUZjVNZk1tbWdjamozZ1NBZm9kTUpWMGdRd085REdabXBJZ0hjN00zeWZNdTU3dTF6UUNmMFE1TW1DaFZXOUNhT1lGc2JGSk95eUhVSGVzQVNiMmJ1QTEyMjVRWXB6TXR4U29sU3hvMkZaNDVQdTBRT3ZPcnFfMnlsZ2V1TUdoSTVzRXo3Rzg?oc=5",
+     "source": "Khmer Times",
+     "published": "2026-12-09T17:47:31+00:00"
+    },
+    {
+     "id": "161e2ac1b4",
+     "headline": "Cambodia Approves 21 Investment Projects Worth $968 Million",
+     "summary": "The Cambodian government has greenlit 21 new investment projects totaling nearly $1 billion, projected to create around 29,000 jobs. The approvals span manufacturing and infrastructure.",
+     "why": "Signals steady incoming FDI and project setup activity for local advisory and consulting work.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdGFNNGNQb0dxbncyN3dIaVJQTDNrZmJhYy1nVzEta0VLdi02OHZ5N1I2aWxZZ3Q5RE45UnFTMGNZb1VDS1pmd1Q0WUE1aGhWSlRCVkVvdHdtRldZQXQ5bW9od1JLcDlObEVCVlRsaHBmTjQwWUR2RlBLM0pTYjVaR3Vfbk95VlRuNW0xYmU0NTcwWWxjQ2daU0I0aUJaaG5JUU9DZ3VRY2djMGRBcHlJNFVCTFRCUkhT?oc=5",
+     "source": "Kiripost",
+     "published": "2026-12-10T07:29:43+00:00"
+    }
+   ]
+  },
+  {
+   "id": "food",
+   "title": "Food & F&B",
+   "kicker": "Food",
+   "intro": "Supply chain shifts, processing upgrades, and emerging consumer trends.",
+   "stories": [
+    {
+     "id": "a1b87c3816",
+     "headline": "KOFI Opens New Automated Coffee Processing Facility in Cambodia",
+     "summary": "KOFI has officially launched an automated coffee roasting and processing facility to keep more value within Cambodia's domestic agricultural industry. The Australian-backed facility aims to scale local processing capabilities.",
+     "why": "A great local example of moving up the value chain in traditional food and beverage processing.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPa0VxMnp5MGZTSjJETzVrQkZxT0Q3QUsyUlFfQVcxdmE2UUJrbEpzb24tY0V3Unlrb2p0Mk5neUYwNFhKNWk0ZUNPSUgyM0J3VnNPeTVveVExdTdudE5hX29UVG5xQVlmdFdmaWY1elcwU3BaUlpDUG92UlhRYTRKNXBVY1U0XzlHVGpOLWpiWWtuMnVjVTZLSGw4YmJaTkg5dGhLM25ab20?oc=5",
+     "source": "Global Coffee Report",
+     "published": "2026-12-09T22:23:17+00:00"
+    },
+    {
+     "id": "ef7d1f4211",
+     "headline": "Cambodia’s Rice Exports Top 1 Million Tonnes for First Time",
+     "summary": "Cambrian rice exports have crossed the milestone of one million tonnes for the first time, bolstered by strong international demand and processing improvements.",
+     "why": "Reflects the solid export performance of Cambodia's primary agricultural sector.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORVN0c2U2U1FFWGFRSGdOTzZHZmg1VXNsZHdHRExveVpBWWhRdlBMMTVyRFdBX0V5YllKeGtMcnFmYldnUXV0U19fTzVTT0Zlbk1BZHdDRFRaQU1Qc0ZwdVdkbmg3a3JIT1JiV0dFcjNBZzFqSmlKZko1TDE5bE9WSnFxV2tyQ0Vr?oc=5",
+     "source": "IntelliNews",
+     "published": "2026-12-09T21:53:12+00:00"
+    },
+    {
+     "id": "6a00e9ca11",
+     "headline": "Good Food Institute Deepens Asia Footprint With South Korea Launch",
+     "summary": "Alternative protein think tank GFI has opened a South Korean arm to drive public and private support for future food R&D. The move capitalizes on one of Asia's fastest-growing food tech markets.",
+     "why": "Tracks the institutional backing flowing into future food technology across Asia.",
+     "deep_dive": "",
+     "url": "https://www.greenqueen.com.hk/good-food-institute-gfi-south-korea-alternative-proteins-cultivated-meat/",
+     "source": "Green Queen",
+     "published": "2026-12-10T06:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI",
+   "kicker": "Artificial Intelligence",
+   "intro": "Model interoperability, agent rollouts, and diffusion-based text generation.",
+   "stories": [
+    {
+     "id": "7a88a1687e",
+     "headline": "Google Launches Gemini Agent for Workspace With OpenAI and Anthropic Support",
+     "summary": "Google has taken its Gemini enterprise agent global, adding native support for rival models from OpenAI and Anthropic alongside new 'Minis' for individual workers. The move turns Workspace into an open multi-model orchestration layer.",
+     "why": "A major shift toward model-agnostic enterprise workflows that changes how businesses deploy internal AI tooling.",
+     "deep_dive": "Google's updated enterprise architecture introduces routing layers that let users swap underlying foundational models within standard productivity loops, reducing vendor lock-in while increasing integration complexity across Slack and Microsoft 365.",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRzFCZ2E4WkNsc3lKbFpXbFJOUFU5X3lqa2RweFhmQWRhajB5cVJUOExKS2VRR0tXZ1BGUUZxcnBPN19nYlJBb3VsRFJnWHA3SG9ObHZzYlRITUxCZUxsUjdDa1FKSWFUaVl3QnlDSGlnT1c5QzNueVhfUjRLZlJjdmF1ZTctQlYtNEdVdDRnTXhpbWlSbnBSRTN4RlAtYUVRX3lCejBQYTkzdkNvc0FuVGVBWDRmVmFrV3lGVjhDZGhXbEFvUXZHRGExMXBxOVJ2U1cxdUlZS2Y5SkUtOHdqZHIxT0RBZ294d0FQRG5B?oc=5",
+     "source": "VentureBeat",
+     "published": "2026-12-09T15:01:49+00:00"
+    },
+    {
+     "id": "875c3a8dc0",
+     "headline": "Anthropic Launches Claude Duet Globally Without Waitlists",
+     "summary": "Anthropic has dropped the waitlist for Claude Duet, making its proactive AI work agent available in over 150 countries. Powered by Claude Opus 5.5, the app features an integrated cloud browser and deep enterprise connectors.",
+     "why": "Expands access to high-end autonomous work agents for global teams and developers.",
+     "deep_dive": "Claude Duet leverages an isolated cloud execution sandbox paired with direct browser automation, allowing the model to independently execute multi-step web workflows across thousands of pre-built API integrations.",
+     "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
+     "source": "The Decoder",
+     "published": "2026-12-10T20:20:21+00:00"
+    },
+    {
+     "id": "dac325a2e4",
+     "headline": "Black Forest Labs Releases Flung 8B Text Generation Model",
+     "summary": "Black Forest Labs has released Flung 8B, its first language model built using Flux image-generation techniques. Instead of autoregressive token-by-token generation, it shapes text from noise in parallel passes.",
+     "why": "A fascinating architectural departure from standard transformer LLMs worth tracking for technical R&D.",
+     "deep_dive": "By adapting diffusion-style noise reduction to text generation, Flung 8B produces multi-token blocks per forward pass rather than single tokens, trading some autoregressive precision for massive inference speedups.",
+     "url": "https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/",
+     "source": "The Decoder",
+     "published": "2026-12-10T19:35:48+00:00"
+    },
+    {
+     "id": "73ff39cba7",
+     "headline": "Google Releases Gemini Transcribe 1 and Live Models",
+     "summary": "Google has rolled out Gemini Transcribe 1 and Gemini Transcribe Live 1, offering faster, more accurate speech recognition at significantly lower costs. The live variant ranks near the top of streaming benchmarks with low word error rates.",
+     "why": "Provides high-performance, cost-effective speech-to-text infrastructure for building real-time audio systems.",
+     "deep_dive": "",
+     "url": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
+     "source": "The Decoder",
+     "published": "2026-12-10T20:55:33+00:00"
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "title": "Business & Markets",
+   "kicker": "Money",
+   "intro": "Wall Street sell-offs, rate hike reactions, and Asian market movements.",
+   "stories": [
+    {
+     "id": "4c580ec879",
+     "headline": "Stocks Sink on Inflation Fears and AI Slowdown Signs",
+     "summary": "The S&P 500 fell nearly 3 percent in its worst single-day drop in three weeks as investors reacted to persistent inflation data and concerns over AI funding sustainability. Treasury yields rose as markets priced in further monetary tightening.",
+     "why": "Sets the overarching risk-off mood across global public markets and tech equities.",
+     "deep_dive": "",
+     "url": "https://www.nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html",
+     "source": "NYT Business",
+     "published": "2026-12-10T21:28:55+00:00"
+    },
+    {
+     "id": "2c2ba8172c",
+     "headline": "Fed Raises Rates and Signals More Increases Ahead",
+     "summary": "The Federal Reserve raised interest rates and made clear that further tightening will be necessary to subdue sticky inflation, brushing off political pressure for cuts. Wall Street adjusted portfolios toward safe-haven assets in response.",
+     "why": "Directly impacts global borrowing costs, capital availability, and macro valuations.",
+     "deep_dive": "",
+     "url": "https://www.nytimes.com/2026/12/09/business/economy/fed-meeting-interest-rate-increase.html",
+     "source": "NYT Business",
+     "published": "2026-12-10T00:44:30+00:00"
+    },
+    {
+     "id": "2b2849407f",
+     "headline": "China Stocks Rise as Chipmakers Rally on Fresh US Tech Curbs",
+     "summary": "Chinese equities posted modest gains with the CSI300 rising over 1% as fresh US tech restrictions spurred increased domestic bets on local semiconductor and chip manufacturing champions.",
+     "why": "Highlights regional divergence in tech and industrial stocks driven by geopolitical trade policies.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNcUQxaEE3RXdqNHpRb3pQaWhGckVTUGtLcFpWN29ZOFdyakEwQWpIQWlSZEItMXVmWWRhWnVRZkd6OHJMNkkwbjV1YUE1YVU2MW9kR2NZZ2dzSjNhXy1ubVR0OEJFY3Bxd2ZzODJoN2N0YUtMZG50dUstZkhhcWU3emZlZ2dLc0JKbFg2blA4Q1R5WlFRcjlGM21wTjR2ZmtkNHJHMnB4ZDVUVUdMYnNuNnc2elgxenpqNkdxSTZhaXpibkpKeTMtOFNwYXJ5eElIMGp6azdzNmdySlNEcXlRU3JMZC1MTDJwUkxkMVNlUWsxaGRMcS0zUFFn0gHzAUFVX3lxTE9TbUxkUUwxRHlKaEFjSTdiV3hmSGNCTnB5M0dBclo1am9XR2xIb1dRT0NCLV9nekF4QXFqeHQ0c092S2N3RWlFNERfblpsLWNSTlNGdkFpa216UENUZmlFRkkwa05ubGFQT2NYREdqNlNZMldyRF9pTTNmalkzWm5SZnFxRmJXZWU5U3FWVkxLZFJMWGdjQ0tjYUhzZGtvU0E0TVhnaHIxYXI4eEQ1RDdtWGo3cHFaYm55QnVTa05tZF9MaDkxWVJXc0thZDNyajNsVUFiYjNWN2w2cmV5eEZYODFyamp2azZuNE50aG9zTTJSYw?oc=5",
+     "source": "The Economic Times",
+     "published": "2026-12-10T07:23:16+00:00"
+    }
+   ]
+  },
+  {
+   "id": "sports",
+   "title": "Sport",
+   "kicker": "Sport",
+   "intro": "Champions League struggles, F1 partnerships, and NHL updates.",
+   "stories": [
+    {
+     "id": "299f8d9bbc",
+     "headline": "Umamusume Becomes First Founding Partner of F1 Japanese Grand Prix",
+     "summary": "The hit franchise Umamusume: Pretty Derby has signed on as the first official founding partner of the Formula 1 Japanese Grand Prix. The collaboration brings unusual pop-culture crossover branding to Suzuka.",
+     "why": "An unexpected cross-section of gaming IP sponsorship entering elite motorsport.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5yTFNsMGoybUdGbXBnNnhpMF9xb2xPaFROOE9ma3hDVUtIbmxjZ0VwRERBYmt0TE5lTHpMUVRQdGF6Qnd4SnQ3LVpHdGZQdEhiMnZXSg?oc=5",
+     "source": "株式会社Cygames",
+     "published": "2026-12-10T15:48:07+00:00"
+    },
+    {
+     "id": "025b44ee68",
+     "headline": "Premier League Clubs Struggle in European Campaign",
+     "summary": "English clubs faced a bruising mid-week slate in the Champions League, with Liverpool sitting seventh and all five Premier League sides struggling to secure automatic top-eight qualification spots.",
+     "why": "Essential reading for the European football mid-week watch.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1BSk5WekMyNlRhT2tTRW82TW1HMk10ME1hYzRrSlJuSEFqVXlkcUtVZkUyNnE5N3BaMzdKemc3em9TVHlsNkh6VFctYXUxbzg?oc=5",
+     "source": "懂球帝",
+     "published": "2026-12-10T17:33:00+00:00"
+    },
+    {
+     "id": "520b193a5e",
+     "headline": "Canucks Celebrate 25th Anniversary Dice & Ice Gala",
+     "summary": "The Vancouver Canucks hosted their milestone 25th anniversary Dice & Ice gala featuring star performances and exclusive auctions with franchise legends like the Sedins and Brian Burke.",
+     "why": "Standard mid-season community and legacy milestone for the franchise.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxORFUyVWpaWVY4WUZUS3NKR0owajNUNVZWd0ZGbUJMMHZTN1YxQnJhQ0N3NTZQTkhvbmVEamQ4TFA5eG1ZeDdmbnJiRDltWTlYZ0RPTmp5bHJma1RQd2VMNnNvQnEwaHlwcU0tWTJRdkJUdmpVRHJHaEtRbzNJQ25fV1J5M2JMOFRvWm50Y280VFlGeF84QVluWFBpNTc5SFdzdlFfdkFFcVVwcnhydnJJc3RHNGc4LUhSX0JrUEROazNMLUVQcnBrVS1vckxtWnNjdEE4Z1l2WjJWdnlLTVVmcVRLb0VWWkdOdGR5dGtLdnNMWndxeEVVVnJpelphWUJGWXNsejlBYTNMX3hOa3B4eWg4U0p3U2VxbU01a0hNWXFSSFNXRW5mVDIwRzFSU3l0d1hQNHFKMk0?oc=5",
+     "source": "NHL.com",
+     "published": "2026-12-10T21:07:17+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fitness",
+   "title": "Run & Train",
+   "kicker": "Fitness",
+   "intro": "Running shoe releases, industry trends, and endurance feats.",
+   "stories": [
+    {
+     "id": "e9d4210b3e",
+     "headline": "Xtep Athletes Claim 17 Podium Finishes in 160X Series",
+     "summary": "Xtep athletes secured 17 podium finishes globally utilizing the 160X 8 series running shoes. The results underscore the expanding elite race-day pedigree of Chinese performance footwear brands.",
+     "why": "Solid validation of competitive running tech coming out of top-tier Chinese athletic brands.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVjczTnhkZk40YXdTanM4dVRsOVFjY0tRenluMmRWN1BnNHJKTUNvVmkyTG8zS25RY19EOVJWV1ZJbHBpdWM2ZUk0bzR4dmtfSGFKdlJBcU9kNVc3aXlJX2dTOU15UmxUZEt4TkktNDJSb3NsRTh0Y3BDbmVVQng1a3F3dmJDME9iTlhIUDg2TXZHSXVGc19Zc0FMWWhWdw?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-10T11:27:00+00:00"
+    },
+    {
+     "id": "aec6195a90",
+     "headline": "Strava Reveals Most Popular Running Shoes of 2026",
+     "summary": "Strava data has revealed the top running shoes logged by athletes over the past year, showcasing shifting brand loyalties across daily trainers and marathon racers among everyday runners.",
+     "why": "Great aggregate data on what runners are actually training and racing in.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTUpHSTdyRDNwY2Y0UHdvc1FLOVNiV3hHWl9wNExmeHN5bnJ2TXBIX3ZEaTVHOFJLZUtsNzFUcHBmNmZRdG5UZmh2ZmtpUFdrT0I3VFB3bkFoakVhSzduVUNFYzhXZkktcUhsYzZmWXpQak1PcnpXMk1hY2ZCSXpKRlpLRTVhejdPWWdR?oc=5",
+     "source": "Runner's World",
+     "published": "2026-12-10T17:16:56+00:00"
+    },
+    {
+     "id": "3ee6112916",
+     "headline": "New Trail Running Shoes Built to Withstand Over 925 Miles",
+     "summary": "A prominent American heritage hiking brand has entered the performance trail running market with a trio of shoes featuring outsoles rated for over 925 miles of wear. The launch aims to challenge established players like Hoka and Salomon.",
+     "why": "Interesting durability benchmarks in technical footwear engineering.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTG85Y3Fidm52WlJuV1U2Z2dCclVuQWZ0MnpUd3NRSWdGdmhaNmRqalVUOHkzVnIzekdQN2oyX0FhYUM1UG9pb3B0ZnVRYk53b2JpNVZDdE5ydHU0WnRBRk9sTnFkNm1CeThmaUZQSTJaU0pmWnF3eHE5M1h2aEc1V2ZsdmxVZGluc01QdWtOVW1xdw?oc=5",
+     "source": "T3",
+     "published": "2026-12-10T13:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "offduty",
+   "title": "Off Duty",
+   "kicker": "Films, Games & Travel",
+   "intro": "Marvel countdowns, parody trailers, and sci-fi franchise updates.",
+   "stories": [
+    {
+     "id": "c94af963c2",
+     "headline": "Marvel Invites Fans to Avengers: Doomsday Premiere Stream",
+     "summary": "Marvel Studios has officially opened access to the global livestream premiere of 'Avengers: Doomsday' just days ahead of its release. Directors are urging fans to keep spoilers under wraps.",
+     "why": "Mandatory viewing preparations for Marvel and sci-fi fans ahead of the blockbuster release.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE00aV81U0xUSDd2aUFzZW90UU5ycVd0dVpxbXZPWTl2ZkJZZTdjQWNxa1h4SXRvM3lMSGR1eHhyRjhMSXlHb0g1c3llQXE1QUI3?oc=5",
+     "source": "Digg",
+     "published": "2026-12-10T21:13:45+00:00"
+    },
+    {
+     "id": "5455e14789",
+     "headline": "'Spaceballs: The New One' Trailer Parodies Modern Sci-Fi",
+     "summary": "The official trailer for 'Spaceballs: The New One' has dropped, featuring sharp spoofs of modern franchise giants like Dune, Star Wars, and Avatar.",
+     "why": "Classic sci-fi satire worth a watch for genre fans.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdnIwaF9mS29tU3BQN1djYWRqYzFxaTdKRl9wWHBhN2NRWV9PQzVfdmpudWw5WV9TNEhvbnpMLVJKRVp6ZEtRYnFoX0NRWGhKM2ZvUHNjanZiTlFoM05SVjg1M0pOYTJEUl8yTS11ZGNZbDBycGFDSjhYOUVhWms0VDdBUXd2N2x0Q3NZY2phOE82RzFGOEE?oc=5",
+     "source": "Variety",
+     "published": "2026-12-09T18:37:00+00:00"
+    },
+    {
+     "id": "72d5244611",
+     "headline": "Ms. Marvel Confirmed to Return in 'Avengers: Doomsday'",
+     "summary": "Final casting announcements confirm Iman Vellani's Ms. Marvel will return for 'Avengers: Doomsday' just over a week before the movie hits theaters.",
+     "why": "Final puzzle piece for MCU roster tracking before opening night.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQX1VrX2NsdjhtcGJvZ2FYS2hDVlpaZFhHYnZ5Wk5fM2dCc1QzaXlORXJ5dGc3V0djeC10QU1xZEc1TnkzTGctcW14U2dxdnozRUlWZWNpTWktZnVGY1FtOWxGb1JkeVJlYTRwUDBOQjVEUzV2SzlJMHRwWjVnSTR3dHhXb2tjWGdFV1ZRdVdKWUdzQ2l4cGE2dFR5X2M3dFNwUk5ObFdzZw?oc=5",
+     "source": "Yahoo",
+     "published": "2026-12-10T20:25:44+00:00"
+    }
+   ]
+  }
+ ],
+ "editor_model": "gemini-2.5-flash",
+ "date": "2026-12-11",
+ "date_label": "Friday 11 December 2026",
+ "edition_name": "The Morning Edition",
+ "tagline": "Nick's daily read: EV, diamonds, business, food, AI, sport",
+ "goatcounter": "",
+ "generated_label": "11 Dec 05:11 +07",
+ "data": {
+  "sports": [],
+  "weather": [
+   {
+    "name": "Phnom Penh",
+    "hi": 34,
+    "lo": 26,
+    "rain": 39,
+    "label": "Drizzle",
+    "icon": "🌦️"
+   },
+   {
+    "name": "Singapore",
+    "hi": 33,
+    "lo": 24,
+    "rain": 100,
+    "label": "Showers",
+    "icon": "🌦️"
+   },
+   {
+    "name": "Vancouver",
+    "hi": 11,
+    "lo": 5,
+    "rain": 100,
+    "label": "Rain",
+    "icon": "🌧️"
+   }
+  ],
+  "crypto": [
+   {
+    "label": "BTC",
+    "price": 47379,
+    "change": -5.49
+   },
+   {
+    "label": "ETH",
+    "price": 1461.41,
+    "change": -2.9
+   }
+  ],
+  "fx": [
+   {
+    "label": "USD/SGD",
+    "price": 1.292516
+   },
+   {
+    "label": "SGD/USD",
+    "price": 0.773684813186065
+   },
+   {
+    "label": "USD/KHR",
+    "price": 4073.297694
+   }
+  ],
+  "indices": [
+   {
+    "label": "S&P 500",
+    "price": 7046.56982421875,
+    "change": -2.91
+   },
+   {
+    "label": "Nasdaq",
+    "price": 23334.33984375,
+    "change": -3.03
+   },
+   {
+    "label": "Hang Seng",
+    "price": 22443.2890625,
+    "change": -0.49
+   },
+   {
+    "label": "Brent",
+    "price": 89.58999633789062,
+    "change": -0.12
+   }
+  ],
+  "podcasts": [
+   {
+    "show": "The Journal (WSJ)",
+    "title": "Congrats! You Have an Offer to Play College Football. Is It Fake?",
+    "url": "https://video-api.wsj.com/podcast/rss/wsj/the-journal",
+    "summary": "For high school athletes, getting an offer to play college sports is a big dream. It can also mean a big payday. But it turns out that not all of those offers are real. WSJ’s Harriet Ryan reports on how fake offers became so rampant in…",
+    "date": "2026-12-09"
+   },
+   {
+    "show": "Business Daily (BBC)",
+    "title": "Power players: Will AI lead to more hacks?",
+    "url": "http://www.bbc.co.uk/programmes/w3ct8gmd",
+    "summary": "After a year of major outages and cyberattacks, Rahul Tandon and Michelle Fleury speak to cyber-security expert Kevin Mandia about whether AI could make future attacks easier to launch. They discuss who bears the cost when systems fail,…",
+    "date": "2026-12-09"
+   }
+  ],
+  "headlines": [
+   {
+    "outlet": "Wall Street Journal",
+    "items": [
+     {
+      "title": "Nvidia Overhauls Overseas Business in Response to Alice Huang Scandal",
+      "url": "https://www.wsj.com/tech/nvidia-overhauls-overseas-business-in-response-to-alice-huang-scandal-304ac679?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "Law Firm Cahill Gordon to Merge With Hogan Lovells Cadwalader",
+      "url": "https://www.wsj.com/us-news/law/law-firm-cahill-gordon-to-merge-with-hogan-lovells-cadwalader-59dcbb9a?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "How Lego Trounced the Rest of the Toy Industry",
+      "url": "https://www.wsj.com/business/retail/how-lego-trounced-the-rest-of-the-toy-industry-14cdb1af?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "The Long and Messy Quest to Make an Electric Spoon That Tastes Like Salt",
+      "url": "https://www.wsj.com/business/the-long-and-messy-quest-to-make-a-spoon-that-mimics-the-taste-of-salt-7671614a?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "How Top Leaders Keep Corporate Strategy From Becoming Just a T-Shirt",
+      "url": "https://www.wsj.com/cmo-today/how-top-leaders-keep-corporate-strategy-from-becoming-just-a-t-shirt-6c6fbcce?mod=pls_whats_news_us_business_f"
+     }
+    ]
+   },
+   {
+    "outlet": "New York Times",
+    "items": [
+     {
+      "title": "James Cameron Looks Beyond ‘Avatar’ in Deal With Skydance",
+      "url": "https://www.nytimes.com/2026/12/10/business/media/james-cameron-skydance-david-ellison.html"
+     },
+     {
+      "title": "Top Executive of Utility Linked to the Eaton Fire Will Retire",
+      "url": "https://www.nytimes.com/2026/12/10/business/energy-environment/southern-california-ediso-ceo-eaton-fire.html"
+     },
+     {
+      "title": "State Unemployment Benefits Systems Are Hit in Cyberattack",
+      "url": "https://www.nytimes.com/2026/12/10/business/economy/ai-attack-unemployment-states.html"
+     },
+     {
+      "title": "Stocks Sink on Inflation Fears and Sign of A.I. Slowdown",
+      "url": "https://www.nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html"
+     },
+     {
+      "title": "Divided Fed Finalizes Looser Capital Rules for Banks",
+      "url": "https://www.nytimes.com/2026/12/10/business/banking-capital-rules-federal-reserve.html"
+     }
+    ]
+   },
+   {
+    "outlet": "CNBC",
+    "items": [
+     {
+      "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
+      "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html"
+     },
+     {
+      "title": "Nvidia’s China problem: A map through the indictments",
+      "url": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html"
+     },
+     {
+      "title": "Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'",
+      "url": "https://www.cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html"
+     },
+     {
+      "title": "Skydance strikes exclusive partnership with James Cameron’s Lightstorm",
+      "url": "https://www.cnbc.com/2026/12/10/skydance-james-cameron-lightstorm-deal.html"
+     },
+     {
+      "title": "Here's the inflation breakdown for November 2026 — in one chart",
+      "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html"
+     }
+    ]
+   },
+   {
+    "outlet": "CNA",
+    "items": [
+     {
+      "title": "Australia says cyberattacks threaten to deepen economic woes",
+      "url": "https://www.channelnewsasia.com/business/australia-says-cyberattacks-threaten-deepen-economic-woes-6708931"
+     },
+     {
+      "title": "Czech interior ministry faces cyberattack, takes websites offline",
+      "url": "https://www.channelnewsasia.com/business/czech-interior-ministry-faces-cyberattack-takes-websites-offline-6708871"
+     },
+     {
+      "title": "Microsoft issues emergency fix for critical flaw under active attack",
+      "url": "https://www.channelnewsasia.com/business/microsoft-issues-emergency-fix-critical-flaw-under-active-attack-6708801"
+     },
+     {
+      "title": "Senator Blumenthal questions Hertz's use of AI scanners to inspect rental cars",
+      "url": "https://www.channelnewsasia.com/business/senator-blumenthal-questions-hertzs-use-ai-scanners-inspect-rental-cars-6708696"
+     },
+     {
+      "title": "Exclusive-US Air Force restricts software delivery platform after Chinese code discovery, sources say",
+      "url": "https://www.channelnewsasia.com/business/exclusive-us-air-force-restricts-software-delivery-platform-after-chinese-code-discovery-sources-say-6708601"
+     }
+    ]
+   }
+  ]
+ },
+ "health": {
+  "ok": 76,
+  "failed": {}
+ },
+ "stats": {
+  "candidates": 235,
+  "sources_ok": 76
+ }
+}
