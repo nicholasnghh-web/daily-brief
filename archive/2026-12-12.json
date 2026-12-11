@@ -1,0 +1,669 @@
+{
+ "mode": "gemini",
+ "cover": {
+  "headline": "Anthropic raises automated research risk to uncertain after Model 7 crosses warning threshold",
+  "dek": "Internal progress has triggered company warnings as models build production-ready improvements on their own.",
+  "url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
+  "source": "The Decoder",
+  "section": "ai"
+ },
+ "take": "Markets are steadying after a rough week driven by tech and inflation anxiety, but the real story is the relentless acceleration in AI capability and infrastructure load. Keep an eye on how model autonomy scaling hits hardware requirements, and take advantage of the quiet weekend to prep your sprint goals across the board.",
+ "telegram": [
+  {
+   "text": "Anthropic raises automated AI research risk to uncertain after internal Model 7 crosses company warning thresholds.",
+   "url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/"
+  },
+  {
+   "text": "OpenAI launches GPT-6.3 Astra featuring direct audio-video processing and a day-long persistent mode.",
+   "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/"
+  },
+  {
+   "text": "Google rolls out Gemini Transcribe models with a 2.2% word error rate and support for up to 93 languages.",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcWNwWUxlRmc1SlJnOXhmX3hQT3FnZW9vdU1CMjItOHN6bUtLelRrMWpyb1lUMkxybXVuSTREWDhfMU9ZMV9wVkEySHNVTWJLOHUtSFd6TTgzbzlhUkJrWk5sd2kxVTlPLUxVd3BqRzh1WEI1Sy1hUkhmMldoeFJmVQ?oc=5"
+  },
+  {
+   "text": "NIO shares rally past 5% after its charging and battery swap network officially hits 10,000 stations in China.",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbVg2YWhDY1RCbjhvc1JfYlFxR19KU2JQSGlQY1ZSNXJaMVI4enhaNFJ5a0h2YVJvX2p1U1BFdHFpNHFHWGpoNm5yc3hfRHZTMHBYMTlZU3MtV2VYQkxOelJ1bUZhYldFWW5zci1lcDNsMXZzN3gzM0Jha0lxbklkc2JaWXpVVGtWeGc?oc=5"
+  },
+  {
+   "text": "Singapore government announces working parents will receive up to 12 days of annual childcare leave fully covered by the state from 2028.",
+   "url": "https://www.channelnewsasia.com/singapore/indranee-rajah-childcare-leave-working-parents-6709996"
+  },
+  {
+   "text": "Cambodia foreign trade rises 20.3 percent to $69.54 billion in the first eleven months of the year.",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdzU3MjJaUmlfdmlFSWN4TTlVLU9jNDZadXlNMURFaFM4ZWRXS0NiaEMxUkdxaU15cDVaR3VoT1IzTWVYVGlPRkVNR3lFQmJlYk5VLVlVMHpGaDRSanpMMkVTTldUTGJVZGIyaDRYTDdzUmpXRG1ydmd6YVFDd212NVN3dUlzNFlZUlhiOHU0QmtzNDlWUWxfYm90VGZ3X3VqX1NBdmhDUVJhSTUxSmNB?oc=5"
+  }
+ ],
+ "singapore": [
+  {
+   "text": "Working parents to receive up to 12 days of annual childcare leave fully covered by the state from 2028.",
+   "url": "https://www.channelnewsasia.com/singapore/indranee-rajah-childcare-leave-working-parents-6709996"
+  },
+  {
+   "text": "Temasek and Universal Music Group launch an $800 million venture to invest in Chinese music catalogues.",
+   "url": "https://www.channelnewsasia.com/business/temasek-universal-music-group-launch-china-venture-6709861"
+  },
+  {
+   "text": "Victim loses $410000 after being tricked into giving up PR status and withdrawing CPF savings.",
+   "url": "https://www.channelnewsasia.com/singapore/cpf-savings-scam-410000-tricked-pr-status-spf-6710171"
+  },
+  {
+   "text": "Three new MRT stations on the Thomson-East Coast Line will open for passenger service on December 26.",
+   "url": "https://www.channelnewsasia.com/singapore/bedok-south-sungei-xilin-mrt-stations-construction-6705691"
+  }
+ ],
+ "canucks": "Another game, another reminder that watching the Canucks right now requires an iron stomach and industrial-strength patience.",
+ "markets_line": "S&P 500 7066 (+0.28%), Nasdaq 23587 (+1.09%), Hang Seng 22424 (-0.08%), Brent $82.74 (-8.25%), BTC $46581, ETH $1439, USD/SGD 1.29.",
+ "sections": [
+  {
+   "id": "ev",
+   "title": "Charge+ & EV",
+   "kicker": "Charging",
+   "intro": "EV infrastructure, charging milestones, and regional green supply chains.",
+   "stories": [
+    {
+     "id": "146a0d3b57",
+     "headline": "NIO climbs over 5% after celebrating 10,000 charging and battery swap locations",
+     "summary": "NIO shares rallied on the milestone of hitting 10,000 combined charging and battery swap stations in China. The company continues to lean heavily into its network scale to drive investor confidence.",
+     "why": "A massive validation of the battery-swap ecosystem model that competes directly with traditional fast-charging rollouts in our target markets.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbVg2YWhDY1RCbjhvc1JfYlFxR19KU2JQSGlQY1ZSNXJaMVI4enhaNFJ5a0h2YVJvX2p1U1BFdHFpNHFHWGpoNm5yc3hfRHZTMHBYMTlZU3MtV2VYQkxOelJ1bUZhYldFWW5zci1lcDNsMXZzN3gzM0Jha0lxbklkc2JaWXpVVGtWeGc?oc=5",
+     "source": "Traders Union",
+     "published": "2026-12-11T14:57:44+00:00"
+    },
+    {
+     "id": "4c1e95719a",
+     "headline": "CATL and Changan sign deal in another million-vehicle battery swap partnership",
+     "summary": "The partnership focuses on models like the Changan Nevo Q05 to develop dedicated swap lineups and unify swap interface standards based on CATL's Choco swap system.",
+     "why": "Standardization of swap tech by tier-one players like CATL shapes the hardware baseline our network planning has to account for.",
+     "deep_dive": "",
+     "url": "https://cnevpost.com/2026/12/11/catl-changan-deal-million-vehicle-battery-swap/",
+     "source": "CnEVPost",
+     "published": "2026-12-11T13:13:37+00:00"
+    },
+    {
+     "id": "b7da71a5ad",
+     "headline": "Charge+ Malaysia gives new EV users 50% extra charging credit",
+     "summary": "Charge+ Malaysia rolled out a promotional campaign offering new users a 50 percent boost on their charging credits to drive early adoption.",
+     "why": "Good playbook example on acquisition incentives across our operating footprint.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYjB4SkstaUFtMnFGekpQdmpldDFQOG50Ujd2dkZ6QWpsVmtyZTFPN1dJTlNPcDVKem1acWdXLVZscU9Ba1ktZzZGUHo2SzIyVno1RDNLaWc5TXNDbk1GWHVUdllQN2lmWldtdzAwY210TldOcWVtektpT1liN3B6Y25NS0xpMVh1ci1jajdFVVJQT0xjcjlURA?oc=5",
+     "source": "SoyaCincau",
+     "published": "2026-12-11T15:11:26+00:00"
+    },
+    {
+     "id": "83908c196c",
+     "headline": "Cambodia and Indonesia build vocational training capacity for emerging green industries",
+     "summary": "Both nations are establishing targeted training frameworks to support the skilled labour demands of green tech and EV infrastructure buildouts.",
+     "why": "Directly impacts the talent pool available for technical deployments on the ground in Phnom Penh.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOejBhVU9ScHluYUdPTUJDMDRDTjZtd3RhM1BLSFZHRmJNT2tnOHVhQm9adUJOYUFWUlNEM1h1UkZBZHZUWlQzdHhHMjNoTnZaVDF0aDNmMldKd1I3alZXRUlVbGZINjJndHRmdDRmWE1NUWtnUGxOb29BTG5FbkpMaU5mRFB2WFFrWk9sSGdpMkFpQ01SNi1OZ0xPWWxyQ0hlVnBSMWdnTVE2QQ?oc=5",
+     "source": "International Labour Organization",
+     "published": "2026-12-11T11:07:34+00:00"
+    }
+   ]
+  },
+  {
+   "id": "diamonds",
+   "title": "Lab-Grown Diamonds",
+   "kicker": "Diamonds",
+   "intro": "Lab-grown diamond trade flows, wholesale shifts, and retail demand.",
+   "stories": [
+    {
+     "id": "05c528ad18",
+     "headline": "India’s lab-grown diamond jewellery exports reach $1.64bn",
+     "summary": "Export figures highlight continued expansion for Indian LGD producers and jewellery manufacturers as global acceptance scales. Production hubs continue to capture market share from mined alternatives.",
+     "why": "Keeps wholesale production costs and global supply pricing dynamic.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbzhnQWFObXBBanZIa00xQUpTeTN1T0wxeVhKNnZzYXloalJTa1k1MHc4anhVT3IyTG5URWRBOWZwd2dza3E5dk8td3hwMXhTNDlmQ3VqRFBBTHJNWFRmaE1BbjJQaHNQRk5QNEVGdkoxY1pEajVVTkNycEJTRkNzZWpULTZBaUdXeU1uMFU4SHhwNWp5dG50TVdaOFVoT2FkdEY3eElUTm1uVUZsa3h6ZDV3S1lGTW5G?oc=5",
+     "source": "Multibagg AI",
+     "published": "2026-12-11T09:29:17+00:00"
+    },
+    {
+     "id": "39eb0f2e72",
+     "headline": "Global lab-grown diamond trade fell 41% despite output surge",
+     "summary": "Trade data points to a contraction in aggregate trade value despite rising physical output volumes across major manufacturing centers.",
+     "why": "Reflects the ongoing deflation in rough and polished LGD prices that directly affects wholesale and retail margins.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOajQ4cFV2ODdLMTNsRXhQbDcwcHVYekhSRGRnWUxFTHBzR2pzWlhnd1FKaEZNbThEN0RpQlBuVnpoRjRPYlVXcW5ET0dfLVc4b3VORnQ2TnRQeFY1bUhwdGo4SnB0dW4tNTQwTUlxUFBxNl9pbENycW1mamVFTzRQSU9FeUo0TUc2dXRCdFVCTHAzVk1NSmJmQVBCYXJFQ2JxWDJjREIzMjMzanI3T2FJUWxIZGlhV2RxbVZVLQ?oc=5",
+     "source": "Multibagg AI",
+     "published": "2026-12-11T09:16:23+00:00"
+    },
+    {
+     "id": "6a10018d5d",
+     "headline": "LGD brand Caraxy opens new boutique in Shanghai",
+     "summary": "Caraxy has expanded its retail footprint with a new flagship desert-oasis-themed boutique in Shanghai.",
+     "why": "Shows how pure-play LGD brands are securing high-end retail real estate in tier-one Asian consumer markets.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxON01FYXJuOFVGWkhSTE1IU1ZUeC1XYUptT2hoSjVxQ2Y1T2tNOHAzZTFrYmZBelNHLWM0V0xDUzVISFhkbERKZjluN1A4dF83a3lEMnlUVW5ablB1YVdIaFMySm91MUtxaDdkOVBGRmYzX2lUaHdINHZsMUJHV1ZZMlV4RkJ5bXBsSjU3WVhUUVVBd29oaGw1OVhBSnJUUWVRSV9senBmME1uM3dwZ3dZQkU4S1cweG5KeFE?oc=5",
+     "source": "PR Newswire",
+     "published": "2026-12-11T10:47:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "title": "Cambodia & Singapore Business",
+   "kicker": "Markets & Policy",
+   "intro": "Cambodia market entry, Singapore tech policies, and regional economics.",
+   "stories": [
+    {
+     "id": "37bf009c06",
+     "headline": "Cambodia’s foreign trade rises 20.3% to $69.54 billion in first 11 months",
+     "summary": "Total international trade climbed past $69 billion through November, cushioned by robust export performance despite moderated domestic growth forecasts.",
+     "why": "Broader macroeconomic tailwinds support general commercial expansion and foreign investment appetite in the country.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdzU3MjJaUmlfdmlFSWN4TTlVLU9jNDZadXlNMURFaFM4ZWRXS0NiaEMxUkdxaU15cDVaR3VoT1IzTWVYVGlPRkVNR3lFQmJlYk5VLVlVMHpGaDRSanpMMkVTTldUTGJVZGIyaDRYTDdzUmpXRG1ydmd6YVFDd212NVN3dUlzNFlZUlhiOHU0QmtzNDlWUWxfYm90VGZ3X3VqX1NBdmhDUVJhSTUxSmNB?oc=5",
+     "source": "Khmer Times",
+     "published": "2026-12-10T23:05:43+00:00"
+    },
+    {
+     "id": "2aa246d510",
+     "headline": "Cambodia and Singapore discuss deeper digital and technology cooperation",
+     "summary": "Officials met to advance bilateral frameworks focusing on digital economy integration, tech talent sharing, and regulatory alignment.",
+     "why": "Cross-border tech initiatives streamline operations for firms bridging Singaporean capital and Cambodian execution.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTnc3cDJtaWZ6YXRudk1sRTJBaWEtejZKOXk3ZVNCanJPc0UxbV96ekQ4R0VsTE5ONUNZaEJKTENQUzluaERidDZPcFdKMzlUWVY2NkRJNC00cTlyQnVwMFcwTnpDQ0hYUWp4U0xpTXdwLU5GMTZDS1o0YUNqUDZ5cVZDV3MwbXZIWEdIMEpVby1pM3RuVFpKdHF2NS1DclVYbUswR3J0QTZVLXZL?oc=5",
+     "source": "Khmer Times",
+     "published": "2026-12-11T04:27:22+00:00"
+    },
+    {
+     "id": "4e9b7e7cad",
+     "headline": "LOLC Cambodia Q3 profit halves YoY to $6.6M as NPL ratio rises to 17%+",
+     "summary": "LOLC Cambodia reported a sharp profit contraction as non-performing loans climbed past 17 percent amid broader credit tightness.",
+     "why": "A useful barometer of domestic liquidity and credit stress among local borrowers and SMEs.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd2dxOTVMandvZDQxMloycF90Uk4yc3BTRzk5NlNwT18wRFlkdTdfQzB6Ul90ZnVUM3hLQjNFdVh2SkdYc24wc2xEbkVOSHBYRnBNbEQxU2c1UUticGZ2WjlfMkM3RWUwREkzNnZVQm91TGdSYVhjYXVZRmtkYXUtQm12eU5acFlGSks2YVFXVllScjFkRHhWMFpTSF9objNnTkRkWmQ5bUM5ZWRkQ202TlZXZnZYdDQ?oc=5",
+     "source": "Cambodia Investment Review",
+     "published": "2026-12-11T12:05:16+00:00"
+    },
+    {
+     "id": "99ced29d43",
+     "headline": "Micron says AI boom is here to stay as it ramps up Singapore investment",
+     "summary": "Micron is accelerating its capital expenditure and footprint in Singapore, citing enduring structural demand from the artificial intelligence sector.",
+     "why": "Reinforces Singapore's position as a critical high-tech manufacturing and semiconductor node.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVEhMS0dkZHBfekllWkEtVHFFd0V0QjJ4Ukl3bU1GUGQ0SnZIX0hVdGVWaXUzOElmR05pMDc5VHo1bFFYQnVTSjdRZlQxZXROVHpOck5HRkpCYVdESFA0SF91WEI4TTlpZk9NYndzZzlxQUxmNWc0TmJGUXJaN3p6Rkh3U1lQQ29DOUdYTHRGVUpjSHBfcTZZdDNLTXVQMm41cGdIemJuWmxfQndSTWRJc3BR?oc=5",
+     "source": "Singapore Economic Development Board (EDB)",
+     "published": "2026-12-11T10:57:18+00:00"
+    }
+   ]
+  },
+  {
+   "id": "food",
+   "title": "Food & F&B",
+   "kicker": "Food",
+   "intro": "F&B trends, supply chains, and hospitality sector shifts.",
+   "stories": [
+    {
+     "id": "38b4857f34",
+     "headline": "Oshi expands to Brazil with new factory for whole-cut plant-based salmon",
+     "summary": "Vegan seafood startup Oshi is opening a new production facility in Brazil ahead of a local market rollout and a planned crowdfunding round.",
+     "why": "Alternative protein supply chains continue to scale internationally.",
+     "deep_dive": "",
+     "url": "https://www.greenqueen.com.hk/oshi-vegan-salmon-plant-based-seafood-fish-brazil-factory-whole-foods-funding/",
+     "source": "Green Queen",
+     "published": "2026-12-11T12:00:00+00:00"
+    },
+    {
+     "id": "878560bbf1",
+     "headline": "Vivici gets green light to sell precision-fermented whey protein in Canada",
+     "summary": "Dutch food tech startup Vivici has secured regulatory clearance from Health Canada for its animal-free dairy protein.",
+     "why": "Precision fermentation is clearing regulatory hurdles faster in Western markets, pointing to future ingredient supply shifts.",
+     "deep_dive": "",
+     "url": "https://www.greenqueen.com.hk/vivici-precision-fermentation-whey-beta-lactoglobulin-protein-health-canada/",
+     "source": "Green Queen",
+     "published": "2026-12-11T06:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI",
+   "kicker": "Artificial Intelligence",
+   "intro": "Frontier models, agent architectures, and compute resource economics.",
+   "stories": [
+    {
+     "id": "ae1ce54e0a",
+     "headline": "Anthropic raises automated AI research risk to uncertain after internal Model 7 crosses warning threshold",
+     "summary": "Anthropic notes that observed progress from internal Model 7 confirms AI research has crossed safety warning thresholds, with models building production-ready improvements independently.",
+     "why": "Crucial signal on the velocity of recursive self-improvement in frontier models that we leverage for our own internal systems.",
+     "deep_dive": "Anthropic's internal Model 7 has crossed predefined risk thresholds by executing production-ready code improvements autonomously. With defensive capabilities trailing aggressive use-cases, the company is re-evaluating pretraining protocols as autonomous research loops accelerate toward generalized capability.",
+     "url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
+     "source": "The Decoder",
+     "published": "2026-12-11T12:29:30+00:00"
+    },
+    {
+     "id": "4af8e700ab",
+     "headline": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
+     "summary": "OpenAI released GPT-6.3 Astra featuring native audio and video processing without intermediate transcripts alongside a persistent mode capable of running tasks for over a day.",
+     "why": "Direct audio-video pipelines dramatically lower latency for building real-time multimodal automation workflows.",
+     "deep_dive": "Astra processes raw audio and video tokens natively, bypassing traditional text transcription steps to slash latency. The new persistent execution architecture allows multi-hour unattended task execution, changing how background agents can be deployed for complex workflows.",
+     "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
+     "source": "The Decoder",
+     "published": "2026-12-11T20:45:53+00:00"
+    },
+    {
+     "id": "87bf684a20",
+     "headline": "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029",
+     "summary": "Economic modeling by Anthropic researchers and Stanford faculty suggests AI progress could surpass human experts before the end of the decade without targeted interventions.",
+     "why": "Highlights the compressing timeline for enterprise technology planning.",
+     "deep_dive": "",
+     "url": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
+     "source": "The Decoder",
+     "published": "2026-12-11T19:28:21+00:00"
+    },
+    {
+     "id": "7eed598d7c",
+     "headline": "OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load",
+     "summary": "Data reveals a wide consumption gap where typical requests use 0.33 watt-hours while the heaviest 10 percent of users push the average to 2.9 watt-hours.",
+     "why": "Gives direct visibility into the power and infrastructure bottlenecks facing high-intensity enterprise AI workloads.",
+     "deep_dive": "",
+     "url": "https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/",
+     "source": "The Decoder",
+     "published": "2026-12-11T16:19:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "singapore",
+   "title": "Singapore",
+   "kicker": "🇸🇬 CNA",
+   "intro": "Policy updates, urban infrastructure, and regulatory news.",
+   "stories": [
+    {
+     "id": "a6ad85eadf",
+     "headline": "Up to 12 days' annual childcare leave for working parents from 2028, government to cover full cost",
+     "summary": "The government announced an expansion of childcare leave provisions starting in 2028, with the state bearing the full financial cost starting earlier in 2027.",
+     "why": "Directly impacts HR and payroll planning for Singapore operations.",
+     "deep_dive": "",
+     "url": "https://www.channelnewsasia.com/singapore/indranee-rajah-childcare-leave-working-parents-6709996",
+     "source": "CNA Singapore",
+     "published": "2026-12-11T09:52:00+00:00"
+    },
+    {
+     "id": "78a46a9b1c",
+     "headline": "Temasek and Universal Music Group launch US$800 million venture to invest in Chinese music catalogues",
+     "summary": "Temasek is backing an $800 million venture focused on acquiring and monetizing Chinese music royalties to diversify its investment portfolio.",
+     "why": "Signals state-backed appetite for alternative asset classes in the region.",
+     "deep_dive": "",
+     "url": "https://www.channelnewsasia.com/business/temasek-universal-music-group-launch-china-venture-6709861",
+     "source": "CNA Singapore",
+     "published": "2026-12-11T06:49:00+00:00"
+    },
+    {
+     "id": "3673dfde53",
+     "headline": "Victim loses S$410,000 after being tricked into giving up PR status, withdrawing CPF savings",
+     "summary": "A scam victim lost a substantial sum, including around $150,000 from CPF savings, after elaborate impersonation fraud.",
+     "why": "Highlighting persistent cyber and social engineering risks targeting residents.",
+     "deep_dive": "",
+     "url": "https://www.channelnewsasia.com/singapore/cpf-savings-scam-410000-tricked-pr-status-spf-6710171",
+     "source": "CNA Singapore",
+     "published": "2026-12-11T10:19:41+00:00"
+    },
+    {
+     "id": "b070e2f307",
+     "headline": "Diverting canals and protecting a sewage pipe: How three new MRT stations in the east were built",
+     "summary": "Bedok South, Sungei Bedok and Xilin MRT stations are set to open for passenger service on December 26 following construction delays.",
+     "why": "Improves transit connectivity in the eastern sector.",
+     "deep_dive": "",
+     "url": "https://www.channelnewsasia.com/singapore/bedok-south-sungei-xilin-mrt-stations-construction-6705691",
+     "source": "CNA Singapore",
+     "published": "2026-12-11T04:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "title": "Business & Markets",
+   "kicker": "Money",
+   "intro": "Global equities, monetary policy, and commodity movements.",
+   "stories": [
+    {
+     "id": "d2de4c9e7f",
+     "headline": "U.S. Stocks Mixed as Major Indexes Slide for the Week",
+     "summary": "Wall Street finished mixed on Friday, failing to recover from deep weekly losses as plunging oil prices offset some anxieties over tech sector valuations and AI capital expenditure.",
+     "why": "Important macro backdrop for US equity exposure and investor sentiment.",
+     "deep_dive": "",
+     "url": "https://www.wsj.com/finance/stocks/u-s-stocks-mixed-as-major-indexes-slide-for-the-week-430c7b4f?mod=rss_markets_main",
+     "source": "WSJ Markets",
+     "published": "2026-12-11T21:31:00+00:00"
+    },
+    {
+     "id": "061be1e0a8",
+     "headline": "Asian Stocks Mixed as Wall Street Launches 23-Hour Trading",
+     "summary": "Regional Asian markets traded mixed following volatile US sessions as investors weighed central bank rate trajectories and tech sector adjustments.",
+     "why": "Sets the regional liquidity tone across Asian exchanges.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRU9BUzJTc1pjbW5BT0NLRDU5V0otOEMtS2VoR2lPTVJkMEdfUXQ3RmVydlowSnZDc05qZF9DbVRBbVZJN0wweEFGZ0VYajU2SjFRdU9hNHB2bXM0N1F3dWZfdXh6cEY5NGJfS2dNVVhjUDQ3MGVnSnBCTTJtSENOdzA3RWFXTmRlbjFQd2NXaTA2WDJsVnVRNVFOMDNHdmhnMGhsRg?oc=5",
+     "source": "WSJ",
+     "published": "2026-12-11T21:11:13+00:00"
+    },
+    {
+     "id": "b4675982c6",
+     "headline": "Bitcoin Below $47,000 as Fed Rate Hike Sends Risk Assets Tumbling",
+     "summary": "Cryptocurrency markets retreated alongside broader risk assets following Federal Reserve rate policy adjustments.",
+     "why": "Directly tracks our crypto holdings performance.",
+     "deep_dive": "",
+     "url": "https://www.wsj.com/finance/currencies/bitcoin-below-47-000-as-fed-rate-hike-sends-risk-assets-tumbling-282c01e9?mod=rss_markets_main",
+     "source": "WSJ Markets",
+     "published": "2026-12-11T08:16:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "sports",
+   "title": "Sport",
+   "kicker": "Sport",
+   "intro": "Match results and league updates across football, hockey, and motorsport.",
+   "stories": [
+    {
+     "id": "6424f61507",
+     "headline": "Predators beat Vancouver 5-1 for NHL-worst Canucks' 9th straight loss",
+     "summary": "The Vancouver Canucks suffered their ninth consecutive defeat in a tough 5-1 loss against the Nashville Predators.",
+     "why": "Another painful chapter for the Canucks faithful.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPb3lZZldRdUFZamVXS1V2LVVkUVZNd0ltUDJHbGNZVEV0Z3cyVXBXcXRJaEdSdnQxaWFlXzFibmJEUWplUkhZUGUxRWVJcGhOR0JnZ3dlNVM1MnNyWXI2ZzIyUEs3bktJSXZockNKcmtOZU1JS3FOWmN0NUE1TDA1bU1KREROYUVDNHdoRWhOS3B2cjhSWHVGWTNMY1RibTBmU0VoeGI1U29xdHl4bW91eVF6VTBVcTBPYlhTUlNBeHppSHUxY2hsTkFDVm1SR2FYci1lSUd1dVpZX0N4aktvazNrTE5LY3NjdTRyNkd4QXJKdURLSmI5Uy1IUQ?oc=5",
+     "source": "Oskaloosa Herald",
+     "published": "2026-12-11T04:50:42+00:00"
+    },
+    {
+     "id": "7845606fc2",
+     "headline": "Liverpool only Premier League side in Champions League top eight after winless matchday",
+     "summary": "Premier League clubs struggled across the Champions League matchday, leaving Liverpool as the sole English side in the top eight positions.",
+     "why": "Keeps tabs on the European football hierarchy.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE90dC04NWtlRm9ac0Q5VVpuV3l0MFNYemk4NDM1QlllYUNib2YxOXdZYnUzWFd3c3hWNzRFdV80QW5OMWIweGpFYmhQZTRuRHM?oc=5",
+     "source": "懂球帝",
+     "published": "2026-12-11T11:05:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fitness",
+   "title": "Run & Train",
+   "kicker": "Fitness",
+   "intro": "Footwear releases, running gear innovation, and endurance training.",
+   "stories": [
+    {
+     "id": "33c2f1be3e",
+     "headline": "10 Most Anticipated Running Shoes & 5 Biggest Trends in 2027",
+     "summary": "Industry roundups highlight upcoming shoe tech and market trajectories for performance running gear heading into 2027, with continued emphasis on high-stack cushioning and advanced foams.",
+     "why": "Keeps us ahead of what is dropping in the running gear space.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0zOWhRZXN4OXI0VGMxMkdZZkdrR25acEZNQ1VoN0UyLTZQUFN1MUhZVUVfVTdieV9CY0c4MTJGcndBeXFBYm9uQzdYWkNrZ2ppN3FDQS1PbHR1VXpPX2h1bzJld2dxTmxDYS1raXhrLS16cTg?oc=5",
+     "source": "Marathon Handbook",
+     "published": "2026-12-11T14:40:38+00:00"
+    },
+    {
+     "id": "f352157250",
+     "headline": "XTEP Athletes Claim 17 Podium Finishes in 160X 8 Series",
+     "summary": "XTEP's elite racing line continues to rack up podium placements across competitive endurance events, validating its carbon-plated footwear performance.",
+     "why": "Solid proof points for Chinese running shoe performance tech.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSTJmVVM1TDUyRDBRZ3NRSk9tREhyLUo3R3JNcWMxal83ajU2emtqdmVvNTJrMlV4WmNxMUYzUDVKQVR0eEk0N3ZISzRaeS12VEhRUHVJTkhyNlhSZm5rdXFFTjdLR1dwOHRhWEdQNmU2dE05NERJRTA2bURrNGVfWUxOaWZhbUxJZkVTMUpMS0tuZmpQOWdjaUxNRkZzV0wxYlVTWjhpcE56MzZDUVJEVA?oc=5",
+     "source": "PR Newswire",
+     "published": "2026-12-10T11:06:00+00:00"
+    },
+    {
+     "id": "0b5d9bba4a",
+     "headline": "Saucony Previews Endorphin Zenith Marathon Racing Shoe Ahead of $400 Launch",
+     "summary": "Saucony has unveiled its upcoming top-tier marathon racer targeted at the ultra-premium super-shoe category.",
+     "why": "Benchmark pricing and tech specs for the high-end marathon market.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVmNOVXlYdVlXR3dia0o0cUFqd3k2ZHc4RnVOWnZLVnI1RklfYnRndnZqUHZDQzBldTdUTVBCS1pGNmZWSDlGVUFjZ0lWYkZHdkFEN1Q1NkhBVVFyT3UzS29KMzVhWENNQVV6ZWIya0FzMG9adXBraE1HcHVSWjBNRXZPNlU3Mk5OQ1lRVHQyLUZZUQ?oc=5",
+     "source": "Wisevoter",
+     "published": "2026-12-11T10:31:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "offduty",
+   "title": "Off Duty",
+   "kicker": "Films, Games & Travel",
+   "intro": "Marvel, sci-fi cinema releases, and pop culture updates.",
+   "stories": [
+    {
+     "id": "d00e013c44",
+     "headline": "Kevin Feige Says Marvel Studios Was Built to Rewrite the Plan, and ‘Avengers: Doomsday’ Is the Proof",
+     "summary": "Marvel leadership has opened up about the strategic pivots behind the upcoming 'Avengers: Doomsday' slate and how the overarching narrative structure is evolving.",
+     "why": "Essential context for Marvel and sci-fi fans tracking the MCU trajectory.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUR29iYTVTNXZaam5WaTR2YWJ1MjlkYmtaWS1IVzFEZnNTS3Q0OWt2UGg2Q09vTkY1OG1sb0VJWnJXQU9fQWU0VEdqamdWV3JpV3NLb3BVdTdRQzFrUVoyWDdZTWhIN3M?oc=5",
+     "source": "IMDb",
+     "published": "2026-12-11T09:01:43+00:00"
+    },
+    {
+     "id": "1966a2d428",
+     "headline": "Get a closer look at new 'Avengers: Doomsday' merchandise from Marvel and Disney",
+     "summary": "Disney and Marvel have rolled out initial merchandise lines and collectibles ahead of the theatrical rollout.",
+     "why": "Franchise updates for the MCU calendar.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVDBZTUNTcE42anZiRWpYUFBqZHlaWTZkN1BzT0xSb240S2RCV0JXX3BBVW1JNEFrSjM3ajZORHlfTkxjYTFpbXpObUZTNUhRUDBHeEVVTWVZandyeURRX3QzNzJtZGlXZGNhc2ZyRVZ3RFI0aXpNOTJmOTNmRndxNEFpd3ZNYnRrcGhTbzZOcnFzbTkyTXhCeU9SOXPSAaIBQVVfeXFMTTUteTRac3ZRVDFxSE5vLVRmYmNtMXMzdEtmQlFjZHppQ0tURDBOMDFFTjFNbjlTLVZtM3c0Qjd5SnhkSF9INmZJQU1BU1luZndqeFBtaXVLMnlyUElzMXNJdzFVMjJNVzdIaTJlR1dzMC1hUV84WE5KOXZaQ09TT1pNbkt1VnUwNzlVTExJSEhVdUtYaV9EbXV2b0tmeElTVHJR?oc=5",
+     "source": "ABC11 News",
+     "published": "2026-12-11T19:21:36+00:00"
+    },
+    {
+     "id": "dca1de30f4",
+     "headline": "Timothée Chalamet's Post-Dune Sci-Fi Movie With Selena Gomez Unveils New Trailer",
+     "summary": "A new trailer has dropped for the upcoming high-profile sci-fi project starring Timothée Chalamet and Selena Gomez.",
+     "why": "Good sci-fi watchlist material for downtime.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBlZjdtUWdlUUNTOHdBR3hacExtdUhDN1FtQUU0b0xRdDd2QlVtX0JXVDQ3S3RmenloZzkxUWNnUENHTkkyQUlOMDZCX0VPbXM?oc=5",
+     "source": "Comic Book Resources",
+     "published": "2026-12-10T01:58:28+00:00"
+    }
+   ]
+  }
+ ],
+ "editor_model": "gemini-2.5-flash",
+ "date": "2026-12-12",
+ "date_label": "Saturday 12 December 2026",
+ "edition_name": "The Morning Edition",
+ "tagline": "Nick's daily read: EV, diamonds, business, food, AI, sport",
+ "goatcounter": "",
+ "generated_label": "12 Dec 05:11 +07",
+ "data": {
+  "sports": [],
+  "weather": [
+   {
+    "name": "Phnom Penh",
+    "hi": 34,
+    "lo": 26,
+    "rain": 35,
+    "label": "Drizzle",
+    "icon": "🌦️"
+   },
+   {
+    "name": "Singapore",
+    "hi": 33,
+    "lo": 24,
+    "rain": 98,
+    "label": "Showers",
+    "icon": "🌧️"
+   },
+   {
+    "name": "Vancouver",
+    "hi": 6,
+    "lo": 2,
+    "rain": 6,
+    "label": "Cloudy",
+    "icon": "☁️"
+   }
+  ],
+  "crypto": [
+   {
+    "label": "BTC",
+    "price": 46581,
+    "change": -1.65
+   },
+   {
+    "label": "ETH",
+    "price": 1439.59,
+    "change": -1.49
+   }
+  ],
+  "fx": [
+   {
+    "label": "USD/SGD",
+    "price": 1.294547
+   },
+   {
+    "label": "SGD/USD",
+    "price": 0.7724709879208712
+   },
+   {
+    "label": "USD/KHR",
+    "price": 4103.230134
+   }
+  ],
+  "indices": [
+   {
+    "label": "S&P 500",
+    "price": 7066.169921875,
+    "change": 0.28
+   },
+   {
+    "label": "Nasdaq",
+    "price": 23587.9609375,
+    "change": 1.09
+   },
+   {
+    "label": "Hang Seng",
+    "price": 22424.4296875,
+    "change": -0.08
+   },
+   {
+    "label": "Brent",
+    "price": 82.73999786376953,
+    "change": -8.25
+   }
+  ],
+  "podcasts": [
+   {
+    "show": "The Journal (WSJ)",
+    "title": "Mamdani vs. Amazon",
+    "url": "https://video-api.wsj.com/podcast/rss/wsj/the-journal",
+    "summary": "The New York City Council and Mayor Zohran Mamdani are moving forward with a bill that stands to upend Amazon’s delivery business in the nation’s largest city. WSJ’s Isabella Simonetti explains how the mayor is creating a playbook for…",
+    "date": "2026-12-11"
+   },
+   {
+    "show": "Business Daily (BBC)",
+    "title": "Taking stock: US interest rates rise and what has Australia's social media ban meant for businesses?",
+    "url": "http://www.bbc.co.uk/programmes/w3ct8gbc",
+    "summary": "The US Federal Reserve hikes interest rates to over 4% despite Donald Trump's complaints, and as Australia's social media ban marks its one-year anniversary, we ask what it has meant for businesses and which other countries might…",
+    "date": "2026-12-11"
+   }
+  ],
+  "headlines": [
+   {
+    "outlet": "Wall Street Journal",
+    "items": [
+     {
+      "title": "What Mamdani’s Amazon Bill Means for America’s Largest Company—and Its Customers",
+      "url": "https://www.wsj.com/tech/new-york-city-delivery-protecton-act-explained-a23dc835?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "Can’t Buy a New Car? Fixing Your Old One Is Pushing You Into High-Interest Debt",
+      "url": "https://www.wsj.com/business/autos/cant-buy-a-new-car-fixing-your-old-one-is-pushing-you-into-high-interest-debt-8db6ae7b?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "Disney Seeks to Renew Jimmy Kimmel Deal, but Wants to Slash Costs",
+      "url": "https://www.wsj.com/business/media/disney-seeks-to-renew-jimmy-kimmel-deal-but-wants-to-slash-costs-d3931e9b?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "The Rigged Fights at the Center of the UFC Fixing Scandal",
+      "url": "https://www.wsj.com/sports/the-rigged-fights-at-the-center-of-the-ufc-fixing-scandal-6445f60f?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "Here’s One Place Where Data Centers Are Lowering Residents’ Electric Bills",
+      "url": "https://www.wsj.com/business/energy-oil/heres-one-place-where-data-centers-are-lowering-residents-electric-bills-8ea28754?mod=pls_whats_news_us_business_f"
+     }
+    ]
+   },
+   {
+    "outlet": "New York Times",
+    "items": [
+     {
+      "title": "Inside the Tumult at New York Public Radio",
+      "url": "https://www.nytimes.com/2026/12/11/business/media/new-york-public-radio-christy-tanner-lawsuit.html"
+     },
+     {
+      "title": "Maryland Declares Emergency Amid Cyberattack on Unemployment Systems",
+      "url": "https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html"
+     },
+     {
+      "title": "Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves",
+      "url": "https://www.nytimes.com/2026/12/11/world/canada/autos-trade-tariffs-stellantis.html"
+     },
+     {
+      "title": "Lawyers for Lisa Cook, Fed Governor Targeted by Trump, Raise Fears of an ‘Ambush’",
+      "url": "https://www.nytimes.com/2026/12/11/business/justice-department-lisa-cook-hearing.html"
+     },
+     {
+      "title": "Netflix Is Said to Pay More Than $3.5 Billion for U.S. World Cup Rights",
+      "url": "https://www.nytimes.com/2026/12/11/business/netflix-fifa-world-cup-media-rights.html"
+     }
+    ]
+   },
+   {
+    "outlet": "CNBC",
+    "items": [
+     {
+      "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+      "url": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html"
+     },
+     {
+      "title": "Principal outage: What to know as millions of customers can’t access 401(k)s",
+      "url": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html"
+     },
+     {
+      "title": "Daylight saving push jeopardizes government funding deal",
+      "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html"
+     },
+     {
+      "title": "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
+      "url": "https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html"
+     },
+     {
+      "title": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
+      "url": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html"
+     }
+    ]
+   },
+   {
+    "outlet": "CNA",
+    "items": [
+     {
+      "title": "In potential boon for AI firms, funding bill would give Trump control over US Copyright Office",
+      "url": "https://www.channelnewsasia.com/business/in-potential-boon-ai-firms-funding-bill-would-give-trump-control-over-us-copyright-office-6711391"
+     },
+     {
+      "title": "Deloitte says US employee payroll data affected by cybersecurity incident",
+      "url": "https://www.channelnewsasia.com/business/deloitte-says-us-employee-payroll-data-affected-cybersecurity-incident-6711341"
+     },
+     {
+      "title": "US to require export licenses for quantum-related tech amid encryption fears",
+      "url": "https://www.channelnewsasia.com/business/us-require-export-licenses-quantum-related-tech-amid-encryption-fears-6711296"
+     },
+     {
+      "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
+      "url": "https://www.channelnewsasia.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-anthropic-6711276"
+     },
+     {
+      "title": "Japan's Nissan to invest $1.4 billion in three US auto plants",
+      "url": "https://www.channelnewsasia.com/business/japans-nissan-invest-14-billion-in-three-us-auto-plants-6711251"
+     }
+    ]
+   }
+  ]
+ },
+ "health": {
+  "ok": 77,
+  "failed": {}
+ },
+ "stats": {
+  "candidates": 251,
+  "sources_ok": 77
+ }
+}
