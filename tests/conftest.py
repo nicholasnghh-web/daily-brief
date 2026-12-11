@@ -41,6 +41,7 @@ ROUTES = [
     ("searchteams", "sdb_team.json"),
     ("eventslast", "sdb_last.json"),
     ("eventsnext.php", "sdb_teamnext.json"),
+    ("category=10416", "cna_sg.xml"),
     ("wsj.com", "podcast.xml"),
     ("bbci.co.uk", "podcast.xml"),
 ]

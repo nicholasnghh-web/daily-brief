@@ -109,3 +109,13 @@ def test_telegram_send_error_hides_token():
 def test_telegram_send_needs_secrets():
     with pytest.raises(RuntimeError):
         telegram.send("hi")
+
+
+def test_telegram_singapore_block_sits_between_bullets_and_markets():
+    ed = edition(singapore=[{"text": "HDB resale prices up 2.1% <Q4>", "url": "https://cna.sg/hdb?a=1&b=2"},
+                            {"text": "no link, skipped", "url": ""}])
+    msg = telegram.build_message(ed, "https://u")
+    block = '🇸🇬 <b>Singapore (CNA)</b>\n• <a href="https://cna.sg/hdb?a=1&amp;b=2">HDB resale prices up 2.1% &lt;Q4&gt;</a>'
+    assert block in msg and "no link" not in msg
+    assert msg.index("BTC &lt;100k&gt;") < msg.index("Singapore (CNA)") < msg.index("Markets")
+    assert "Singapore (CNA)" not in telegram.build_message(edition(), "https://u")  # no section when feed is down

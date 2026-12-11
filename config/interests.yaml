@@ -121,6 +121,22 @@ sections:
       - {type: gnews, q: "AI startup funding round", weight: 1.0}
       - {type: gnews, q: "Anthropic OR OpenAI OR Google Gemini new model", weight: 1.2}
 
+  - id: singapore
+    title: "Singapore"
+    kicker: "🇸🇬 CNA"
+    max_age_hours: 24
+    max_candidates: 25
+    # URL paths to skip: opinion, features, lifestyle, sport.
+    skip_url: ["/commentary/", "/cna-insider/", "/lifestyle/", "/sport/", "/cna-lifestyle/", "/dining/",
+               "/entertainment/", "/women/", "/wellness/", "/brandstudio/"]
+    keywords:
+      high: ["government", "minister", "policy", "budget", "mas", "gdp", "inflation", "economy", "hdb", "housing",
+             "mrt", "lta", "data breach", "cyberattack", "malaysia", "indonesia", "asean", "china", "us"]
+      normal: ["jobs", "wages", "cpf", "coe", "fire", "accident", "police", "property", "bank", "tariff",
+               "parliament", "airport", "changi", "transport", "bus"]
+    sources:
+      - {type: rss, name: "CNA Singapore", url: "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=10416", weight: 1.5}
+
   - id: markets
     title: "Business & Markets"
     kicker: "Money"

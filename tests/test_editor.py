@@ -233,3 +233,26 @@ def test_gemini_everything_busy_falls_back_to_headlines(candidates, monkeypatch)
     ed = editor.edit(candidates, SECTIONS, {}, "Mon", h, gemini_post=post, sleep=lambda s: None)
     assert ed["mode"] == "fallback" and len(calls) == 7
     assert "503" in h.failed["editor"] and "GKEY" not in h.failed["editor"]
+
+
+SG_SECTIONS = SECTIONS + [{"id": "singapore", "title": "Singapore", "kicker": "CNA"}]
+
+
+def test_singapore_lines_use_feed_urls_only(candidates, now):
+    sg = Item(section="singapore", title="HDB resale prices up", url="https://www.channelnewsasia.com/singapore/hdb",
+              source="CNA Singapore", published=now, score=6)
+    candidates["singapore"] = [sg]
+    raw = {"singapore": [{"text": "• HDB resale prices up 2.1%, 23rd straight rise", "id": sg.id},
+                         {"text": "Made-up story", "id": "nope"},
+                         {"text": "EV story is not Singapore", "id": candidates["ev"][0].id}]}
+    out = editor.assemble(raw, candidates, SG_SECTIONS)["singapore"]
+    assert out == [{"text": "HDB resale prices up 2.1%, 23rd straight rise", "url": sg.url}]
+
+
+def test_singapore_fallback_and_missing_feed(candidates, now):
+    h = Health()
+    assert editor.edit(candidates, SG_SECTIONS, {}, "Mon", h)["singapore"] == []  # feed down: empty, no crash
+    candidates["singapore"] = [Item(section="singapore", title="MRT disruption", url="https://cna/sg/mrt",
+                                    source="CNA Singapore", published=now, score=3)]
+    ed = editor.edit(candidates, SG_SECTIONS, {}, "Mon", Health())
+    assert ed["singapore"] == [{"text": "MRT disruption", "url": "https://cna/sg/mrt"}]

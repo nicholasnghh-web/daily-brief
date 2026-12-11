@@ -77,7 +77,8 @@ def rank_section(items: list[Item], section: dict, now: datetime, blocklist: lis
     already_seen = already_seen or set()
     pool = []
     for it in items:
-        if it.url in already_seen or blocked(it, blocklist) or not fresh(it, section, now):
+        if (it.url in already_seen or blocked(it, blocklist) or not fresh(it, section, now)
+                or any(p in it.url for p in section.get("skip_url", []))):
             continue
         it.score = score_item(it, section, now)
         pool.append(it)

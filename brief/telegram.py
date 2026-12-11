@@ -23,6 +23,10 @@ def build_message(edition: dict, url: str = "") -> str:
         else:  # older editions stored plain strings
             text, link = b, ""
         lines.append(f'• <a href="{html.escape(link)}">{esc(text)}</a>' if link else f"• {esc(text)}")
+    sg = [b for b in edition.get("singapore") or [] if b.get("url") and b.get("text")]
+    if sg:
+        lines += ["", "🇸🇬 <b>Singapore (CNA)</b>"]
+        lines += [f'• <a href="{html.escape(b["url"])}">{esc(b["text"])}</a>' for b in sg]
     data = edition.get("data", {})
     ticks = []
     for t in (data.get("crypto") or []) + (data.get("indices") or []):

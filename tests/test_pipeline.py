@@ -110,3 +110,20 @@ def test_monthly_tune_report(fake_http, cfg, now, tmp_path):
     assert stats["editions"] == 1 and stats["fallback_days"] == 1
     report = tune.build_report(stats, "- drop Rapaport")
     assert "monthly tune-up" in report and "- drop Rapaport" in report
+
+
+def test_singapore_section_filters_feed(fake_http, cfg, now, tmp_path):
+    ed = run(cfg, tmp_path, now, send_telegram=False)
+    sg = next(s for s in ed["sections"] if s["id"] == "singapore")
+    urls = [st["url"] for st in sg["stories"]]
+    assert "https://www.channelnewsasia.com/singapore/hdb-resale-prices-q4-123" in urls
+    assert not any("/commentary/" in u or "old-budget" in u for u in urls)  # opinion and stale items dropped
+    assert [s["id"] for s in ed["sections"]].index("singapore") < [s["id"] for s in ed["sections"]].index("markets")
+    assert ed["singapore"] and all(x["url"].startswith("https://www.channelnewsasia.com/singapore/")
+                                   for x in ed["singapore"])
+
+
+def test_singapore_feed_down_keeps_edition(fake_http, cfg, now, tmp_path):
+    fake_http.fail = {"category=10416"}
+    ed = run(cfg, tmp_path, now, send_telegram=False)
+    assert ed["singapore"] == [] and "Singapore (CNA)" not in telegram.build_message(ed, "https://u")

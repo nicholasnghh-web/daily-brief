@@ -61,13 +61,18 @@ substance. Empty string otherwise.
 - telegram: 6 to 8 punchy bullets, each {{text, id}}: text max ~20 words with no leading bullet character, id = \
 the candidate id of the story it's about (so it can be linked). Cover the best of \
 the edition across sections, most important first.
+- Singapore (section id=singapore): pick exactly 4 or 5 main stories if there are enough: policy and \
+government moves, economy and business, major incidents, data breaches, housing, transport, regional \
+relations. Skip commentary, CNA Insider features, lifestyle, sport, human-interest profiles and minor court cases.
+- singapore: the same 4 or 5 Singapore stories, each {{text, id}}: text is a one-line summary of at most 20 words \
+that includes the key number if there is one; id = the candidate id from section singapore. Empty if none.
 - canucks: one wry line about the Canucks from the Canucks stories in the candidates (empty if none).
 - markets_line: one line reading the market numbers (empty if no data)."""
 
 SCHEMA = {
     "type": "object",
     "additionalProperties": False,
-    "required": ["cover", "take", "telegram", "canucks", "markets_line", "sections"],
+    "required": ["cover", "take", "telegram", "singapore", "canucks", "markets_line", "sections"],
     "properties": {
         "cover": {
             "type": "object", "additionalProperties": False, "required": ["id", "headline", "dek"],
@@ -75,6 +80,9 @@ SCHEMA = {
         },
         "take": {"type": "string"},
         "telegram": {"type": "array", "items": {
+            "type": "object", "additionalProperties": False, "required": ["text", "id"],
+            "properties": {"text": {"type": "string"}, "id": {"type": "string"}}}},
+        "singapore": {"type": "array", "items": {
             "type": "object", "additionalProperties": False, "required": ["text", "id"],
             "properties": {"text": {"type": "string"}, "id": {"type": "string"}}}},
         "canucks": {"type": "string"},
@@ -258,9 +266,20 @@ def assemble(raw: dict, candidates: dict[str, list[Item]], sections: list[dict])
         "telegram": [{"text": b["text"].strip().lstrip("•-– ").strip(),
                       "url": by_id[b["id"]].url if b.get("id") in by_id else ""}
                      for b in raw.get("telegram", []) if isinstance(b, dict) and b.get("text", "").strip()][:8],
+        "singapore": singapore_lines(raw, candidates),
         "canucks": raw.get("canucks", ""), "markets_line": raw.get("markets_line", ""),
         "sections": out_sections,
     }
+
+
+def singapore_lines(raw: dict, candidates: dict[str, list[Item]]) -> list[dict]:
+    """Singapore digest lines. Links come only from the CNA feed items; unknown ids are dropped."""
+    sg = {it.id: it for it in candidates.get("singapore", [])}
+    out = []
+    for b in raw.get("singapore") or []:
+        if isinstance(b, dict) and b.get("id") in sg and b.get("text", "").strip():
+            out.append({"text": b["text"].strip().lstrip("•-– ").strip(), "url": sg[b["id"]].url})
+    return out[:5]
 
 
 def fallback(candidates: dict[str, list[Item]], sections: list[dict], per_section: int = 5) -> dict:
@@ -279,7 +298,8 @@ def fallback(candidates: dict[str, list[Item]], sections: list[dict], per_sectio
     top = max((it for items in candidates.values() for it in items[:1]), key=lambda i: i.score, default=None)
     cover = {"headline": top.title, "dek": top.summary[:200], "url": top.url, "source": top.source,
              "section": top.section} if top else None
-    return {"mode": "fallback", "cover": cover, "take": "", "telegram": bullets[:8], "canucks": "",
+    sg = [{"text": it.title, "url": it.url} for it in candidates.get("singapore", [])[:5]]
+    return {"mode": "fallback", "cover": cover, "take": "", "telegram": bullets[:8], "singapore": sg, "canucks": "",
             "markets_line": "", "sections": out_sections}
 
 
