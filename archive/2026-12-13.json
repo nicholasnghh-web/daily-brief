@@ -1,0 +1,505 @@
+{
+ "mode": "gemini",
+ "cover": {
+  "headline": "OpenAI Drops GPT-6.3 Astra to Cap Off 2026",
+  "dek": "OpenAI's final flagship model of the year claims top spot on benchmarks at a fraction of the cost, while competitors navigate safety delays and enterprise misses.",
+  "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+  "source": "Simon Willison",
+  "section": "ai"
+ },
+ "take": "The AI frontier is moving at breakneck speed with OpenAI pushing out GPT-6.3 Astra right as rivals face turbulence, so expect agentic workflow tools to keep dropping in cost. Meanwhile, oil plunging below $78 gives macro markets a breather, but keep a close eye on China-US trade friction as Beijing turns the screw on western automakers.",
+ "telegram": [
+  {
+   "text": "OpenAI launched GPT-6.3 Astra with persistent mode and lower costs, beating top benchmarks.",
+   "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/"
+  },
+  {
+   "text": "For the first time in history, fully electric cars outsold gas vehicles in China over a 12-month period.",
+   "url": "https://electrek.co/2026/12/11/fully-electric-cars-just-outsold-ice-cars-in-china-over-12-months/"
+  },
+  {
+   "text": "NIO's charging and battery-swap network officially hit 10,000 active sites globally.",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxObE80eG8ySGJlZ0VoYTgxaERqbXVjWmpTUTFVWDk2VEtyWVIyNFczMHp1dFdfM3NmVkNpMHZMVWNOM3lTNTliV01jTEhmUHowemUyS0dXdmxzR01XSmItbEdaLUFqaWZLMHNFRy1MQ3lVY1JDS2VBM2VtNGo2ZVJwa3haZkktMWZnRllFMW1vTHdjYXB4RHcwUEJjeTAwNXJQdlc4RVZJd05RN1gtWmlMV1ltVXRfZ2tSSVNwc2pxcHFuYlp0V2NWWlpnX3ktX2dsV0hfSEUtUzYzNTlTVjNWWHVhVTlHYXd5Qnpmcg?oc=5"
+  },
+  {
+   "text": "India's lab-grown diamond exports have officially surpassed natural stones as Gujarat moves to draft state policy.",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRlg0UVdBYmpCNHRmdVFUZnppZTROQkZOaTA3WV82Uy1uVFlsV1puWnB2UEk4TlVqR2hUclk5WkJiMkxzcjd5dmNsVVhsRV9mUXpYMjFjVERmSXNmMW9jcXlUeGdxTlJicDlhWG9uQjNyLTA3YXdZc1BFZmNuWmE2RVp3?oc=5"
+  },
+  {
+   "text": "Wall Street rebounded from correction territory as tech stocks rallied and oil tumbled to $77.20.",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNd29ncDFFM0t3dW1YVjJfQWFVbG9oTEVwX2NzS2pBR2cyWGU5bkFfbllqVXRnOHZxT0dob2tpTk5VemhiMzBJZTdLNWFDZlNMcHBaVDYxSHQ0Mks3MHkycjJRWWtMdTJVdTM5ZkNFVHdVa1VmZVdWaHJXVVZMcEN0NHZVQWNra3VxOWE4?oc=5"
+  },
+  {
+   "text": "Singapore reported 14 new mpox cases in a week, bringing the 2026 total to a record 76.",
+   "url": "https://www.channelnewsasia.com/singapore/mpox-14-cases-new-high-2026-cda-6711746"
+  },
+  {
+   "text": "Elias Pettersson returns to the Canucks lineup tonight against Los Angeles after a ten-game injury absence.",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOd295a2FpbGdNSVJzcFlKTmYzLUgySFlmTVdZWWZOU3NxRE5WVzNCel9YSmh1U1JpdW5xcjZXZmM3MzZ1eWNJYTVkOFZfeTNUT28zM0l0bXppMVpBWmxKZmZNZ2NqOXVTeTBrYXdqTjM3Y2laajBIMkZ3cEw1UFh3WDNjWnpFMnd4QmpuSkowYVFkeGhHRFRtR3l0X2ZfZFREUUZ3UF9CN2tYNERvdlMyRGQ1M1JuRFFOSXZxcnNxYnBueVpzM3pwOEVnOG9pelJkenFSWlJCNFpBRFg3?oc=5"
+  }
+ ],
+ "singapore": [
+  {
+   "text": "Singapore recorded 14 new mpox cases in a single week, bringing the 2026 total to a new high of 76.",
+   "url": "https://www.channelnewsasia.com/singapore/mpox-14-cases-new-high-2026-cda-6711746"
+  }
+ ],
+ "canucks": "Pettersson is finally back from injury tonight against the Kings, because watching this team without him was starting to feel like a cruel joke.",
+ "markets_line": "S&P 500 7,066 (+0.28%) | Nasdaq 23,588 (+1.09%) | Brent Crude $84.77 (-6.0%) | BTC $47,988 | ETH $1,467",
+ "sections": [
+  {
+   "id": "ev",
+   "title": "Charge+ & EV",
+   "kicker": "Charging",
+   "intro": "EV milestones keep stacking up as China hits a major adoption tipping point and charging networks scale.",
+   "stories": [
+    {
+     "id": "e36f427991",
+     "headline": "Fully Electric Cars Outsell ICE Vehicles in China Over a Full Year",
+     "summary": "For the first time in history, fully electric vehicles outsold gas, diesel, and conventional hybrid cars combined across a full 12-month period in China. In November alone, over half of all new cars sold in the world's biggest auto market were fully electric.",
+     "why": "Massive domestic EV penetration in China anchors the supply chains and charging ecosystem tech we track across the region.",
+     "deep_dive": "",
+     "url": "https://electrek.co/2026/12/11/fully-electric-cars-just-outsold-ice-cars-in-china-over-12-months/",
+     "source": "Electrek",
+     "published": "2026-12-11T22:48:30+00:00"
+    },
+    {
+     "id": "c979f452b5",
+     "headline": "NIO Charging and Swap Network Reaches 10,000 Sites",
+     "summary": "NIO reported 34,323 vehicle deliveries for November alongside the milestone activation of its 10,000th combined charging and battery-swap site.",
+     "why": "Direct competitor validation for heavy infrastructure deployment models across Asia.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxObE80eG8ySGJlZ0VoYTgxaERqbXVjWmpTUTFVWDk2VEtyWVIyNFczMHp1dFdfM3NmVkNpMHZMVWNOM3lTNTliV01jTEhmUHowemUyS0dXdmxzR01XSmItbEdaLUFqaWZLMHNFRy1MQ3lVY1JDS2VBM2VtNGo2ZVJwa3haZkktMWZnRllFMW1vTHdjYXB4RHcwUEJjeTAwNXJQdlc4RVZJd05RN1gtWmlMV1ltVXRfZ2tSSVNwc2pxcHFuYlp0V2NWWlpnX3ktX2dsV0hfSEUtUzYzNTlTVjNWWHVhVTlHYXd5Qnpmcg?oc=5",
+     "source": "TradingView",
+     "published": "2026-12-11T08:00:00+00:00"
+    },
+    {
+     "id": "39ad02412f",
+     "headline": "China Summons US Automakers Over Trade Bill Concerns",
+     "summary": "Beijing summoned representatives from GM and other US automakers to criticize firms that benefit from local market ties while making remarks deemed harmful to trade stability.",
+     "why": "A stark reminder of the regulatory crosscurrents facing foreign firms operating across Asian manufacturing and supply hubs.",
+     "deep_dive": "",
+     "url": "https://cnevpost.com/2026/12/12/china-summons-gm-other-us-automakers/",
+     "source": "CnEVPost",
+     "published": "2026-12-12T11:13:21+00:00"
+    },
+    {
+     "id": "d57e10feef",
+     "headline": "Xpeng Launches Mona L05 in Thailand as Overseas Expansion Kicks Off",
+     "summary": "Xpeng's Mona L05 logged 554 orders in its first week in Thailand, setting a regional opening sales record ahead of a planned European rollout in January.",
+     "why": "Shows how aggressive Chinese EV brands are scaling direct retail footprints into Southeast Asia.",
+     "deep_dive": "",
+     "url": "https://cnevpost.com/2026/12/11/xpeng-launches-mona-l05-thailand-to-enter-europe-jan/",
+     "source": "CnEVPost",
+     "published": "2026-12-11T06:36:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "diamonds",
+   "title": "Lab-Grown Diamonds",
+   "kicker": "Diamonds",
+   "intro": "Lab-grown production dominance consolidates while major trade policies take shape.",
+   "stories": [
+    {
+     "id": "9a57a5f719",
+     "headline": "India Lab-Grown Exports Surpass Natural Stones as Gujarat Crafts Policy",
+     "summary": "India's lab-grown diamond exports have officially overtaken natural stone shipments, prompting the Gujarat state government to draft a dedicated industry policy.",
+     "why": "Direct structural shifts in our sourcing and wholesale landscape as production hubs cement their dominance.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRlg0UVdBYmpCNHRmdVFUZnppZTROQkZOaTA3WV82Uy1uVFlsV1puWnB2UEk4TlVqR2hUclk5WkJiMkxzcjd5dmNsVVhsRV9mUXpYMjFjVERmSXNmMW9jcXlUeGdxTlJicDlhWG9uQjNyLTA3YXdZc1BFZmNuWmE2RVp3?oc=5",
+     "source": "Vibes Of India",
+     "published": "2026-12-12T05:58:25+00:00"
+    },
+    {
+     "id": "61ae1cd3ad",
+     "headline": "DreamStone Reports Lab-Grown Surge from 2% to 82% of Sales",
+     "summary": "Retail data from DreamStone shows lab-grown stones surging from just 2 percent of total diamond sales in 2021 to 82 percent so far in 2026.",
+     "why": "Reflects the relentless consumer pivot toward lab-grown alternatives at the retail level.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWW9ZaFRkT21oa3UzZklxZkRmakNjSW9EWDBWM25PRjRWYml0Vk1QTk9rZzkwWm51OEMxUDV4Y2xhUHlWd2c5djB2dU1qNjZhTmpkTUYzRHpUa0FFZUFVWU00X3pBZXoyTlVfR0hVZWx6ekVhcFI3eFFzZG9JVGVxQWExQVRYLVpvZ2MzRDFDU3Z6V0JYX1g1bGpwWXNkNzM4WFNBR25DaS1EbGxpcC1zMzROTktVTWJMRkx6RG53VS1TYXRIT1NZVA?oc=5",
+     "source": "EIN Presswire",
+     "published": "2026-12-12T18:03:00+00:00"
+    },
+    {
+     "id": "500e85dc51",
+     "headline": "Richemont Exits De Beers Bidding Consortium Talks",
+     "summary": "Luxury conglomerate Richemont has formally withdrawn from consortium talks regarding the acquisition of De Beers.",
+     "why": "Shakes up the legacy diamond market status quo as traditional players reevaluate mining assets.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSG1IZHJOVWtRbVRFSWxYaDluZGRPZmdPNnFvRW96ZmhpQzB1U1VHeWp0RmVKNDNmZmdhdlFVUE5sbUdxYUNYQUhQODJpYWhZOWpUV2ZYQm5DYWZQMWgxWmNaUURuVGY2a0M2T2VMbkxQeF9icW5aclRaSjdla0pDZ2cwZWtrbnhkQXI3VjJKbGhwc2RwbHZBNEZJYS1wc0l1UURFZEx5Q1IyR1ZYaThiNHVDLTJ6NTI3TktUR1gwSnR5Zw?oc=5",
+     "source": "ad-hoc-news.de",
+     "published": "2026-12-12T10:57:20+00:00"
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "title": "Cambodia & Singapore Business",
+   "kicker": "Markets & Policy",
+   "intro": "Regional investments and manufacturing expansions draw fresh capital across Indochina.",
+   "stories": [
+    {
+     "id": "699a1a3580",
+     "headline": "Indian Dairy Producer BAMUL Eyes Cambodian Farm and Processing Investments",
+     "summary": "India's BAMUL has expressed active interest in establishing dairy farming and processing plant operations within Cambodia.",
+     "why": "More foreign SME manufacturing and agricultural interest entering the local market.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVjhVREkwY0pUcXpMTXdfUjNXQl8yODctUHV2NG9hVjUzV1RIRUhrZXYtaVJfeG9feFBELU1fUXhFTUEwRElQSW9aNHd6U3ZEWkdWNWVndUVXbkxfUl9VQkxsS0RkclNWeVJfRFppSGVfaDZtWWNCOVZoYlR5TUR6ZUNBWS1uaGtXSExJT0xfQWI2WFJ5Vkp4a0xmeURaSzVnalRUQ0JxTkIyekF4VDBfMUJhbUQ1UnM0YTIxdkZMV0I?oc=5",
+     "source": "Construction & Property News",
+     "published": "2026-12-12T01:56:14+00:00"
+    },
+    {
+     "id": "7c11f36eff",
+     "headline": "Australian Mining Giant Rio Tinto Eyes Cambodia Mineral Exploration",
+     "summary": "Rio Tinto is evaluating mineral exploration opportunities within Cambodia as part of regional resource sweeps.",
+     "why": "Large-scale foreign resource interest signals broader economic corridor development.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN19ocWxFLVZhMWJ0MTZaS0stdk9TS0tqZF9aMXllVTg4V2lSQW5BbVVGM0s1OGNVOFl1N0xLaTNyS1lGRllOZWlCUW4zbnc4b0t4UGx3M2ZhRThCUDBxZlh1R2NGRjViaHNfM0ZwTy0yRVFIOUZmSnpkZHFOOE1JR0loR0F1ZmZtYXRlVjJ4VHl3RzlDQWIwZDVXajJPRy1iY2FsYURBLVNNVmM?oc=5",
+     "source": "Khmer Times",
+     "published": "2026-12-11T23:16:53+00:00"
+    },
+    {
+     "id": "f5383f4c00",
+     "headline": "Minebea Expansion Bolsters Cambodia High-Tech Manufacturing Drive",
+     "summary": "Minebea's continued footprint expansion is serving as a major anchor for Cambodia's high-tech manufacturing export push.",
+     "why": "Highlights the changing nature of the local industrial ecosystem toward advanced electronics and precision manufacturing.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPak5OZVlRUTZiS3JmRENPNzM3QXJaTHhYYks0VmN5Y1BrcDNWZlhzbFR3R0MyeEhCZ0J2OHp2ZFg3aGc5bGE4V2RXTjVTcC04eVBxZGhPOGVHcnBKSzIxVmZPSHYyYXB4VGw3bmllSmdhYWNUUE5aNEwwbG9YaTJQVEFMVV83X2Q1TW5fM09fZ0tpaVpyMkJvdUdGZ3hKOC1CMUVYYUhuNnJlQQ?oc=5",
+     "source": "Khmer Times",
+     "published": "2026-12-11T04:23:37+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI",
+   "kicker": "Artificial Intelligence",
+   "intro": "OpenAI closes out the year with a heavy-hitting model release while agent profit realities set in.",
+   "stories": [
+    {
+     "id": "cdb713280c",
+     "headline": "OpenAI Releases GPT-6.3 Astra to Cap 2026",
+     "summary": "OpenAI has rolled out GPT-6.3 Astra, its presumed final flagship model of 2026, featuring native audio-video perception, a 24-hour persistent mode, and top-tier benchmark scores at one-tenth of rival task costs.",
+     "why": "Sets the new capability baseline for building and deploying internal AI systems across our operations.",
+     "deep_dive": "GPT-6.3 Astra introduces a 24-hour Persistent Mode via Codex that allows the model to tackle multi-step projects and code migrations autonomously without repeated prompting. Crucially, it consumes zero tokens while resting between iterative steps, though users must manage usage limits carefully during heavy background execution.",
+     "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+     "source": "Simon Willison",
+     "published": "2026-12-11T22:30:41+00:00"
+    },
+    {
+     "id": "bda16c3aff",
+     "headline": "Real-World Business Test Shows Leading AI Agents Still Cannot Turn a Profit",
+     "summary": "An independent test by Andon Labs gave top models including GPT-6.2, Claude Fable, and Gemini Neon $1,000 each to launch real businesses, with zero of the 15 resulting startups turning a profit.",
+     "why": "A reality check on autonomous agent commercial viability before rushing to replace human operations entirely.",
+     "deep_dive": "",
+     "url": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
+     "source": "The Decoder",
+     "published": "2026-12-12T11:58:53+00:00"
+    },
+    {
+     "id": "e00583a93a",
+     "headline": "Molmo 3 Brings Open-Source 3D Spatial Understanding to Compact Vision Models",
+     "summary": "The Allen Institute for AI has released Molmo 3, an open-source vision model family in 4-billion and 8-billion parameter sizes that outperforms much larger API models at estimating depth and 3D object detection.",
+     "why": "Strong open-source computer vision alternative for edge devices and spatial automation projects.",
+     "deep_dive": "",
+     "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
+     "source": "The Decoder",
+     "published": "2026-12-12T12:41:15+00:00"
+    },
+    {
+     "id": "3e51395fcb",
+     "headline": "OpenAI Reportedly Misses November Targets Ahead of 2027 IPO Plans",
+     "summary": "Internal reports indicate OpenAI fell 42 percent short of its enterprise revenue targets in November due to a softer launch for GPT-6.2, though the company remains locked on an IPO target for the first half of 2027.",
+     "why": "Crucial financial context on the market leader heading into next year's public markets.",
+     "deep_dive": "",
+     "url": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/",
+     "source": "The Decoder",
+     "published": "2026-12-12T11:01:38+00:00"
+    }
+   ]
+  },
+  {
+   "id": "singapore",
+   "title": "Singapore",
+   "kicker": "🇸🇬 CNA",
+   "intro": "",
+   "stories": [
+    {
+     "id": "7b6f20c79d",
+     "headline": "Singapore Records 14 New Mpox Cases in a Week, Reaching 76 for 2026",
+     "summary": "Singapore reported 14 new mpox cases over a single week, pushing the total count for the year to a record 76 cases.",
+     "why": "Important public health metric for our regional travel schedule between Phnom Penh and Singapore.",
+     "deep_dive": "",
+     "url": "https://www.channelnewsasia.com/singapore/mpox-14-cases-new-high-2026-cda-6711746",
+     "source": "CNA Singapore",
+     "published": "2026-12-12T05:49:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "sports",
+   "title": "Sport",
+   "kicker": "Sport",
+   "intro": "Lineup shakeups dominate the hockey wire as the Premier League table tightens.",
+   "stories": [
+    {
+     "id": "6a37f33cea",
+     "headline": "Pettersson Set to Return for Canucks Against Kings After 10-Game Absence",
+     "summary": "Elias Pettersson is officially activated and projected to return to the Vancouver Canucks lineup for their road trip opener against the Los Angeles Kings, while Jake DeBrusk moves to injured reserve.",
+     "why": "Welcome reinforcement for the Canucks as they try to stabilize their forward lines.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOd295a2FpbGdNSVJzcFlKTmYzLUgySFlmTVdZWWZOU3NxRE5WVzNCel9YSmh1U1JpdW5xcjZXZmM3MzZ1eWNJYTVkOFZfeTNUT28zM0l0bXppMVpBWmxKZmZNZ2NqOXVTeTBrYXdqTjM3Y2laajBIMkZ3cEw1UFh3WDNjWnpFMnd4QmpuSkowYVFkeGhHRFRtR3l0X2ZfZFREUUZ3UF9CN2tYNERvdlMyRGQ1M1JuRFFOSXZxcnNxYnBueVpzM3pwOEVnOG9pelJkenFSWlJCNFpBRFg3?oc=5",
+     "source": "Canucks Army",
+     "published": "2026-12-12T19:04:14+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fitness",
+   "title": "Run & Train",
+   "kicker": "Fitness",
+   "intro": "Chinese running brands continue turning heads with high-performance cushioning tech.",
+   "stories": [
+    {
+     "id": "08e302c148",
+     "headline": "Reviewers Tap 361° Mega 3 Pro as Surprise Running Shoe of the Year Contender",
+     "summary": "After logging 45 test miles, reviewers highlight the 361° Mega 3 Pro as a legitimate dark horse contender for running shoe of the year thanks to its high-performance foam setup.",
+     "why": "More validation for tier-one Chinese performance running brands making waves in western markets.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5yZzNMY1hwbVAtYlZxU2lIRFBXUjkwR20xaG5WSVNoWGtSOG9sZHZ6akwxVV9fTU1IR1hJTlV0cHJucjR5bWtwQTJTOW5qYmlpa1FOZVJwM0xnVDJyOWhhZXQ4bGdhaFRNbVJPSG03d1ZZZw?oc=5",
+     "source": "Tom's Guide",
+     "published": "2026-12-12T07:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "offduty",
+   "title": "Off Duty",
+   "kicker": "Films, Games & Travel",
+   "intro": "Multiverse speculation hits fever pitch as Marvel prepares for its next massive theatrical rollout.",
+   "stories": [
+    {
+     "id": "9a0001f137",
+     "headline": "Avengers: Doomsday Eyes Massive China Pre-Sales Record",
+     "summary": "Box office tracking indicates Marvel's upcoming Avengers: Doomsday is on track to secure the second-biggest post-COVID pre-sales record for Hollywood films in China.",
+     "why": "Solid pop-culture tentpole to track ahead of release week.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1uQ1pVSmhZRlB5Yk1yOHdtWFdHdUlvTm5Wb2lwTTlOMFE3ZGlFdGxmYnZzM2dHY29lc1lTRVVFMkJ2M3RlLXdHbEVlcnhNWHpaSXg2OXFqNE0zNHFaSzMwN29PdFVZM2s?oc=5",
+     "source": "IMDb",
+     "published": "2026-12-12T08:26:40+00:00"
+    }
+   ]
+  }
+ ],
+ "editor_model": "gemini-2.5-flash",
+ "date": "2026-12-13",
+ "date_label": "Sunday 13 December 2026",
+ "edition_name": "The Morning Edition",
+ "tagline": "Nick's daily read: EV, diamonds, business, food, AI, sport",
+ "goatcounter": "",
+ "generated_label": "13 Dec 05:11 +07",
+ "data": {
+  "sports": [],
+  "weather": [
+   {
+    "name": "Phnom Penh",
+    "hi": 34,
+    "lo": 27,
+    "rain": 27,
+    "label": "Drizzle",
+    "icon": "🌦️"
+   },
+   {
+    "name": "Singapore",
+    "hi": 32,
+    "lo": 25,
+    "rain": 100,
+    "label": "Showers",
+    "icon": "🌧️"
+   },
+   {
+    "name": "Vancouver",
+    "hi": 5,
+    "lo": 1,
+    "rain": 95,
+    "label": "Rain",
+    "icon": "🌧️"
+   }
+  ],
+  "crypto": [
+   {
+    "label": "BTC",
+    "price": 47988,
+    "change": 3.04
+   },
+   {
+    "label": "ETH",
+    "price": 1467.11,
+    "change": 1.91
+   }
+  ],
+  "fx": [
+   {
+    "label": "USD/SGD",
+    "price": 1.296541
+   },
+   {
+    "label": "SGD/USD",
+    "price": 0.7712829752395027
+   },
+   {
+    "label": "USD/KHR",
+    "price": 4096.800851
+   }
+  ],
+  "indices": [
+   {
+    "label": "S&P 500",
+    "price": 7066.169921875,
+    "change": 0.28
+   },
+   {
+    "label": "Nasdaq",
+    "price": 23587.9609375,
+    "change": 1.09
+   },
+   {
+    "label": "Hang Seng",
+    "price": 22227.41015625,
+    "change": -0.88
+   },
+   {
+    "label": "Brent",
+    "price": 84.7699966430664,
+    "change": -6.0
+   }
+  ],
+  "podcasts": [
+   {
+    "show": "The Journal (WSJ)",
+    "title": "Mamdani vs. Amazon",
+    "url": "https://video-api.wsj.com/podcast/rss/wsj/the-journal",
+    "summary": "The New York City Council and Mayor Zohran Mamdani are moving forward with a bill that stands to upend Amazon’s delivery business in the nation’s largest city. WSJ’s Isabella Simonetti explains how the mayor is creating a playbook for…",
+    "date": "2026-12-11"
+   },
+   {
+    "show": "Business Daily (BBC)",
+    "title": "Taking stock: US interest rates rise and what has Australia's social media ban meant for businesses?",
+    "url": "http://www.bbc.co.uk/programmes/w3ct8gbc",
+    "summary": "The US Federal Reserve hikes interest rates to over 4% despite Donald Trump's complaints, and as Australia's social media ban marks its one-year anniversary, we ask what it has meant for businesses and which other countries might…",
+    "date": "2026-12-11"
+   }
+  ],
+  "headlines": [
+   {
+    "outlet": "Wall Street Journal",
+    "items": [
+     {
+      "title": "PepsiCo’s Board Considers Replacements for CEO Ramon Laguarta",
+      "url": "https://www.wsj.com/business/retail/pepsicos-board-considers-replacements-for-ceo-ramon-laguarta-8074760a?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "StubHub Rewrites the Rules for Customers Who Complain",
+      "url": "https://www.wsj.com/business/stubhub-rewrites-the-rules-for-customers-who-complain-2215a8d6?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "After SpaceX-Tesla Merger Talks Fail, Musk’s Biggest Fans Are Feeling Betrayed",
+      "url": "https://www.wsj.com/business/autos/tesla-spacex-merger-elon-musk-investors-3e7b8f0a?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "SoftBank Sold Data-Center Startup Over Possible Alice Huang Link",
+      "url": "https://www.wsj.com/tech/softbank-sold-data-center-startup-over-possible-alice-huang-link-17683e1e?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "Vail Is Hurtling Toward a Make-or-Break Winter",
+      "url": "https://www.wsj.com/business/vail-ski-activist-investor-oasis-5cf189cc?mod=pls_whats_news_us_business_f"
+     }
+    ]
+   },
+   {
+    "outlet": "New York Times",
+    "items": [
+     {
+      "title": "A Federal Ban on Hemp Sales Is in Effect: Here’s What to Know.",
+      "url": "https://www.nytimes.com/2026/12/12/business/hemp-ban-edibles-beverages.html"
+     },
+     {
+      "title": "Helene Hahn Loyd, a Hollywood Force With a Cinderella Story, Has Died",
+      "url": "https://www.nytimes.com/2026/12/12/movies/helene-hahn-loyd-dead.html"
+     },
+     {
+      "title": "The Lavish Company Holiday Party is Back. $20,000 Tuna Anyone?",
+      "url": "https://www.nytimes.com/2026/12/12/business/dealbook/the-lavish-company-holiday-party-is-back-20000-tuna-anyone.html"
+     },
+     {
+      "title": "TIAA Added Random People to a Woman’s Retirement Account. Why?",
+      "url": "https://www.nytimes.com/2026/12/12/business/tiaa-trusted-contacts.html"
+     },
+     {
+      "title": "The Electrical Grid That Couldn’t Stay Current",
+      "url": "https://www.nytimes.com/2026/12/12/business/the-electrical-grid-that-couldnt-stay-current.html"
+     }
+    ]
+   },
+   {
+    "outlet": "CNBC",
+    "items": [
+     {
+      "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
+      "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html"
+     },
+     {
+      "title": "Trump signs funding bill to avoid government shutdown",
+      "url": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html"
+     },
+     {
+      "title": "Why the largest used car auction in the U.S. isn't worried about Carvana",
+      "url": "https://www.cnbc.com/2026/12/12/manheim-used-car-auctions-carvana.html"
+     },
+     {
+      "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+      "url": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html"
+     },
+     {
+      "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+      "url": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html"
+     }
+    ]
+   },
+   {
+    "outlet": "CNA",
+    "items": [
+     {
+      "title": "India tightens SIM-binding rules for messaging apps like WhatsApp in new setback",
+      "url": "https://www.channelnewsasia.com/business/india-tightens-sim-binding-rules-messaging-apps-whatsapp-in-new-setback-6712096"
+     },
+     {
+      "title": "LOT Polish Airlines external service provider hit by cyberattack, PGL says",
+      "url": "https://www.channelnewsasia.com/business/lot-polish-airlines-external-service-provider-hit-cyberattack-pgl-says-6712041"
+     },
+     {
+      "title": "UK Atomic Energy Authority hit by cyber incident",
+      "url": "https://www.channelnewsasia.com/business/uk-atomic-energy-authority-hit-cyber-incident-6712016"
+     },
+     {
+      "title": "AI upends mathematics as machines tackle problems once reserved for humans",
+      "url": "https://www.channelnewsasia.com/business/ai-upends-mathematics-machines-tackle-problems-once-reserved-humans-6711951"
+     },
+     {
+      "title": "SoftBank sold data center startup SkyVault over possible Alice Huang link, WSJ reports",
+      "url": "https://www.channelnewsasia.com/business/softbank-sold-data-center-startup-skyvault-over-possible-alice-huang-link-wsj-reports-6711736"
+     }
+    ]
+   }
+  ]
+ },
+ "health": {
+  "ok": 77,
+  "failed": {}
+ },
+ "stats": {
+  "candidates": 238,
+  "sources_ok": 77
+ }
+}
