@@ -1,0 +1,627 @@
+{
+ "mode": "gemini",
+ "cover": {
+  "headline": "GPT-6.3 Astra Learns Microfilm Scanning in 20 Minutes",
+  "dek": "OpenAI's latest model is starting to handle complex, hands-on physical computer use tasks autonomously.",
+  "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
+  "source": "The Decoder",
+  "section": "ai"
+ },
+ "take": "The AI agent landscape is shifting fast toward autonomous physical execution and deep multi-step workflows. Keep an eye on supply chain vulnerabilities in foundational data and ensure your internal systems aren't building technical debt that AI will just rewrite anyway. Markets are wobbling as value stocks outperform tech, so keep cash dry for better entry points.",
+ "telegram": [
+  {
+   "text": "OpenAI's GPT-6.3 Astra learned to operate a microfilm scanner independently using Computer Use in just 20 minutes.",
+   "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/"
+  },
+  {
+   "text": "Nvidia Research introduced Nanolize, using AI agents to rebuild bloated codebases with up to 59 percent less code.",
+   "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/"
+  },
+  {
+   "text": "BYD demonstrated an EV battery charging from 10% to 97% in just 12 minutes even when frozen to -22 degrees.",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcWNwWUxlRmc1SlJnOXhmX3hQT3FnZW9vdU1CMjItOHN6bUtLelRrMWpyb1lUMkxybXVuSTREWDhfMU9ZMV9wVkEySHNVTWJLOHUtSFd6TTgzbzlhUkJrWk5sd2kxVTlPLUxVd3BqRzh1WEI1Sy1hUkhmMldoeFJmVQ?oc=5"
+  },
+  {
+   "text": "Singapore's Sgcarmart and MyCarForum membership databases were hit by a cyber breach exposing personal details.",
+   "url": "https://www.channelnewsasia.com/singapore/sgcarmart-mycarforum-cyber-breach-data-cybersecurity-6713281"
+  },
+  {
+   "text": "Value stocks are outperforming high-growth firms by the widest margin since 2000 as the AI trade unravels.",
+   "url": "https://www.wsj.com/finance/stocks/value-stocks-are-outperforming-high-growth-firms-by-widest-margin-since-2000-2704d28e?mod=rss_markets_main"
+  },
+  {
+   "text": "Marco Rossi's late goal gave the Canucks a 3-2 win over the Kings, finally snapping their brutal nine-game losing streak.",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdHRLZFhPNjNYdnhRMzY1SEljb2FLNlVzWGJhNzB2RWxwTlh5eDJwOTdKTjZSNXNsalpYNWtHLUFqRlFVVHdORHU3UTFjNTh5bi1kei1jS2NXalhadE9tb1dYYTB3WS1RUk00QW1WN3VlSlN2dXBYaF9tWHA1bnVJZjZMQWc3WWtQMUVlTS1lRll1SW1KWjB1eTYwS1liWVdZSlFn?oc=5"
+  },
+  {
+   "text": "Gujarat is drawing up a dedicated policy and new incentives to cash in on the accelerating lab-grown diamond boom.",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNX0NGTldFb1lIblp5YkZ1alp1ZW9ITVowWDY0aFRyYmFxSkJ2bHVMWFhwbVhGUGgxZmJkNEJlRXUxeERsSVdZTEgxMTh6VU50RlNndlJRZ2VlOUM1V2xya1BpeDBHMVl5UVNQZ0NJV2g3TDhJNXBNZnA2eGtFTHh6aHR6S0pwcVVwNndfaG52Z1pLNS16dzdFclJDSXoyU0Fmc3hVcmh3NUw5S0xzVGZZTGhrc29PZWdyQ2xCTl9PdTRUNGlzXzNWWm9wTkVUd043NXJ30gHYAUFVX3lxTE1mb3owcHBSWGNFSTdpd2kzUGFjUHJCSmNQazBkUXd5R3Zydy1XaGIxckVCbnFKem9HQmVESnRjVHZsaXBFamxNalVJdk00NEwwZ2Y0VDJFYTZlVl9NNUJIakVTaHpuMW16dVpCbWpTbU1NR0Y2QUh1RVF0VU5wMFlvaU1rVEIzSzd1dUZEdmdncy1TcjZaU2lNLXNMVndJVHpQbGUyaUEtcmRLWmtwVkVmZ19GY2ctaV9iN21kUjBqNlJuejVObXZrRlpUNE55YTNodndZcGIxQg?oc=5"
+  }
+ ],
+ "singapore": [
+  {
+   "text": "Prime Minister Lawrence Wong is visiting the US from Dec 13 to 16 for the G20 summit in Miami.",
+   "url": "https://www.channelnewsasia.com/singapore/prime-minister-lawrence-wong-g20-miami-6712746"
+  },
+  {
+   "text": "Four new data centre operators must source at least half of their new capacity from low-carbon energy.",
+   "url": "https://www.channelnewsasia.com/singapore/data-centre-sustainable-green-electricity-low-carbon-6604601"
+  },
+  {
+   "text": "A 34-year-old man was arrested for housebreaking and theft, with authorities recovering over S$2,800 in cash and currencies.",
+   "url": "https://www.channelnewsasia.com/singapore/housebreaking-theft-greenmead-avenue-arrest-foreigner-6712926"
+  },
+  {
+   "text": "Sgcarmart and MyCarForum confirmed their membership databases were hit by a cyber breach exposing user details.",
+   "url": "https://www.channelnewsasia.com/singapore/sgcarmart-mycarforum-cyber-breach-data-cybersecurity-6713281"
+  },
+  {
+   "text": "Lieutenant Lye Yu Xuan, 23, was named Singapore's first female military Rhodes Scholar and heads to Oxford in 2027.",
+   "url": "https://www.channelnewsasia.com/singapore/rhodes-scholarship-lye-yu-xuan-navy-first-female-military-6712866"
+  }
+ ],
+ "canucks": "Marco Rossi finally bagged a late winner to snap a miserable nine-game skid against the Kings, proving even a broken clock finds a win twice a season.",
+ "markets_line": "S&P 500 +0.28% at 7,066; Nasdaq +1.09% at 23,588; Hang Seng -0.88% at 22,227; Brent Oil -7.92% at $83.04; BTC $47,797; ETH $1,472.",
+ "sections": [
+  {
+   "id": "ev",
+   "title": "Charge+ & EV",
+   "kicker": "Charging",
+   "intro": "Ultra-fast charging milestones and heavy truck electrification continue to dominate the space.",
+   "stories": [
+    {
+     "id": "d150086f7f",
+     "headline": "BYD EV Charges to 97% in 12 Minutes While Frozen at -22 Degrees",
+     "summary": "BYD's new EV technology successfully charged from near empty to 97 percent in just 12 minutes despite being frozen to extreme sub-zero temperatures.",
+     "why": "Massive leaps in cold-weather fast-charging performance continue to validate the underlying tech for expanding EV networks in diverse climates.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcWNwWUxlRmc1SlJnOXhmX3hQT3FnZW9vdU1CMjItOHN6bUtLelRrMWpyb1lUMkxybXVuSTREWDhfMU9ZMV9wVkEySHNVTWJLOHUtSFd6TTgzbzlhUkJrWk5sd2kxVTlPLUxVd3BqRzh1WEI1Sy1hUkhmMldoeFJmVQ?oc=5",
+     "source": "InsideEVs",
+     "published": "2026-12-13T04:42:55+00:00"
+    },
+    {
+     "id": "fbea49f68e",
+     "headline": "Zeekr Surpasses 1 Million Global Deliveries as South American Expansion Looms",
+     "summary": "Geely-backed Zeekr has crossed 1 million deliveries with year-to-date sales surging over 80 percent, prompting plans for entry into South America.",
+     "why": "Another Chinese EV player successfully scaling past the million-unit threshold and looking outward for new export territory.",
+     "deep_dive": "",
+     "url": "https://electrek.co/2026/12/12/zeekr-celebrates-1-million-deliveries-as-it-plans-south-american-expansion/",
+     "source": "Electrek",
+     "published": "2026-12-12T15:18:49+00:00"
+    },
+    {
+     "id": "696f7c066e",
+     "headline": "Ferquiastur Deploys 30 New 1,142 HP IVECO Electric Semi Trucks",
+     "summary": "Spanish logistics firm Ferquiastur is rolling out 30 heavy-duty IVECO electric semi-trucks, each packing over 1,100 peak horsepower for zero-emission hauling.",
+     "why": "Commercial fleet electrification is scaling into serious heavy-duty deployment.",
+     "deep_dive": "",
+     "url": "https://electrek.co/2026/12/12/ferquiastur-goes-green-with-30-new-1142-hp-iveco-electric-semi-trucks/",
+     "source": "Electrek",
+     "published": "2026-12-12T17:23:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "diamonds",
+   "title": "Lab-Grown Diamonds",
+   "kicker": "Diamonds",
+   "intro": "Regional policy pushes and trade deals are shifting the landscape for lab-grown and traditional diamond markets.",
+   "stories": [
+    {
+     "id": "670e794e79",
+     "headline": "Gujarat Draws Up Dedicated Policy to Capitalize on Lab-Grown Diamond Boom",
+     "summary": "The Gujarat government is drafting a specialized policy framework and incentive package designed to capture more value from the booming lab-grown diamond sector.",
+     "why": "Direct policy support in key production hubs will drive down processing costs and ramp up wholesale competition.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNX0NGTldFb1lIblp5YkZ1alp1ZW9ITVowWDY0aFRyYmFxSkJ2bHVMWFhwbVhGUGgxZmJkNEJlRXUxeERsSVdZTEgxMTh6VU50RlNndlJRZ2VlOUM1V2xya1BpeDBHMVl5UVNQZ0NJV2g3TDhJNXBNZnA2eGtFTHh6aHR6S0pwcVVwNndfaG52Z1pLNS16dzdFclJDSXoyU0Fmc3hVcmh3NUw5S0xzVGZZTGhrc29PZWdyQ2xCTl9PdTRUNGlzXzNWWm9wTkVUd043NXJ30gHYAUFVX3lxTE1mb3owcHBSWGNFSTdpd2kzUGFjUHJCSmNQazBkUXd5R3Zydy1XaGIxckVCbnFKem9HQmVESnRjVHZsaXBFamxNalVJdk00NEwwZ2Y0VDJFYTZlVl9NNUJIakVTaHpuMW16dVpCbWpTbU1NR0Y2QUh1RVF0VU5wMFlvaU1rVEIzSzd1dUZEdmdncy1TcjZaU2lNLXNMVndJVHpQbGUyaUEtcmRLWmtwVkVmZ19GY2ctaV9iN21kUjBqNlJuejVObXZrRlpUNE55YTNodndZcGIxQg?oc=5",
+     "source": "The Times of India",
+     "published": "2026-12-12T00:21:00+00:00"
+    },
+    {
+     "id": "2f910b91d0",
+     "headline": "India Eyes $2 Billion Jewelry Exports to Canada Under New Trade Push",
+     "summary": "Indian jewelry exporters are targeting $2 billion in shipments to Canada within three years, capitalizing on zero-duty access under a new bilateral trade deal.",
+     "why": "Zero-duty access opens up lucrative new wholesale channels for jewelry manufacturers looking at North American retail expansion.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZGpJSkNqTXZGajlaZ09pTnM4b3U1LUQ2TWNJLUsyV0x3Y0ttNjVOTzdsWDQ1TnY1LXFVWmVPcElULVBQQ3hUNm56bmg4WnBxTGlBVHBnWkdYeFlFQllMMFBNRkt4ckZKSHZGWkNxWVI2SjVacjhuVGVScFlrLVFNS29ob2lfRGRmYVNiNTU0RG5RS05Vc0d5cndjZ0lxbVRnZS1PM0xDaWtZdEtqc05kMHZqZV9qY3p4bU1JbmxZXzlaX0pZT0MwRi11eWJ1Tkc3M2VnRTExaWfSAdgBQVVfeXFMT2RqSUpDak12Rmo5WmdPaU5zOG91NS1ENk1jSS1LMldMd2NLbTY1Tk83bFg0NU52NS1xVVplT3BJVC1QUEN4VDZuem5oOFpwcUxpQVRwZ1pHWHhZRUJZTDBQTUZLeHJGSkh2RlpDcVlSNko1WnI4blRlUnBZay1RTUtvaG9pX0RkZmFTYjU1NERuUUtOVXNHeXJ3Y2dJcW1UZ2UtTzNMQ2lrWXRLanNOZDB2amVfamN6eG1NSW5sWV85Wl9KWU9DMEYtdXlidU5HNzNlZ0UxMWln?oc=5",
+     "source": "Business Standard",
+     "published": "2026-12-13T09:39:22+00:00"
+    },
+    {
+     "id": "12eac99280",
+     "headline": "TikTok Auctions Selling Lab Diamonds for $89 Spark Market Debate",
+     "summary": "Viral TikTok live auctions are pushing bargain-basement lab-grown diamond sales down to $89, fueling ongoing discussions about commoditization and perceived retail value.",
+     "why": "A stark reminder of the downward retail price pressure facing non-branded lab-grown stones online.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdGF0cmgyNEhxallmY3FNclBsRmNkMExDWmpTRzlBU2Ytb3V2SVdnSEtteXl5ekxNdkE5UzJ4YXZ5TEZzV3hnNE5BUTJ5UkE1Qm1BQUNhcTYtQWVJRW9TTGUxSkVCeVI3QmhGNG1qR21jMGdXbElVekRjdXFvaER1eklMWFBQSE1BdTFTNG9VVHZNcVNVUXZfWjN3bDhHRHZKRWtsWFdNTjBub3M2TUZF?oc=5",
+     "source": "The Union Star",
+     "published": "2026-12-13T01:03:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "title": "Cambodia & Singapore Business",
+   "kicker": "Markets & Policy",
+   "intro": "Bilateral trade pushes, SME funding frameworks, and regulatory clampdowns across the region.",
+   "stories": [
+    {
+     "id": "435651540b",
+     "headline": "Cambodia and Singapore Seek Stronger Investment Ties",
+     "summary": "Officials from Cambodia and Singapore are actively working to deepen cross-border investment and economic cooperation.",
+     "why": "Closer economic ties between the two nations streamline expansion pathways for regional consultants and cross-border operators.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeFJxTWl4TVBMb0pndXlmZ1FkOEZ2STZSdS1NODJYVUZuWlpsdGh0Y0VIVkt5djNWRlRMWDdNUXpvdFgwaTNjQkVfQjBORWV2MmRPdzVRM1c4b3RranpJNy1uZE84LVF5UXVfenBrZmhUQzcxSlNUMUVITUswb3Q3VDNvX2Q1MmUwMzhOdWY3YzR3QQ?oc=5",
+     "source": "Khmer Times",
+     "published": "2026-12-13T17:17:44+00:00"
+    },
+    {
+     "id": "3c7e318226",
+     "headline": "Can Cambodia’s New MSME Roadmap Fix the Small Business Finance Gap?",
+     "summary": "A new roadmap has been introduced to tackle systemic financing hurdles facing micro, small, and medium enterprises across the Kingdom.",
+     "why": "Better SME financing frameworks directly impact the ground-level client base looking for setup and advisory support.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb2NzMnduNTM1UER4U1RtMFJBOTlFTUltNVNhSkpSWElrQzdEQjRRVFhXczV5ZXZhZXZVZ1RuZ0FVMncxelNiOHR5al9TY0xxRXlETml3SGRTVHo0TGxXazZsRHNBMFhyQ1FrSk5tUFRwc0NRZGhrdFJ1bHdHZjFXTTlndW5PZXBvbjFkZDhGZUhqS1cwUTRjUmNvMWNfRlU0cXBYZG1nd0g?oc=5",
+     "source": "Khmer Times",
+     "published": "2026-12-13T17:16:46+00:00"
+    },
+    {
+     "id": "cb2ea4fbb3",
+     "headline": "Almost 400 Scam Centres Closed in Cambodia This Year",
+     "summary": "Authorities report that nearly 400 illegal scam operations have been shut down across the country over the course of the year.",
+     "why": "Ongoing cleanup of rogue operators helps improve the country's broader international business reputation.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeEhsTnlBd3d2NGZJRnEzY1hIeThMaDItR1BKYVhQX2F1dXRiLXp3OTVfT3VndVdzUjEwdzB6ZGxldUpiWnp5TlhDZUhJdlROZnk0VHJqUi1JSXd3MFdka0dQaGtjMzh3bWNTYWF4cmtqeWowTlU1ZFRkYllWLS1oTHhyWGF1MmtvMmpNaS04bHNqWFdEdTBj?oc=5",
+     "source": "Khmer Times",
+     "published": "2026-12-13T04:43:38+00:00"
+    }
+   ]
+  },
+  {
+   "id": "food",
+   "title": "Food & F&B",
+   "kicker": "Food",
+   "intro": "Supply chain trends, packaging forecasts, and shifting consumer habits in F&B.",
+   "stories": [
+    {
+     "id": "f1c9411243",
+     "headline": "Cambodia's Bacchus Distributor Partners with Seoul Dairy as Competition Grows",
+     "summary": "The local distributor for Bacchus is joining forces with Seoul Dairy Cooperative as competition heats up in the domestic beverage market.",
+     "why": "Fierce competition in local distribution requires constant brand and product portfolio upgrading.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wZll4TlV1WXgwbm1EUUN5WXpmRUZ1c0J1eDRaaGYxOW12ZjI3MmNUWUt6X0xCeFEzcjZScDZGbVB1dk43a2s1ZUJaLXdYaXFRcnFDZG41Z255MWRaZnAyemFFTU5iekhPRFZTWEF2b1dvN2lzNXdaQWRMclNkY03SAZMBQVVfeXFMTWdzd3paV1RacGdBSkdvaWFaZC1ocTl5UVlKTC1ON2FWNXRKbzdDanpveWJjelFnTlB6RHpvdkw0aVFNZVh5c0EyYldoQW5jSnRMajJDS054QzVtXzVxd0ZaOGVvXzY0R0FfY2NnWmhURV9lVF9XeS1LQWxqX0p0QXZIMDNDbk5TSEJoWk41WFNXTG1R?oc=5",
+     "source": "Chosunbiz",
+     "published": "2026-12-13T21:00:00+00:00"
+    },
+    {
+     "id": "41d93d88a7",
+     "headline": "Whole Foods Highlights Key Food Trends Set to Shape 2027",
+     "summary": "Retail analysts have released projections detailing the emerging flavor profiles and specialty ingredients expected to dominate grocery shelves next year.",
+     "why": "Spotting consumer shifts early is essential for anyone tracking retail product innovation.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMHFJT2VUeFlwQndnVXVTZGttTWo2NmFSSjZ1Tmw4bVpuUnRUQmhKU24zVkd4TDNEcDRjV1pqSVhJYlI3QU14ck40M05FMWFZVGRta245Tmh0YWZ2VDByaGhMbmxjd0pFV0hKaFVqN0pCQktNZkdPS2JtSEFFRVlLZDhXRDNnQ0dPM29DNk9QcjlNa3NVUVRWYjZDSmtZV1k?oc=5",
+     "source": "Sporked",
+     "published": "2026-12-12T17:39:55+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI",
+   "kicker": "Artificial Intelligence",
+   "intro": "Autonomous agents are moving past simple chat into multi-step physical execution and code restructuring.",
+   "stories": [
+    {
+     "id": "17d5598f52",
+     "headline": "GPT-6.3 Astra Learns Microfilm Scanning in 20 Minutes",
+     "summary": "OpenAI's latest model independently learned to operate a physical microfilm scanner using Computer Use, managing focus, zoom, and file organization.",
+     "why": "Real-world physical agency and tool use are crossing from lab demos into practical execution.",
+     "deep_dive": "OpenAI's GPT-6.3 Astra demonstrated autonomous operation of a physical microfilm scanner by processing visual feedback and controlling software interfaces directly. The system completed the workflow at 3.7 seconds per page with zero prior custom programming for the specific hardware. This highlights how vision-language models equipped with Computer Use can bypass legacy API integration limits by interacting with systems the way humans do.",
+     "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
+     "source": "The Decoder",
+     "published": "2026-12-13T14:35:39+00:00"
+    },
+    {
+     "id": "50a2914aad",
+     "headline": "Nvidia’s Nanolize Uses AI Agents to Rebuild Bloated Codebases",
+     "summary": "Nvidia Research introduced Nanolize, a framework where AI agents rebuild open-source software projects with 45 to 59 percent less code while maintaining full functionality.",
+     "why": "A massive look ahead for automated codebase refactoring and technical debt reduction.",
+     "deep_dive": "Nanolize deploys a strict adversarial separation by keeping the agent writing the code entirely isolated from the agent designing the test suite. This architectural firewall prevents the generation agent from gaming the test metrics, forcing true functional compression. The result is dramatically leaner codebases that retain full operational parity.",
+     "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
+     "source": "The Decoder",
+     "published": "2026-12-13T15:08:42+00:00"
+    },
+    {
+     "id": "59d26c23f9",
+     "headline": "Study Finds Top AI Labs Rely on the Same Small Group of Data Suppliers",
+     "summary": "A new arXiv study reveals that OpenAI, Google, and Anthropic source their training data from a surprisingly concentrated group of shared suppliers.",
+     "why": "A single bottleneck or data tampering incident at a major supplier like Scale AI could create downstream shocks for all major frontier model developers.",
+     "deep_dive": "",
+     "url": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/",
+     "source": "The Decoder",
+     "published": "2026-12-12T12:20:45+00:00"
+    }
+   ]
+  },
+  {
+   "id": "singapore",
+   "title": "Singapore",
+   "kicker": "🇸🇬 CNA",
+   "intro": "Policy updates, leadership travel, and cyber security incidents in the city-state.",
+   "stories": [
+    {
+     "id": "4f6cd7b82f",
+     "headline": "PM Wong to Visit US for G20 Summit in Miami",
+     "summary": "Prime Minister Lawrence Wong is heading to the US to attend the international forum and hold bilateral meetings.",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://www.channelnewsasia.com/singapore/prime-minister-lawrence-wong-g20-miami-6712746",
+     "source": "CNA Singapore",
+     "published": "2026-12-13T10:00:04+00:00"
+    },
+    {
+     "id": "e9c59772b3",
+     "headline": "Green Energy Rules for New Data Centres Help, but Fall Short of Complete Sustainability",
+     "summary": "Experts note that while new data centers must source half their capacity from low-carbon energy, cooling and supply chains still exact a toll.",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://www.channelnewsasia.com/singapore/data-centre-sustainable-green-electricity-low-carbon-6604601",
+     "source": "CNA Singapore",
+     "published": "2026-12-13T22:00:00+00:00"
+    },
+    {
+     "id": "1bb8b68b34",
+     "headline": "Sgcarmart and MyCarForum Hit by Cyber Breach",
+     "summary": "Automotive portals Sgcarmart and MyCarForum suffered a data breach compromising user names, phone numbers, and vehicle registration numbers.",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://www.channelnewsasia.com/singapore/sgcarmart-mycarforum-cyber-breach-data-cybersecurity-6713281",
+     "source": "CNA Singapore",
+     "published": "2026-12-13T13:11:56+00:00"
+    },
+    {
+     "id": "2cc2757817",
+     "headline": "Eight New Pop-Up Spaces for Migrant Workers to Open in December",
+     "summary": "The Ministry of Manpower is rolling out new recreational and social spaces for migrant workers starting this month.",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://www.channelnewsasia.com/singapore/migrant-workers-pop-up-ministry-manpower-6712741",
+     "source": "CNA Singapore",
+     "published": "2026-12-13T09:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "title": "Business & Markets",
+   "kicker": "Money",
+   "intro": "Wall Street debates equity washouts while value stocks rally past tech.",
+   "stories": [
+    {
+     "id": "76a8b65b76",
+     "headline": "Value Stocks Outperform High-Growth Firms by Widest Margin Since 2000",
+     "summary": "As the artificial intelligence trade faces a pullback, investors are rotating aggressively back into old-economy stalwarts and value equities.",
+     "why": "A major sentiment shift away from pure tech multiples toward cash-flowing traditional businesses.",
+     "deep_dive": "",
+     "url": "https://www.wsj.com/finance/stocks/value-stocks-are-outperforming-high-growth-firms-by-widest-margin-since-2000-2704d28e?mod=rss_markets_main",
+     "source": "WSJ Markets",
+     "published": "2026-12-13T00:00:00+00:00"
+    },
+    {
+     "id": "a2fe4bd7f5",
+     "headline": "Wall Street Strategists Warn Deeper Selloff Needed for Stock Rebound",
+     "summary": "Market analysts are arguing that a more thorough market washout is necessary before equities can establish a durable bottom.",
+     "why": " Broader market volatility sets the tone for risk assets across the board.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQejJ2VlRkdWVnVWE5MnFzR2dYZ2JMOFFzVk5Qc0hhZE9kWnNiYmRtVHF6MGpsVnVjdHFHSU0xc0s2U3h3NHZZUXA2Tk4wb3FpTEQtUEF4T0pKUWVleTAxb3lnSUhDVWRvdmRpbE1TWkFIaDRnRTljRE1qWWpfbm90NF84SGJuWGMycGN4Y3BrV21hNE1rWGdmOS1oUzd1dUlIdFBnbE9Ia1VMV19EeFF0WEpB?oc=5",
+     "source": "Bloomberg",
+     "published": "2026-12-13T16:00:00+00:00"
+    },
+    {
+     "id": "0d5d338beb",
+     "headline": "Fed's Kashkari Sees No Current Signs of an AI Bubble",
+     "summary": "Federal Reserve official Neel Kashkari has stated he does not currently observe systemic bubble characteristics within the broader artificial intelligence sector.",
+     "why": "Important regulatory and monetary policy context for tech investment trends.",
+     "deep_dive": "",
+     "url": "https://www.channelnewsasia.com/business/feds-kashkari-says-he-not-seeing-signs-ai-industry-bubble-6713481",
+     "source": "CNA Business",
+     "published": "2026-12-13T16:46:20+00:00"
+    }
+   ]
+  },
+  {
+   "id": "sports",
+   "title": "Sport",
+   "kicker": "Sport",
+   "intro": "Hockey updates and Premier League preview action.",
+   "stories": [
+    {
+     "id": "6b67fbb57e",
+     "headline": "Marco Rossi's Late Goal Lifts Canucks Over Kings, Snapping Nine-Game Skid",
+     "summary": "A late tally by Marco Rossi secured a 3-2 victory for Vancouver over Los Angeles, finally halting a painful nine-game losing streak.",
+     "why": "A rare sigh of relief for long-suffering fans weathering a rough rebuilding stretch.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdHRLZFhPNjNYdnhRMzY1SEljb2FLNlVzWGJhNzB2RWxwTlh5eDJwOTdKTjZSNXNsalpYNWtHLUFqRlFVVHdORHU3UTFjNTh5bi1kei1jS2NXalhadE9tb1dYYTB3WS1RUk00QW1WN3VlSlN2dXBYaF9tWHA1bnVJZjZMQWc3WWtQMUVlTS1lRll1SW1KWjB1eTYwS1liWVdZSlFn?oc=5",
+     "source": "Plainview Herald",
+     "published": "2026-12-13T15:01:58+00:00"
+    },
+    {
+     "id": "79183ff4f3",
+     "headline": "Reports Suggest Former Canucks Star Quinn Hughes Linked to Further Movement",
+     "summary": "Fresh NHL reporting indicates former Vancouver standout Quinn Hughes continues to draw intense trade and roster speculation.",
+     "why": "Keeping tabs on former franchise cornerstones during a heavy structural rebuild.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZ2hxSllzS1JpUE1nWEpZWXA0bkdyNjZ5SnRJeEpzeU9yRVhHS1h1UktscFFmT3JtYUhKbEtMUE1HM1RZMWZZNU95WHBQaGVzS0VvcmtDQ1NXclJ3bUFhbWZwVkZxV2xiQ1hhNVYyWkd4SS1wLU5xbzhZb0hVaEZtNjltWmlvc2RrTzZ1SGREUko?oc=5",
+     "source": "Daily Hive",
+     "published": "2026-12-13T16:40:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fitness",
+   "title": "Run & Train",
+   "kicker": "Fitness",
+   "intro": "New shoe drops and regional sportswear retail expansions.",
+   "stories": [
+    {
+     "id": "2dac7ac4ff",
+     "headline": "New Balance Rebel v6 Multi-Tester Review Praises Speed",
+     "summary": "Reviewers highlight New Balance's latest iteration of the Rebel line as a nimble, responsive daily trainer built for picking up the pace.",
+     "why": "Good context for lightweight daily trainer options.",
+     "deep_dive": "",
+     "url": "https://www.roadtrailrun.com/2026/12/new-balance-rebel-run-v6-multi-tester.html",
+     "source": "Road Trail Run",
+     "published": "2026-12-13T19:01:27+00:00"
+    },
+    {
+     "id": "b5ad0cf944",
+     "headline": "Agilitas Sports to Launch High-End Multi-Brand Retail Concept 'The KIT'",
+     "summary": "Agilitas Sports is preparing to roll out 'The KIT', a new high-end multi-brand sportswear retail chain aimed at performance consumers.",
+     "why": "Retail expansion in the Asian sportswear market worth watching.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTmtDaTdPRmdURWpQRGdlRVdxd2RRNGdhd0J6Tk1mVTJ1YzRWU3J6cFNnWjZ2X0wxcWxxUDRna3F3UGxHd2RNOGg1cXFqV2J4MG5pT3ItQmotY0l3YXV2SjFyNy1VWWdTaUZGcWRVcnNuWVlMN3hmeFZjUmJfSEhwMjB6TnJpbDFRQU9vWndkaEdsQ1ZGTmswOVk2Y2R1MThPZnMyOUJJN1pyRm9hWFhDeERPeFZTLXI4dnB0T1d0VGJVVHlSX3hn0gHUAUFVX3lxTE9wMmdtX2JIYUd3UUllT1NJOHl5d0tKQkloV2ZmalJjR2w2YXBXc1RWWVdHcVZjRTkyLTZFSHRZN2I0eEVjU1huMnAzY3kxaFFxWHl1dHlGaWZtbmt5WWdqUzdTXzlzN0RKc0ROaFc3bTI3VHotcjA2RkxvNFZBQVJkdUlDMGtsMmFnYUZMWnUzRFdnMkQ3Z1MzX0F1YlRjaFlEVkxQQ2JMOEF1dHdwV3laRVZvSEZQb1dtZll5eU1SWGtPZzIxTk5Ga1RiSHJEMlZGeXYx?oc=5",
+     "source": "Fortune India",
+     "published": "2026-12-12T13:59:32+00:00"
+    }
+   ]
+  },
+  {
+   "id": "offduty",
+   "title": "Off Duty",
+   "kicker": "Films, Games & Travel",
+   "intro": "Marvel cinematic universe countdowns and streaming premieres.",
+   "stories": [
+    {
+     "id": "e7a6d757ba",
+     "headline": "Marvel Studios Shares Final One-Month Countdown and Posters for Avengers: Doomsday",
+     "summary": "Marvel has dropped fresh promotional posters and a one-month countdown for the upcoming release of Avengers: Doomsday.",
+     "why": "Essential viewing timeline markers for sci-fi and franchise fans.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5jbEcwQkI1MEVjREwtRXNFcTQ2NE1MUDNBZWJNU2Fhc010UzVXVWhRWHNKVWFNUjBCVk1ENDBFVFZQRmoxdy1MMFJaUk9VWmpp?oc=5",
+     "source": "Digg",
+     "published": "2026-12-13T19:17:35+00:00"
+    },
+    {
+     "id": "4288254bb5",
+     "headline": "Iman Vellani Confirmed to Return as Ms. Marvel in 'Avengers: Doomsday'",
+     "summary": "Official casting updates confirm Iman Vellani will reprise her role as Ms. Marvel in the upcoming ensemble epic.",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSkJyeTJKTmJSQldRb0NPalBXTWxpa0FXN3ZwNkNUUDB6SmpjMzRyM3hGbzJtNnFqaFpjNlpCb19NWTZ0UUhqNHJoaGpBMUN3WURjcnViWFVyNGN5Si1rUk5hTWJ4blc0MjluTUVvTm1jU1RIbEpRMDJXRTNfU1FfdjhDTWZLNjJmdG4zN1REV2VobDZVVWxDXw?oc=5",
+     "source": "WDW News Today",
+     "published": "2026-12-13T00:31:45+00:00"
+    }
+   ]
+  }
+ ],
+ "editor_model": "gemini-2.5-flash",
+ "date": "2026-12-14",
+ "date_label": "Monday 14 December 2026",
+ "edition_name": "The Morning Edition",
+ "tagline": "Nick's daily read: EV, diamonds, business, food, AI, sport",
+ "goatcounter": "",
+ "generated_label": "14 Dec 05:11 +07",
+ "data": {
+  "sports": [],
+  "weather": [
+   {
+    "name": "Phnom Penh",
+    "hi": 34,
+    "lo": 26,
+    "rain": 69,
+    "label": "Drizzle",
+    "icon": "🌦️"
+   },
+   {
+    "name": "Singapore",
+    "hi": 32,
+    "lo": 24,
+    "rain": 100,
+    "label": "Showers",
+    "icon": "🌧️"
+   },
+   {
+    "name": "Vancouver",
+    "hi": 6,
+    "lo": 3,
+    "rain": 93,
+    "label": "Mixed",
+    "icon": "🌡️"
+   }
+  ],
+  "crypto": [
+   {
+    "label": "BTC",
+    "price": 47797,
+    "change": -0.39
+   },
+   {
+    "label": "ETH",
+    "price": 1472.51,
+    "change": 0.36
+   }
+  ],
+  "fx": [
+   {
+    "label": "USD/SGD",
+    "price": 1.296333
+   },
+   {
+    "label": "SGD/USD",
+    "price": 0.7714067295980277
+   },
+   {
+    "label": "USD/KHR",
+    "price": 4097.064732
+   }
+  ],
+  "indices": [
+   {
+    "label": "S&P 500",
+    "price": 7066.169921875,
+    "change": 0.28
+   },
+   {
+    "label": "Nasdaq",
+    "price": 23587.9609375,
+    "change": 1.09
+   },
+   {
+    "label": "Hang Seng",
+    "price": 22227.41015625,
+    "change": -0.88
+   },
+   {
+    "label": "Brent",
+    "price": 83.04000091552734,
+    "change": -7.92
+   }
+  ],
+  "podcasts": [
+   {
+    "show": "The Journal (WSJ)",
+    "title": "Mamdani vs. Amazon",
+    "url": "https://video-api.wsj.com/podcast/rss/wsj/the-journal",
+    "summary": "The New York City Council and Mayor Zohran Mamdani are moving forward with a bill that stands to upend Amazon’s delivery business in the nation’s largest city. WSJ’s Isabella Simonetti explains how the mayor is creating a playbook for…",
+    "date": "2026-12-11"
+   },
+   {
+    "show": "Business Daily (BBC)",
+    "title": "Can China win the AI race without advanced chips?",
+    "url": "http://www.bbc.co.uk/programmes/w3ct8ggx",
+    "summary": "As the United States tightens restrictions on exports of advanced AI chips, China is backing robotics, drone taxis and other high-tech industries in a bid to stay ahead. Ed Butler examines whether these advances can offset US controls and…",
+    "date": "2026-12-13"
+   }
+  ],
+  "headlines": [
+   {
+    "outlet": "Wall Street Journal",
+    "items": [
+     {
+      "title": "One Company Has Cracked the Code to Selling Luxury Online",
+      "url": "https://www.wsj.com/business/retail/one-company-has-cracked-the-code-to-selling-luxury-online-4d69fc84?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "‘Dunesday’ Is Coming and Movie Theaters Are Preparing for an Invasion",
+      "url": "https://www.wsj.com/business/dunesday-is-coming-and-movie-theaters-are-preparing-for-an-invasion-2ad52356?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "Vance Urges Executives to Share Wealth With Workers",
+      "url": "https://www.wsj.com/business/vance-urges-ai-executives-to-share-wealth-with-workers-25d29196?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "PepsiCo’s Board Considers Replacements for CEO Ramon Laguarta",
+      "url": "https://www.wsj.com/business/retail/pepsicos-board-considers-replacements-for-ceo-ramon-laguarta-8074760a?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "StubHub Rewrites the Rules for Customers Who Complain",
+      "url": "https://www.wsj.com/business/stubhub-rewrites-the-rules-for-customers-who-complain-2215a8d6?mod=pls_whats_news_us_business_f"
+     }
+    ]
+   },
+   {
+    "outlet": "New York Times",
+    "items": [
+     {
+      "title": "31.5 Million Nutribullet Blenders Are Recalled After Reports of Cuts and Burns",
+      "url": "https://www.nytimes.com/2026/12/13/business/nutribullet-blender-recall.html"
+     },
+     {
+      "title": "Teens’ Retort to All Things Untrue or Uncool: ‘That’s A.I.’",
+      "url": "https://www.nytimes.com/2026/12/13/business/thats-ai-teens.html"
+     },
+     {
+      "title": "The C.E.O. Who Eats Ice Cream All Day Thinks You Should, Too",
+      "url": "https://www.nytimes.com/2026/12/13/business/magnum-ice-cream-unilever-ben-and-jerrys.html"
+     },
+     {
+      "title": "Scammers Use A.I. to Turn Holiday Shopping Into Big Paydays",
+      "url": "https://www.nytimes.com/2026/12/13/business/holiday-shopping-fraud-ai.html"
+     },
+     {
+      "title": "A Federal Ban on Hemp Sales Is in Effect: Here’s What to Know.",
+      "url": "https://www.nytimes.com/2026/12/12/business/hemp-ban-edibles-beverages.html"
+     }
+    ]
+   },
+   {
+    "outlet": "CNBC",
+    "items": [
+     {
+      "title": "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows",
+      "url": "https://www.cnbc.com/2026/12/13/corruption-trump-democrats-cnbc-poll.html"
+     },
+     {
+      "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+      "url": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html"
+     },
+     {
+      "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
+      "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html"
+     },
+     {
+      "title": "What is neuralese? Why Microsoft is worried about how AI agents communicate",
+      "url": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html"
+     },
+     {
+      "title": "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
+      "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html"
+     }
+    ]
+   },
+   {
+    "outlet": "CNA",
+    "items": [
+     {
+      "title": "Commentary: The horribly high cost of jerks at work",
+      "url": "https://www.channelnewsasia.com/commentary/bad-boss-colleague-bully-toxic-workplace-cost-6712871"
+     },
+     {
+      "title": "Boeing signs deals with Vietnamese carriers, Bloomberg News reports",
+      "url": "https://www.channelnewsasia.com/world/boeing-signs-deal-vietnamese-carriers-6713581"
+     },
+     {
+      "title": "Boeing signs deals with Vietnamese carriers, Bloomberg News reports",
+      "url": "https://www.channelnewsasia.com/business/boeing-signs-deals-vietnamese-carriers-bloomberg-news-reports-6713571"
+     },
+     {
+      "title": "Fed's Kashkari says he is not seeing signs AI industry is a bubble",
+      "url": "https://www.channelnewsasia.com/business/feds-kashkari-says-he-not-seeing-signs-ai-industry-bubble-6713481"
+     },
+     {
+      "title": "India tightens SIM-binding rules for messaging apps like WhatsApp in new setback",
+      "url": "https://www.channelnewsasia.com/business/india-tightens-sim-binding-rules-messaging-apps-whatsapp-in-new-setback-6712096"
+     }
+    ]
+   }
+  ]
+ },
+ "health": {
+  "ok": 77,
+  "failed": {}
+ },
+ "stats": {
+  "candidates": 241,
+  "sources_ok": 77
+ }
+}
