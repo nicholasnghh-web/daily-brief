@@ -1,0 +1,618 @@
+{
+ "mode": "gemini",
+ "cover": {
+  "headline": "OpenAI Launches 'Skydive' For Live Video Screen Control",
+  "dek": "OpenAI's new feature skips screenshots for a live feed on macOS, bringing faster execution to agentic workflows.",
+  "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+  "source": "The Decoder",
+  "section": "ai"
+ },
+ "take": "The tech stack is moving toward live-feed agents and real-time execution, and the macro environment is tightening up as central bank hawkishness rattles equities. Keep an eye on regional supply chains and currency shifts in Southeast Asia while building out your automation pipelines.",
+ "telegram": [
+  {
+   "text": "OpenAI launched Skydive to let ChatGPT control computers via a live video feed rather than static screenshots.",
+   "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/"
+  },
+  {
+   "text": "China is shifting its automobile consumption tax to the retail stage starting in 2027 to boost domestic demand.",
+   "url": "https://cnevpost.com/2026/12/14/china-reforms-car-consumption-tax-collection/"
+  },
+  {
+   "text": "AWS and the EDB signed an MOU to add 100MW of new data centre capacity in Singapore.",
+   "url": "https://www.channelnewsasia.com/singapore/aws-expand-data-centre-capacity-ai-adoption-mou-6714666"
+  },
+  {
+   "text": "Cambodia collected over $6.31 billion in tax and customs revenue in the first 11 months of 2026.",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMkFtd01vRE5CRkxhWUprbm0tZmJvMW56S21Wbjh5WHNfdl9Rd1FoN1ZIQUhXNnJMcExmaG5GLVVGaFdFeHhRb2J3ZUpMMUtIZktWRF9mVVNQX2IzWWVuWmJCMzJhWW02LW56MUxyTzJZNUw4bnhXTzRHMUFQRUVlaVZ3OVBVU0JCZUtvMnRrWUV1UXczMUczTlA3WFlCMEFtYVlWcUNzSlVCUHRlbTJWeXNVeGR4d2lmZkIzc2lpX2diZw?oc=5"
+  },
+  {
+   "text": "US stocks slid as tech fears and a hawkish Fed outlook cast a long shadow over Wall Street.",
+   "url": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-tech-fears-fed-outlook-cast-long-shadow-343d9dfa?mod=rss_markets_main"
+  },
+  {
+   "text": "Xtep launched its 2000km Gen 6 plate-free speed training shoes to bring race-day tech to daily runs.",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSjVNd2V1d2pCbGhOWHZEQVZvLWhRem85NnBjckVxWE9mTzNJNGZHYjRoVDMwaVFJYzZCTDVacy1xYUtxaWlrX3NTOHc0ajZyWm5KVTZfUWpkd1lqX0pEdW9uZGZ5VUtkV2FvVnVrZExJWDE1UUVSOEtDWW9UcEtVTm1qcUJIQ05URXpnWEE2cW9EaEJmcEUxN1VKc9IBoAFBVV95cUxPTUxNOWIweUZncnl6MHVpejhPMWZoS2RHM0xnakhhamNEOGJHZ0J1VDNYeFZDTms3YjdzYnBMTlBSUy1iY2VTX3FKbTJaVGtnN1lXal9NNnlTY29aNGtndldONzFIcm5NQ081Zlc0aEZKWVFfVmVNY0JsTFUzRG03SVppNFVQbHhQUnZ2MEpsR2RHZnFJcFhWWU40SEE1YnlV?oc=5"
+  }
+ ],
+ "singapore": [
+  {
+   "text": "AWS is working with EDB to add 100MW of new data centre capacity in Singapore.",
+   "url": "https://www.channelnewsasia.com/singapore/aws-expand-data-centre-capacity-ai-adoption-mou-6714666"
+  },
+  {
+   "text": "Over 47,800 Parking.sg records were accessed in a recent security breach.",
+   "url": "https://www.channelnewsasia.com/singapore/cna-now-dec-14-live-blog-parking-sg-data-breach-6710916"
+  },
+  {
+   "text": "HDB is seeking approval to write off S$970,000 in under-collected season parking fees due to structural lapses.",
+   "url": "https://www.channelnewsasia.com/singapore/ago-report-hdb-season-parking-6715436"
+  },
+  {
+   "text": "Seven men were arrested and S$490,000 in duty-evaded cigarettes were seized hidden inside fresh carrot boxes in Tuas.",
+   "url": "https://www.channelnewsasia.com/singapore/duty-unpaid-cigarettes-customs-fresh-carrots-6714156"
+  }
+ ],
+ "canucks": "The Canucks are sliding, which means another winter of hoping management remembers how to build a defense.",
+ "markets_line": "S&P 500: 6,984.58 (-1.15%) | Nasdaq: 23,308.75 (-1.18%) | Hang Seng: 22,227.41 (-0.88%) | Brent: $84.52 (-0.29%) | BTC: $46,385 (-2.81%) | ETH: $1,424.48 (-3.08%)",
+ "sections": [
+  {
+   "id": "ev",
+   "title": "Charge+ & EV",
+   "kicker": "Charging",
+   "intro": "Megawatt chargers hit Western markets while tax reforms reshape local auto demand.",
+   "stories": [
+    {
+     "id": "62e9c3b262",
+     "headline": "China Reforms Car Consumption Tax Collection to Boost Retail",
+     "summary": "China will shift the collection of automobile consumption tax from production and import stages to the retail stage starting in 2027. The move aims to incentivize local governments to promote consumption rather than just factory attraction.",
+     "why": "Directly impacts the broader automotive and EV distribution landscape in our primary manufacturing and export hub.",
+     "deep_dive": "",
+     "url": "https://cnevpost.com/2026/12/14/china-reforms-car-consumption-tax-collection/",
+     "source": "CnEVPost",
+     "published": "2026-12-14T08:33:27+00:00"
+    },
+    {
+     "id": "960c585bae",
+     "headline": "BYD and Be.EV Plan UK Flash Charging Rollout with 1,500kW Chargers",
+     "summary": "BYD is bringing ultra-fast 1,500kW five-minute EV chargers to 300 UK sites in partnership with Be.EV, starting in Manchester. This push matches similar high-power infrastructure announcements across international markets.",
+     "why": "Shows the relentless hardware escalation in ultra-fast charging tech that network operators must benchmark against.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcXBQOUpGdDJWQlJyNW15VndsU1JsU1RPWjNWR2RPN2RUcE85aWZvaWw1OTZsSnotNHJKMVpsaWRJb3VRSmh0VzVSSGhTb1dTdkhPQnowUnNnUmpzQ3g0TFZmTUc1a2lYdUYtT3VIOHRsRkxSZ1Q2c2ZXWDZBSkdFUFREYXc0TVpPUXVCSlcwaEdyVGVncEt6b3g1SXNXaktsV3R0aWlnZWJEc0R4OHBDcmdrQW9PeEZOdlhOS3UtNXM5VzdGWEF5T1dEYnZOMWdw?oc=5",
+     "source": "BBN Times",
+     "published": "2026-12-14T11:12:24+00:00"
+    },
+    {
+     "id": "f3913b53ba",
+     "headline": "CATL and Changan Join Forces on Battery Swapping for One Million Cars",
+     "summary": "CATL and Changan are teaming up to scale a massive battery-swapping network targeted at one million vehicles. The collaboration aims to standardize swap architecture across multiple vehicle models in China.",
+     "why": "Highlights the growing dominance of battery swapping as a viable alternative to ultra-fast plugs for commercial and passenger fleets.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQWZJeGdlak9MV2lHZ09hVFBMcnpMRW1GbmtxWUtBa0piWWxNTVNtR3FUTlJPcktrZ3BGZmJKdktpaEtYeHZVYjFEbjltQUc5Wm5TYXJ2RHZZdFZxUFNFSldIcURqUUkzRVF1WUZGZGRkaHh5Z3A4WEFsSEFFZ0tCaDN2RFAwMUlQYVp1VW8tSQ?oc=5",
+     "source": "electrive.com",
+     "published": "2026-12-14T13:30:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "diamonds",
+   "title": "Lab-Grown Diamonds",
+   "kicker": "Diamonds",
+   "intro": "Production capabilities expand globally as regional hubs look for new tech integration.",
+   "stories": [
+    {
+     "id": "414fb4373c",
+     "headline": "ABD Diamonds Strengthens Global CVD Manufacturing Capabilities",
+     "summary": "ABD Diamonds is scaling its advanced Chemical Vapor Deposition manufacturing capabilities to capture a larger share of the global lab-grown market. The firm is also laying groundwork for flagship retail showrooms.",
+     "why": "Keeps us sharp on how tier-one wholesale competitors are positioning their upstream CVD production and downstream retail brands.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNZVlVUkxNX2hybWVYWFRLeWEyNFg5YWF1RUFMSHgzNHRwam9rT3plSGdRcXZOc0lDcXlRMmgxQzlmcC1zV0x4ZlZQU0JMd2VhWWROZUk5MHZvWXk2Y0l5ZGVVeUN1NGZEdlNYbzdUWENLV2tncjBKSC1VdnVUZTktSWJfLXFfbFJtQVFWdmVwLWZqenZpdUgxZW55NFhyZnNra0pUS1dMTDI2R2dvVVFHVHRaM0Z3VktPMkxKcDVFVjFOQkFzNktOYUtDVlNRNG5zc3VSWDloeXVydFZ3ZjRqTDc3SzUtdURWcGUzdnptZHpjZjJDZHhPLXNNVmF1dDJ0ZVhkY0dB0gGKAkFVX3lxTE9kSmtNYTVqVHVrRGdzdjdvMUpOaVU3WDRGVWlTLVljejdMRzNlQnMwZGdsRTI4YTE3ejQ2MmVseFNpTmVVYXdWZml1UDd1M2dVWUhBYjd1dmt4WS1TR1NYVi0wb1l4TmhuUG9XSGRBR3VBMllsTURFU2JLRk9fbEhSN1hRREhLOXBrU1IzbzlyOXhLLXdBeTg1YjVyN2NGdk16QlZ2bWlWX3N3YVZ1cjRMZF9nVXlSdWtGMWoxa0o3dTNrc0M3N0lCWGFSVll0MGVIRnl2VzJzWE9UUGNUMkxDMXQwbkIzYWozQkZIeTRFQWpVUjU0d2l3X1dGc3lNUnJLX2NvYi1LOGlB?oc=5",
+     "source": "The Tribune",
+     "published": "2026-12-14T12:32:52+00:00"
+    },
+    {
+     "id": "421b7a0b4d",
+     "headline": "Kara Raises $8.2 Million to Cool AI Chips with Lab-Grown Diamonds",
+     "summary": "Kara has closed an $8.2 million funding round to utilize the thermal conductivity properties of lab-grown diamonds for high-performance AI chip cooling. The startup aims to solve thermal bottlenecks in dense server architectures.",
+     "why": "A fascinating cross-over application for synthetic diamond material outside of traditional jewelry and wholesale.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaTEzRlRzWDdaWHZNdElSSjRJanh0bm92c2JDV0pwbVVCa0VkMXJyZXNETDlVNm0yQTlDRVFudzNjaDdfdHRqYTlpenpLODYxV09RUWRQdzJRTFBvSnI0N0pHNjFGWm8tYmh2VmdLY2VZcHJPNnBrOHc5VUFfVWZOeG5TTExLVmliSW1ZdElfTmhMRWY1Q2lEZFIxZWdXTWFtd1I4RnlfZ1k0SUE?oc=5",
+     "source": "NewsBytes",
+     "published": "2026-12-14T17:38:09+00:00"
+    },
+    {
+     "id": "aec54e91ad",
+     "headline": "Gujarat Government Plans New Lab-Grown Diamond Incentives",
+     "summary": "The Gujarat state government is drafting targeted policy incentives to support the local lab-grown diamond manufacturing ecosystem. The support package aims to secure India's dominance in cutting, polishing, and reactor technology.",
+     "why": "Directly impacts regional supply chains, machinery sourcing, and cost structures for rough material production.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sNVJGNkRnQlFCbmNPOWNDVXpKV0MwSHZEYV8tX3lhbDlGTUw3eDBoOVB3VjNZV0hNU3RKQ1RRY19uaHNmZGE4R1lreHh5N2xMU1B0REZwYy14a0E?oc=5",
+     "source": "IDEX Online Diamond Index",
+     "published": "2026-12-13T12:14:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "title": "Cambodia & Singapore Business",
+   "kicker": "Markets & Policy",
+   "intro": "Regional infrastructure deals and trade corridors advance across Southeast Asia.",
+   "stories": [
+    {
+     "id": "fc454f3be8",
+     "headline": "Cambodia Collects Over $6.31 Billion in Tax and Customs Revenue in 11 Months",
+     "summary": "Cambodia's General Department of Taxation and General Department of Customs pulled in over $6.31 billion in the first 11 months of 2026. The robust figures underline continued economic activity despite global headwinds.",
+     "why": "A reliable macro indicator for local commercial liquidity and government enforcement trends.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMkFtd01vRE5CRkxhWUprbm0tZmJvMW56S21Wbjh5WHNfdl9Rd1FoN1ZIQUhXNnJMcExmaG5GLVVGaFdFeHhRb2J3ZUpMMUtIZktWRF9mVVNQX2IzWWVuWmJCMzJhWW02LW56MUxyTzJZNUw4bnhXTzRHMUFQRUVlaVZ3OVBVU0JCZUtvMnRrWUV1UXczMUczTlA3WFlCMEFtYVlWcUNzSlVCUHRlbTJWeXNVeGR4d2lmZkIzc2lpX2diZw?oc=5",
+     "source": "Construction & Property News",
+     "published": "2026-12-13T23:55:41+00:00"
+    },
+    {
+     "id": "88798539c4",
+     "headline": "AWS Working to Add 100MW of New Data Centre Capacity in Singapore",
+     "summary": "Amazon Web Services and the Singapore Economic Development Board have signed an MOU to allocate land and resources for 100MW of new data center capacity. The expansion comes as tech firms ride the ongoing enterprise AI wave.",
+     "why": "Reinforces Singapore's position as the premier regional data hub for heavy infrastructure and cloud computing.",
+     "deep_dive": "",
+     "url": "https://www.channelnewsasia.com/singapore/aws-expand-data-centre-capacity-ai-adoption-mou-6714666",
+     "source": "CNA Singapore",
+     "published": "2026-12-14T09:08:00+00:00"
+    },
+    {
+     "id": "c5346777e2",
+     "headline": "Phnom Penh Autonomous Port Revenue Rises 18%",
+     "summary": "The Phnom Penh Autonomous Port reported an 18% increase in revenue for the year, driven by steady growth in container throughput and regional cargo movement. The port continues to upgrade capacity to handle rising import-export volumes.",
+     "why": "A concrete proxy for the health of physical trade and distribution logistics coming in and out of Cambodia.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcXRpUklaM2hEa3NWc3MyOFEtNGZVM1Y4TXlhZ3pqc3JGUFV2UmlqRTgtTUNuV1g2Ulp0Mzh0dFh4eXF2ODNHNkx1OGNDQ1dzOUV1VmRxLWF1eURrYXZYSTdNa0VyMzdPb2xxQzFYSHFQR0N6dEowNmwyZF9zUTdQclZDU2dSVXV1cENj?oc=5",
+     "source": "Khmer Times",
+     "published": "2026-12-14T17:18:39+00:00"
+    },
+    {
+     "id": "f79658f8a2",
+     "headline": "Cambodia Eyes Tougher Laws on AI Fraud and Human Trafficking",
+     "summary": "Lawmakers in Cambodia are drafting stricter legislative frameworks to crack down on AI-enabled fraud and cyber-scam operations. The initiative aims to tighten legal loopholes used by illicit tech syndicates.",
+     "why": "Relevant for compliance and regulatory oversight as local tech and business sectors navigate tighter governance.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQXzBhcjZ5cTZPQ2NGNm5YOHRzZ2dXNGVmQWM2ZzMzZ1Ewa0dtQURfZHlsTTExNU9lMTIxdkg0QnIxcTdidU9hZmZDcGU5QlN0bHVIbWNHbkFzaDVXNzlkdHhpekU0dnhSSVBzMnBtYlBFUk9pT0V0U0VJcFVtYjVMZVh4dEZZUWJ4S3hoMzlYZzZPNTRoX0lQdEM5RTdRRG83YXc?oc=5",
+     "source": "Khmer Times",
+     "published": "2026-12-13T17:03:49+00:00"
+    }
+   ]
+  },
+  {
+   "id": "food",
+   "title": "Food & F&B",
+   "kicker": "Food",
+   "intro": "Quiet sector trends focus on regional automation and supply chain adjustments.",
+   "stories": [
+    {
+     "id": "142f9b8389",
+     "headline": "NTT Data and Soft Space Launch Tableside Payments in Malaysia",
+     "summary": "NTT Data has partnered with Soft Space to roll out integrated tableside payment solutions across Malaysia. The system targets F&B operators looking to streamline checkout workflows and reduce labor friction.",
+     "why": "Highlights the ongoing digitization of front-of-house operations across Southeast Asian hospitality markets.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTldsWmc3LXctbHN0d2hNdE1uWklHT0plRjJQZi1XUTBIcEdtWjBxaUJacGhoT3pMWDd6aVJzZ0xKVkpIbXhDbWFUWjdaMGRmVXVDMWNNM2p0ZHdHMmUzLWptd29JVHNOZTRnUWVEZ2dyQWlwZnJyRlFVT2pnUzV2MjNTbFBJUHRRM1R6MA?oc=5",
+     "source": "CFOtech Asia",
+     "published": "2026-12-14T06:51:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI",
+   "kicker": "Artificial Intelligence",
+   "intro": "Agent architectures shift toward live video control, proactive routines, and deeper desktop integration.",
+   "stories": [
+    {
+     "id": "b7ec5f09b0",
+     "headline": "OpenAI Launches Skydive to Let ChatGPT Control Computers via Live Video",
+     "summary": "OpenAI has introduced 'Skydive' for macOS, allowing ChatGPT to watch a live video feed of a computer screen rather than analyzing individual screenshots. This upgrade enables significantly faster execution for complex desktop automation tasks.",
+     "why": "A major leap in multimodal agent UX that changes how we build real-time desktop automation tools.",
+     "deep_dive": "Skydive bypasses the latency of periodic screenshot polling by establishing a continuous visual feed into the model's context window. This allows the agent to react to UI changes dynamically, making automated multi-step desktop navigation far more reliable and responsive.",
+     "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+     "source": "The Decoder",
+     "published": "2026-12-14T20:08:32+00:00"
+    },
+    {
+     "id": "b9ab5df314",
+     "headline": "Google Takes on ChatGPT and Claude with Free Gemini Agent Rollout",
+     "summary": "Google has begun a global free rollout of its proactive Gemini agent, which handles background tasks, makes phone calls, and runs errands through a continuous conversational interface. The agent integrates deeply with native apps to manage daily workflows without manual prompting.",
+     "why": "Sets a new consumer baseline for autonomous personal assistants that can execute real-world phone and app tasks.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1IQzdPNTFfWkl6VFk5NUNwczRFS1BxdUg5MmlQUGk4SzV6dUw4YUIwZnBEYWoxRXhZNmQ1QV9DYzk2WkgxTERyTmJ2OGd2MXh4RVNVdFB0TXBYdkNCMVlTcGhVR1ZIS0laa0lFTWNtZlBwVU9mZFlj?oc=5",
+     "source": "Android Authority",
+     "published": "2026-12-14T19:12:00+00:00"
+    },
+    {
+     "id": "232b066ae0",
+     "headline": "DeepSeek V4.1-Flash Update Speeds Up Agents with Parallel Tool Calls",
+     "summary": "DeepSeek has updated its V4.1-Flash model with parallel tool calls and expanded computer control features designed to speed up agent task execution. While trailing top proprietary models on complex benchmarks, its pricing remains highly aggressive.",
+     "why": "Important data point for cost-optimizing production AI systems that rely on high-frequency API tool calls.",
+     "deep_dive": "By introducing native parallel tool execution, the model can invoke multiple APIs or terminal commands simultaneously rather than sequentially. This slashes end-to-end latency for multi-step agent workflows where API round-trips are the primary bottleneck.",
+     "url": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/",
+     "source": "The Decoder",
+     "published": "2026-12-14T16:07:19+00:00"
+    },
+    {
+     "id": "ec0f21b96f",
+     "headline": "OpenAI Folds 'Work' Agent Mode Directly Into Regular ChatGPT Chats",
+     "summary": "OpenAI has retired its separate 'Work' mode, integrating sophisticated agent capabilities directly into standard ChatGPT conversations. Complex tasks now trigger automatic reasoning level shifts and shared token allowances.",
+     "why": "Streamlines enterprise user workflows by removing artificial UI barriers between casual chat and heavy reasoning modes.",
+     "deep_dive": "",
+     "url": "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/",
+     "source": "The Decoder",
+     "published": "2026-12-14T19:48:19+00:00"
+    }
+   ]
+  },
+  {
+   "id": "singapore",
+   "title": "Singapore",
+   "kicker": "🇸🇬 CNA",
+   "intro": "Data infrastructure expansions meet administrative cleanup and parking audits.",
+   "stories": [
+    {
+     "id": "88798539c4",
+     "headline": "AWS Working to Add 100MW of New Data Centre Capacity in Singapore",
+     "summary": "AWS and EDB signed an MOU for a proposed allocation to add 100MW of new data center capacity.",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://www.channelnewsasia.com/singapore/aws-expand-data-centre-capacity-ai-adoption-mou-6714666",
+     "source": "CNA Singapore",
+     "published": "2026-12-14T09:08:00+00:00"
+    },
+    {
+     "id": "acbf35cab4",
+     "headline": "Over 47,800 Parking.sg Records Accessed in Security Breach",
+     "summary": "Authorities reported a security breach affecting more than 47,800 user records on the Parking.sg platform.",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://www.channelnewsasia.com/singapore/cna-now-dec-14-live-blog-parking-sg-data-breach-6710916",
+     "source": "CNA Singapore",
+     "published": "2026-12-14T01:05:00+00:00"
+    },
+    {
+     "id": "4439b5f01e",
+     "headline": "HDB Seeks Approval to Write Off S$970,000 in Season Parking Fees",
+     "summary": "The Public Accounts Committee noted recurring administrative lapses resulting in under-collected fees.",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://www.channelnewsasia.com/singapore/ago-report-hdb-season-parking-6715436",
+     "source": "CNA Singapore",
+     "published": "2026-12-14T15:33:17+00:00"
+    },
+    {
+     "id": "2166ef8f7d",
+     "headline": "Seven Arrested After S$490,000 in Duty-Unpaid Cigarettes Seized in Tuas",
+     "summary": "Cigarettes were smuggled inside fresh carrot boxes before being intercepted by enforcement officers.",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://www.channelnewsasia.com/singapore/duty-unpaid-cigarettes-customs-fresh-carrots-6714156",
+     "source": "CNA Singapore",
+     "published": "2026-12-14T04:41:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "title": "Business & Markets",
+   "kicker": "Money",
+   "intro": "Wall Street pulls back as tech valuation jitters meet hawkish Federal Reserve signals.",
+   "stories": [
+    {
+     "id": "3641cffb6f",
+     "headline": "U.S. Stocks Fall as Tech Fears and Fed Outlook Cast Long Shadow",
+     "summary": "U.S. stocks ended broadly lower as investors fretted over AI trade sustainability and a hawkish shift by monetary policymakers. Treasury yield spreads also narrowed to a two-year low on rate hike expectations.",
+     "why": "Reflects broader risk-off sentiment in global equities that affects portfolio valuations across US and Asian holdings.",
+     "deep_dive": "",
+     "url": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-tech-fears-fed-outlook-cast-long-shadow-343d9dfa?mod=rss_markets_main",
+     "source": "WSJ Markets",
+     "published": "2026-12-14T21:39:00+00:00"
+    },
+    {
+     "id": "26e0ecb67c",
+     "headline": "U.S. Treasury Yield Spread Narrows to Two-Year Low on Hike Prospects",
+     "summary": "Treasury yields edged down while yield curves tightened as persistent inflation stoked fears of additional Federal Reserve interest rate hikes.",
+     "why": "Signals tightening monetary conditions that influence borrowing costs and capital flows globally.",
+     "deep_dive": "",
+     "url": "https://www.wsj.com/economy/u-s-two-to-10-year-yield-spread-narrows-to-two-year-low-on-prospect-of-more-fed-hikes-3e4b113f?mod=rss_markets_main",
+     "source": "WSJ Markets",
+     "published": "2026-12-14T21:02:00+00:00"
+    },
+    {
+     "id": "84c5b23930",
+     "headline": "Hong Kong Stocks Rebound Led by Great Wall Motor Subsidy",
+     "summary": "Hong Kong stocks gained on lower volume, with the Hang Seng Tech Index rising 2%. Great Wall Motor led the auto sector higher after securing a substantial CNY 4.174 billion subsidy.",
+     "why": "Shows how direct government industrial support continues to spark momentum in Chinese automotive equities.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5cVdZQmR2RFFkZ19xU3RFNFF6WkpqUEljR0ZxM1dvUlJoTzVhaTdNQUkwT3A0U25QUVB5TXRwTHJ1dmNGOVhRMTEtRWZwMVdodTd6TTNlYzJCd2V5cVBkM1VFN0ZVWjVENEp6SW5KcHZTMWU0OFE?oc=5",
+     "source": "BigGo Finance",
+     "published": "2026-12-14T10:35:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "sports",
+   "title": "Sport",
+   "kicker": "Sport",
+   "intro": "Hockey updates and European football shifts dominate the morning slate.",
+   "stories": [
+    {
+     "id": "a7150fbe5c",
+     "headline": "Malhotra Urges Canucks to Channel Confidence from Skid-Busting Win",
+     "summary": "The Vancouver Canucks look to build momentum following a morale-boosting victory as they navigate a tough stretch of the NHL season.",
+     "why": "Mandatory reading for a long-suffering fan base looking for any sign of consistency.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQODE3UnRGWU1ENkp5UW5FQjQwbXZpdDFyME1ZSlZncVdKcGhuYXItSnhqWmhiNUludTFadWdMOUh1cXYtTUxwbFV1Y0pJVkFiMmJxZ2tNcXA3S21MY004RXI5bk5oMGJGTWdNREhaUFpfdGZ3cmJvRjVNX1FBemVFV1Z2dzNhNktVNW1aQmw5cE9sM1RVWFRnR056dUN3bjRJMGRvMzBmOA?oc=5",
+     "source": "Sportsnet.ca",
+     "published": "2026-12-14T21:24:00+00:00"
+    },
+    {
+     "id": "52d35ae9ca",
+     "headline": "Tottenham Lose at Hull City, Remaining Two Points Off Champions League",
+     "summary": "Spurs stumbled away at Hull City, missing an opportunity to break into the Premier League top four and secure ground in the Champions League race.",
+     "why": "Keeps tabs on the tight race at the top of the Premier League table.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOGxjaWczY2hvYXNFdlBLZ0JJWk55S3B3ZnFRbVprSFVzTXVUcktLTThOVHpZZklVbl9VWHlZQWtpNUt6OUxwUDY5ekdnWFVudTdZaElOaUJuZFI4WnMtNHlaUnVYU2xGb2YyMlh4REhlTmhuV0wzU0dmbHpMS3pLWHpoMGl6Zk5aUElKUjhOM2pXcm9UcWZtX181dktXLW5kc2RvbVVNTWFiTEpnOWFhaA?oc=5",
+     "source": "OneFootball",
+     "published": "2026-12-14T20:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fitness",
+   "title": "Run & Train",
+   "kicker": "Fitness",
+   "intro": "Shoe tech updates and recovery insights for daily training blocks.",
+   "stories": [
+    {
+     "id": "508c23dc71",
+     "headline": "XTEP 2000km Gen 6 Brings Plate-Free Speed Training to All",
+     "summary": "Xtep has launched its Gen 6 iteration of the 2000km trainer, focusing on plate-free durability and responsive daily speed work for runners.",
+     "why": "A strong contender from Chinese running brands worth checking out for heavy daily mileage rotations.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSjVNd2V1d2pCbGhOWHZEQVZvLWhRem85NnBjckVxWE9mTzNJNGZHYjRoVDMwaVFJYzZCTDVacy1xYUtxaWlrX3NTOHc0ajZyWm5KVTZfUWpkd1lqX0pEdW9uZGZ5VUtkV2FvVnVrZExJWDE1UUVSOEtDWW9UcEtVTm1qcUJIQ05URXpnWEE2cW9EaEJmcEUxN1VKc9IBoAFBVV95cUxPTUxNOWIweUZncnl6MHVpejhPMWZoS2RHM0xnakhhamNEOGJHZ0J1VDNYeFZDTms3YjdzYnBMTlBSUy1iY2VTX3FKbTJaVGtnN1lXal9NNnlTY29aNGtndldONzFIcm5NQ081Zlc0aEZKWVFfVmVNY0JsTFUzRG03SVppNFVQbHhQUnZ2MEpsR2RHZnFJcFhWWU40SEE1YnlV?oc=5",
+     "source": "ANTARA News",
+     "published": "2026-12-14T09:32:48+00:00"
+    },
+    {
+     "id": "b9b5e94a56",
+     "headline": "Adidas Launches Adizero EVO SL 2 at 220 Grams",
+     "summary": "Adidas has officially rolled out the Adizero EVO SL 2, hitting a featherlight 220-gram weight class aimed at fast daily training sessions.",
+     "why": "Great option for runners looking for lightweight trainers without full-carbon race plates.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1PaEdwci0zR3VRelBSYlZCZTBncGJEY25KdUJRRGY3VkZCZGpvT3pDTFFrZmIyR1hzY3NpZHBpOHIzUWFzZVRxZDNVU3NwdXBfSFYyck1OVnowZW5MTGx5cU8zRGhSczNXUEt4Ry1McEtldFpGaHFOazBB?oc=5",
+     "source": "PAP Magazine",
+     "published": "2026-12-14T00:00:00+00:00"
+    },
+    {
+     "id": "b86c73734e",
+     "headline": "Brooks Glycerin Max 2 Running Shoes Hit Major Discount",
+     "summary": "Brooks' ultra-cushioned maximum recovery daily trainers have seen a significant price drop, offering deep relief for high-mileage runners.",
+     "why": "Good value check if you rotate max-cushion shoes into your weekly recovery runs.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMU9Odm9qZUd2RVEwNkM2QjdIY20xa0h2UjlqNUktZFFobVFYZjJCaVlKX3RSV2Q5THozTDh6TWZ3TGlQUlNLZW1ORXBkaXJkdUl4Tkh1WFZqUm1YUTNmSjNzWVZ5empTUFZvMGM3NGV5YUMyOUk4VVZxZjREZnNnT3pvNkFta1Q1a2ZVQVJfQXRSSzVHZk1BRW8ydl9DVk16SEVia2tSTFBfbFHSAb8BQVVfeXFMUDRyTDRrUkJNdUY5TlU0RW4wRlRDWlVqX3BLbnJEYlBmZkQtWEtuNzhXTGlxR2RCbkdXSXFGR2R5b00yNUtMR3JYdm1Ob3A3d3FCSmF2MjZmWHF2bC0tOF9wNlpqMEd0TjNJc196N1NqOUh0b2tteVd5QmdtRk9ISFNFdUpXM0JHWldTaFIyZFJ5Q2xiemczRktSN0J5YkZBdExYODVkeDJHSmpoRkI4TEFoWVBIX1ZHanFySmpscmc?oc=5",
+     "source": "AL.com",
+     "published": "2026-12-14T18:32:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "offduty",
+   "title": "Off Duty",
+   "kicker": "Films, Games & Travel",
+   "intro": "Box office presale records shatter as cinematic universes gear up for massive releases.",
+   "stories": [
+    {
+     "id": "f8aaf90259",
+     "headline": "Avengers: Doomsday and Dune: Part Three Break Presale Records",
+     "summary": "Both blockbuster franchises have smashed ticket presale records globally, setting up one of the biggest box office showdowns in years.",
+     "why": "Essential sci-fi and cinematic event tracking for downtime viewing.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAyV1FjdWptSVNGanljMTdNUTlnSzI0Ymt0X1VHQS1kWExoRE9SWk50aWRuMzRJSWRUcmRCWG1QbUE5bUttenRUMUJ0OGpmYXhHT3JFbVVWSE8xYlNEeVZFSWdNZjFuVWxxQ0VIdDFEbEZFTk9OV1hR?oc=5",
+     "source": "tbreak.com",
+     "published": "2026-12-14T21:20:28+00:00"
+    },
+    {
+     "id": "8218bd0bfb",
+     "headline": "Dune Tames Marvel's Best 2026 Release to Become World's #1 Sci-Fi Movie",
+     "summary": "Critical acclaim and heavy global turnout have pushed the latest sci-fi epic past rival releases to claim the top spot globally.",
+     "why": "Solid world-building and sci-fi escapism away from the desk.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5mT2prU2w2RWJ1YVpZR201NE5hSmdhaFhSUzFxME9kMVZuaEhkZnpVUlllaVZFVF9oYjUtaU9IRWZ0UktsUVN5N3BNazBNdmp1MGhjZE1mQW5FODZDa3p5eW0yQndaVms?oc=5",
+     "source": "IMDb",
+     "published": "2026-12-14T15:02:05+00:00"
+    }
+   ]
+  }
+ ],
+ "editor_model": "gemini-2.5-flash",
+ "date": "2026-12-15",
+ "date_label": "Tuesday 15 December 2026",
+ "edition_name": "The Morning Edition",
+ "tagline": "Nick's daily read: EV, diamonds, business, food, AI, sport",
+ "goatcounter": "",
+ "generated_label": "15 Dec 05:11 +07",
+ "data": {
+  "sports": [],
+  "weather": [],
+  "crypto": [
+   {
+    "label": "BTC",
+    "price": 46385,
+    "change": -2.81
+   },
+   {
+    "label": "ETH",
+    "price": 1424.48,
+    "change": -3.08
+   }
+  ],
+  "fx": [
+   {
+    "label": "USD/SGD",
+    "price": 1.296539
+   },
+   {
+    "label": "SGD/USD",
+    "price": 0.7712841649961937
+   },
+   {
+    "label": "USD/KHR",
+    "price": 4079.707638
+   }
+  ],
+  "indices": [
+   {
+    "label": "S&P 500",
+    "price": 6984.580078125,
+    "change": -1.15
+   },
+   {
+    "label": "Nasdaq",
+    "price": 23308.75,
+    "change": -1.18
+   },
+   {
+    "label": "Hang Seng",
+    "price": 22227.41015625,
+    "change": -0.88
+   },
+   {
+    "label": "Brent",
+    "price": 84.5199966430664,
+    "change": -0.29
+   }
+  ],
+  "podcasts": [
+   {
+    "show": "The Journal (WSJ)",
+    "title": "How Gen Z is Thinking About the Economy",
+    "url": "https://video-api.wsj.com/podcast/rss/wsj/the-journal",
+    "summary": "Kyla Scanlon is an economic commentator, author, and podcast host, who has been described as an economic translator for Gen Z. She got her start online during the pandemic by making explainer videos about finance and the economy. Her…",
+    "date": "2026-12-14"
+   },
+   {
+    "show": "Business Daily (BBC)",
+    "title": "Follow the Money: the gift cards we don’t spend",
+    "url": "http://www.bbc.co.uk/programmes/w3ct8gry",
+    "summary": "Billions of dollars are tied up in gift cards around the world. But who gets to keep the money that goes unspent? Sam Fenwick explores how retailers make money from gift cards, what happens if a retailer goes bust, and who is responsible…",
+    "date": "2026-12-14"
+   }
+  ],
+  "headlines": [
+   {
+    "outlet": "Wall Street Journal",
+    "items": [
+     {
+      "title": "Oracle Reports Surging Cloud Growth, Completes Texas Data Center",
+      "url": "https://www.wsj.com/business/earnings/oracle-reports-surging-cloud-growth-completes-texas-data-center-87684998?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "In Buffett’s Will, Friends, Family—and a CNBC Anchor",
+      "url": "https://www.wsj.com/business/buffetts-will-leaves-millions-to-friends-familyand-a-cnbc-anchor-f26b9bc1?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "Berkshire Hathaway’s Business Wire Is Replacing Its CEO",
+      "url": "https://www.wsj.com/business/berkshire-hathaways-business-wire-replaces-ceo-d3360cd1?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "Goldman Sachs Sets Record With $134 Million Deal Fee",
+      "url": "https://www.wsj.com/business/deals/goldman-sachs-record-deal-fee-ea4a71f9?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "The Morning Risk Report: Capitol Hill Plans Deeper Scrutiny of Trump Administration Over Nvidia",
+      "url": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-capitol-hill-plans-deeper-scrutiny-of-trump-policies-over-nvidia-b81167c7?mod=pls_whats_news_us_business_f"
+     }
+    ]
+   },
+   {
+    "outlet": "New York Times",
+    "items": [
+     {
+      "title": "Cash in Europe Gets a Makeover: It’s Gone to the Birds.",
+      "url": "https://www.nytimes.com/2026/12/14/business/ecb-currency-euro.html"
+     },
+     {
+      "title": "Will Congress Give Shelter Dogs and Cats a Treat for the Holidays?",
+      "url": "https://www.nytimes.com/2026/12/14/us/pet-food-donations-bark-act-congress.html"
+     },
+     {
+      "title": "Trump Media Shareholders Approve Merger With Nuclear Fusion Company",
+      "url": "https://www.nytimes.com/2026/12/14/business/trump-media-tae-technologies-merger.html"
+     },
+     {
+      "title": "G.M. and Ford Race to Try to Catch Up to China on Batteries",
+      "url": "https://www.nytimes.com/2026/12/14/business/gm-ford-electric-vehicles-batteries.html"
+     },
+     {
+      "title": "The Deepening Challenges Facing A.I. Data Center Companies",
+      "url": "https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html"
+     }
+    ]
+   },
+   {
+    "outlet": "CNBC",
+    "items": [
+     {
+      "title": "Oracle stock pops on earnings beat and 80% jump in cloud revenue",
+      "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
+     },
+     {
+      "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
+      "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html"
+     },
+     {
+      "title": "Judge dismisses criminal leak case against James Comey",
+      "url": "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html"
+     },
+     {
+      "title": "Apple delays AI listening features for Apple Watch to 'address feedback'",
+      "url": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html"
+     },
+     {
+      "title": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
+      "url": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html"
+     }
+    ]
+   },
+   {
+    "outlet": "CNA",
+    "items": [
+     {
+      "title": "SK Hynix to build semiconductor facility in Japan, Nikkei reports",
+      "url": "https://www.channelnewsasia.com/business/sk-hynix-build-semiconductor-facility-in-japan-nikkei-reports-6716126"
+     },
+     {
+      "title": "Apple indefinitely delays launch of some AI-powered smartwatch features, Bloomberg News reports",
+      "url": "https://www.channelnewsasia.com/business/apple-indefinitely-delays-launch-some-ai-powered-smartwatch-features-bloomberg-news-reports-6716076"
+     },
+     {
+      "title": "Oracle forecasts third-quarter revenue above estimates on AI cloud demand",
+      "url": "https://www.channelnewsasia.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-6716081"
+     },
+     {
+      "title": "EU lawmakers back including British EVs, Asian auto parts as 'Made in Europe'",
+      "url": "https://www.channelnewsasia.com/business/eu-lawmakers-back-including-british-evs-asian-auto-parts-made-in-europe-6715916"
+     },
+     {
+      "title": "Trump Media shareholders approve fusion energy merger, sources say",
+      "url": "https://www.channelnewsasia.com/business/trump-media-shareholders-approve-fusion-energy-merger-sources-say-6715866"
+     }
+    ]
+   }
+  ]
+ },
+ "health": {
+  "ok": 74,
+  "failed": {
+   "Green Queen": "https://www.greenqueen.com.hk/feed/: HTTP 403",
+   "AgFunderNews": "https://agfundernews.com/feed: HTTP 403",
+   "data:weather": "https://api.open-meteo.com/v1/forecast: HTTP 429"
+  }
+ },
+ "stats": {
+  "candidates": 252,
+  "sources_ok": 74
+ }
+}
