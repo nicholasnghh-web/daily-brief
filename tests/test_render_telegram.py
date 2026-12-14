@@ -75,6 +75,14 @@ def test_telegram_message():
     assert msg.rstrip().endswith('Read the full edition →</a>')
 
 
+def test_edition_url_points_at_the_days_own_page():
+    assert telegram.edition_url("https://nick.github.io/daily-brief/", "2026-12-15") == \
+        "https://nick.github.io/daily-brief/d/2026-12-15.html"
+    assert telegram.edition_url("https://nick.github.io/daily-brief", "2026-12-15") == \
+        "https://nick.github.io/daily-brief/d/2026-12-15.html"
+    assert telegram.edition_url("", "2026-12-15") == ""
+
+
 def test_telegram_message_trims_to_limit():
     msg = telegram.build_message(edition(telegram=["x" * 500] * 12), "https://u")
     assert len(msg) <= telegram.LIMIT and msg.rstrip().endswith("</a>")

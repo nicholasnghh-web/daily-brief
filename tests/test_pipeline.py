@@ -49,7 +49,7 @@ def test_end_to_end_with_editor_and_telegram(fake_http, cfg, now, tmp_path, monk
 
     ed = run(cfg, tmp_path, now, send_telegram=True, client=Capture())
     assert ed["mode"] == "claude" and ed["take"] == "Do X."
-    assert sent and "https://example.github.io/daily-brief/" in sent[0]
+    assert sent and 'href="https://example.github.io/daily-brief/d/2026-12-07.html"' in sent[0]
 
 
 def test_dead_sources_dont_stop_the_edition(fake_http, cfg, now, tmp_path):
@@ -127,3 +127,53 @@ def test_singapore_feed_down_keeps_edition(fake_http, cfg, now, tmp_path):
     fake_http.fail = {"category=10416"}
     ed = run(cfg, tmp_path, now, send_telegram=False)
     assert ed["singapore"] == [] and "Singapore (CNA)" not in telegram.build_message(ed, "https://u")
+
+
+def test_no_digest_builds_site_without_telegram(fake_http, cfg, now, tmp_path, monkeypatch):
+    sent = []
+    monkeypatch.setattr(telegram, "send", lambda text, **k: sent.append(text))
+    monkeypatch.setattr(main, "run", lambda cfg, **kw: sent.append(("run", kw["send_telegram"])) or
+                        {"date": "2026-12-07", "sections": [], "mode": "fallback", "health": {"failed": {}}})
+    assert main.main(["--no-digest", "--archive", str(tmp_path / "a"), "--site", str(tmp_path / "s")]) == 0
+    assert sent == [("run", False)]
+
+
+def test_no_digest_still_alerts_when_the_run_fails(cfg, tmp_path, monkeypatch):
+    sent = []
+    monkeypatch.setattr(telegram, "send", lambda text, **k: sent.append(text))
+    monkeypatch.setattr(main, "run", lambda cfg, **kw: (_ for _ in ()).throw(RuntimeError("boom")))
+    assert main.main(["--no-digest", "--archive", str(tmp_path / "a"), "--site", str(tmp_path / "s")]) == 1
+    assert sent and "failed today" in sent[0] and "boom" in sent[0]
+
+
+def test_notify_sends_the_archived_edition_with_its_own_page_link(fake_http, cfg, now, tmp_path, monkeypatch):
+    run(cfg, tmp_path, now, send_telegram=False)
+    sent = []
+    monkeypatch.setattr(telegram, "send", lambda text, **k: sent.append(text))
+    monkeypatch.setenv("SITE_URL", "https://example.github.io/daily-brief/")
+    assert main.main(["--notify", "2026-12-07", "--archive", str(tmp_path / "archive")]) == 0
+    assert len(sent) == 1 and "Monday 7 December 2026" in sent[0]
+    assert sent[0].rstrip().endswith('<a href="https://example.github.io/daily-brief/d/2026-12-07.html">'
+                                      'Read the full edition →</a>')
+
+
+def test_notify_fails_cleanly_when_edition_missing(cfg, tmp_path, monkeypatch):
+    sent = []
+    monkeypatch.setattr(telegram, "send", lambda text, **k: sent.append(text))
+    assert main.main(["--notify", "2026-12-07", "--archive", str(tmp_path / "nothing")]) == 1
+    assert sent == []
+
+
+def test_render_only_rebuilds_site_from_archive(fake_http, cfg, now, tmp_path, monkeypatch):
+    run(cfg, tmp_path, now, send_telegram=False)
+    monkeypatch.setattr(telegram, "send", lambda text, **k: (_ for _ in ()).throw(AssertionError("no telegram")))
+    site = tmp_path / "site2"
+    assert main.main(["--render-only", "--archive", str(tmp_path / "archive"), "--site", str(site)]) == 0
+    assert (site / "d" / "2026-12-07.html").exists() and "Monday 7 December 2026" in (site / "index.html").read_text()
+
+
+def test_warn_sends_short_warning(cfg, monkeypatch):
+    sent = []
+    monkeypatch.setattr(telegram, "send", lambda text, **k: sent.append(text))
+    assert main.main(["--warn", "site <down>"]) == 0
+    assert sent == ["⚠️ site &lt;down&gt;"]

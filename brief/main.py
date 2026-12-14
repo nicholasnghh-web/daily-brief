@@ -2,7 +2,11 @@
 
 Usage:
   python -m brief.main                 # full run (sends Telegram if secrets are set)
-  python -m brief.main --no-telegram   # build the site only
+  python -m brief.main --no-telegram   # build the site only, no Telegram at all
+  python -m brief.main --no-digest     # build the site; Telegram only gets an alert if the run fails
+  python -m brief.main --render-only   # rebuild site/ from archive/ (no fetching, no Telegram)
+  python -m brief.main --notify        # send today's digest from archive/ (after the site is live)
+  python -m brief.main --warn "text"   # send a short ⚠️ warning to Telegram
 """
 from __future__ import annotations
 
@@ -109,7 +113,7 @@ def run(cfg: dict, *, archive_dir: Path, site_dir: Path, now: datetime | None = 
     render.build_site(archive_dir, site_dir)
 
     if send_telegram:
-        url = os.environ.get("SITE_URL") or ed_cfg.get("site_url", "")
+        url = telegram.edition_url(site_url(cfg), today)
         try:
             telegram.send(telegram.build_message(edition, url))
             log.info("telegram sent")
@@ -122,19 +126,58 @@ def run(cfg: dict, *, archive_dir: Path, site_dir: Path, now: datetime | None = 
     return edition
 
 
+def site_url(cfg: dict) -> str:
+    return os.environ.get("SITE_URL") or cfg.get("edition", {}).get("site_url", "")
+
+
+def today_local(cfg: dict, now: datetime | None = None) -> str:
+    tz = ZoneInfo(cfg.get("edition", {}).get("timezone", "Asia/Phnom_Penh"))
+    return (now or datetime.now(timezone.utc)).astimezone(tz).strftime("%Y-%m-%d")
+
+
+def notify(cfg: dict, *, archive_dir: Path, date: str) -> None:
+    """Send the digest for an edition that is already archived and published. Raises if it can't."""
+    edition = json.loads((archive_dir / f"{date}.json").read_text(encoding="utf-8"))
+    telegram.send(telegram.build_message(edition, telegram.edition_url(site_url(cfg), date)))
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--config", default=str(config_mod.DEFAULT_CONFIG))
     ap.add_argument("--archive", default=str(ROOT / "archive"))
     ap.add_argument("--site", default=str(ROOT / "site"))
-    ap.add_argument("--no-telegram", action="store_true")
+    ap.add_argument("--no-telegram", action="store_true", help="no Telegram at all")
+    ap.add_argument("--no-digest", action="store_true", help="no digest; still alert Telegram if the run fails")
+    ap.add_argument("--render-only", action="store_true", help="rebuild the site from archive/ only")
+    ap.add_argument("--notify", nargs="?", const="today", metavar="DATE",
+                    help="send the digest for an archived edition (default today)")
+    ap.add_argument("--warn", metavar="TEXT", help="send a short warning to Telegram")
     ap.add_argument("--competitors", default=os.environ.get("COMPETITOR_CSV"))
     args = ap.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s: %(message)s")
     cfg = config_mod.load(args.config)
+    archive_dir, site_dir = Path(args.archive), Path(args.site)
+
+    if args.warn:
+        telegram.send(f"⚠️ {telegram.esc(args.warn[:500])}")
+        return 0
+    if args.render_only:
+        render.build_site(archive_dir, site_dir)
+        return 0
+    if args.notify:
+        date = today_local(cfg) if args.notify == "today" else args.notify
+        try:
+            notify(cfg, archive_dir=archive_dir, date=date)
+        except Exception as e:  # noqa: BLE001
+            log.exception("digest not sent")
+            print(f"::error title=Telegram not sent::{e}")
+            return 1
+        log.info("telegram sent for %s", date)
+        return 0
+
     try:
-        ed = run(cfg, archive_dir=Path(args.archive), site_dir=Path(args.site),
-                 send_telegram=not args.no_telegram, competitor_csv=args.competitors)
+        ed = run(cfg, archive_dir=archive_dir, site_dir=site_dir,
+                 send_telegram=not (args.no_telegram or args.no_digest), competitor_csv=args.competitors)
     except Exception as e:  # noqa: BLE001
         log.exception("brief failed")
         if not args.no_telegram:

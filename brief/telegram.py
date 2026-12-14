@@ -13,6 +13,16 @@ def esc(s: str) -> str:
     return html.escape(s or "", quote=False)
 
 
+def edition_url(site_url: str, date: str) -> str:
+    """Link to one day's own page (site/d/YYYY-MM-DD.html), not the front page.
+
+    The front page only changes once the Pages deploy finishes, so linking it could show an older edition.
+    """
+    if not site_url:
+        return ""
+    return f"{site_url.rstrip('/')}/d/{date}.html"
+
+
 def build_message(edition: dict, url: str = "") -> str:
     lines = [f"☀️ <b>{esc(edition['edition_name'])}</b> · {esc(edition['date_label'])}", ""]
     if edition.get("take"):

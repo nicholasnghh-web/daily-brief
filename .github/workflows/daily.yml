@@ -10,9 +10,17 @@ on:
   workflow_dispatch:
     inputs:
       source:
-        description: "Leave empty for a manual run (always builds). 'cron' = skip if today's edition exists."
+        description: "Leave empty for a manual run (always builds). 'cron' = skip if today's edition is built and live."
         required: false
         default: ""
+      publish_only:
+        description: "Re-publish today's archived edition to the site without rebuilding it."
+        type: boolean
+        default: false
+      telegram:
+        description: "Send the Telegram digest once the site is live."
+        type: boolean
+        default: true
 
 permissions:
   contents: write   # commit archive/
@@ -27,43 +35,54 @@ jobs:
   build:
     runs-on: ubuntu-24.04
     timeout-minutes: 40   # Gemini retries + backup model can take up to ~25 min on a bad day
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+    outputs:
+      mode: ${{ steps.guard.outputs.mode }}
+      date: ${{ steps.guard.outputs.date }}
     env:
       COMPETITOR_REPO_TOKEN: ${{ secrets.COMPETITOR_REPO_TOKEN }}
+      SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
     steps:
       - uses: actions/checkout@v4
 
-      # Automatic runs build once a day. A later automatic run only rebuilds if today's edition is
-      # missing or was headline-only (editor unavailable). Manual runs always build.
+      # mode=build   collect, edit and archive a new edition, then publish it
+      # mode=publish today's edition is archived but its page isn't live (e.g. a failed deploy): re-render and publish
+      # mode=skip    automatic run, and today's edition is already built and live
+      # Manual runs always build, unless publish_only is ticked.
       - name: Already published today?
         id: guard
         run: |
-          f="archive/$(TZ=Asia/Phnom_Penh date +%F).json"
+          d="$(TZ=Asia/Phnom_Penh date +%F)"
+          f="archive/$d.json"
           auto="${{ github.event_name == 'schedule' || inputs.source == 'cron' }}"
-          skip=false
-          if [ "$auto" = "true" ] && [ -f "$f" ]; then
-            mode=$(python3 -c "import json;print(json.load(open('$f')).get('mode',''))")
-            if [ "$mode" != "fallback" ]; then skip=true; fi
-            echo "today's edition exists (mode=$mode)"
+          mode=build
+          if [ "${{ inputs.publish_only }}" = "true" ]; then
+            mode=publish
+          elif [ "$auto" = "true" ] && [ -f "$f" ]; then
+            emode=$(python3 -c "import json;print(json.load(open('$f')).get('mode',''))")
+            echo "today's edition exists (mode=$emode)"
+            if [ "$emode" != "fallback" ]; then
+              code=$(curl -s -o /dev/null -w '%{http_code}' "${SITE_URL}d/$d.html?check=$(date +%s)" || true)
+              echo "live page d/$d.html -> HTTP $code"
+              if [ "$code" = "200" ]; then mode=skip; else mode=publish; fi
+            fi
           fi
-          echo "skip=$skip" >> "$GITHUB_OUTPUT"
+          echo "mode=$mode" | tee -a "$GITHUB_OUTPUT"
+          echo "date=$d" >> "$GITHUB_OUTPUT"
 
       - uses: actions/setup-python@v5
-        if: steps.guard.outputs.skip != 'true'
+        if: steps.guard.outputs.mode != 'skip'
         with:
           python-version: "3.12"
           cache: pip
 
       - run: pip install -r requirements.txt
-        if: steps.guard.outputs.skip != 'true'
+        if: steps.guard.outputs.mode != 'skip'
 
       # Optional: pull competitor posts from the private ev-competitor-watch repo.
       # Needs a fine-grained token (read-only Contents on that one repo) saved as COMPETITOR_REPO_TOKEN.
       - name: Fetch competitor history
         id: competitor
-        if: env.COMPETITOR_REPO_TOKEN != '' && steps.guard.outputs.skip != 'true'
+        if: env.COMPETITOR_REPO_TOKEN != '' && steps.guard.outputs.mode == 'build'
         continue-on-error: true   # a bad/expired token must not stop the edition
         uses: actions/checkout@v4
         with:
@@ -73,19 +92,24 @@ jobs:
           sparse-checkout: data/competitor_posts.csv
           sparse-checkout-cone-mode: false
 
+      # Builds the site but holds the digest back: it goes out from the notify job once the page is live.
+      # If this step fails, Telegram still gets a ⚠️ alert from here.
       - name: Build edition
-        if: steps.guard.outputs.skip != 'true'
+        if: steps.guard.outputs.mode == 'build'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
           COMPETITOR_CSV: ${{ steps.competitor.outcome == 'success' && 'competitor/data/competitor_posts.csv' || '' }}
-        run: python -m brief.main
+        run: python -m brief.main --no-digest
+
+      - name: Render site from archive
+        if: steps.guard.outputs.mode == 'publish'
+        run: python -m brief.main --render-only
 
       - name: Save archive
-        if: always() && steps.guard.outputs.skip != 'true'
+        if: always() && steps.guard.outputs.mode == 'build'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -95,18 +119,69 @@ jobs:
           git pull --rebase --autostash || true
           git push
 
-      # Publishing needs Settings → Pages → Source: "GitHub Actions". If that's off, these steps fail
-      # but the edition above is already built, archived and sent to Telegram.
+      # Publishing needs Settings → Pages → Source: "GitHub Actions".
       - name: Configure Pages
-        if: steps.guard.outputs.skip != 'true'
+        if: steps.guard.outputs.mode != 'skip'
         uses: actions/configure-pages@v5
 
       - uses: actions/upload-pages-artifact@v3
-        if: steps.guard.outputs.skip != 'true'
+        if: steps.guard.outputs.mode != 'skip'
         with:
           path: site
 
+  # Its own job: deploy-pages looked up the artifact 0.3 s after upload on 14 and 15 Dec 2026, found 0 and
+  # failed ("No artifacts named github-pages"), so the site stayed on 13 Dec. A separate job gives the
+  # artifact time to show up, and a second try covers a slow lookup.
+  deploy:
+    needs: build
+    if: needs.build.outputs.mode != 'skip'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy2.outputs.page_url || steps.deploy.outputs.page_url }}
+    steps:
       - name: Publish
-        if: steps.guard.outputs.skip != 'true'
         id: deploy
+        continue-on-error: true
         uses: actions/deploy-pages@v4
+
+      - name: Wait before retrying
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 45
+
+      - name: Publish (retry)
+        id: deploy2
+        if: steps.deploy.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+
+  # Digest only after the page is live, so the link always opens today's edition.
+  # If publishing failed, a short warning goes out instead and the digest waits for the backup run.
+  notify:
+    needs: [build, deploy]
+    if: always() && needs.build.outputs.mode != 'skip' && needs.build.result == 'success'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}   # latest commit, which includes the archive the build job just pushed
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+
+      - name: Send digest
+        if: needs.deploy.result == 'success' && (github.event_name != 'workflow_dispatch' || inputs.telegram)
+        run: python -m brief.main --notify ${{ needs.build.outputs.date }}
+
+      - name: Warn that the site didn't update
+        if: needs.deploy.result != 'success'
+        run: >
+          python -m brief.main --warn "Morning Edition ${{ needs.build.outputs.date }} was built but the
+          website didn't update, so the digest is on hold. A backup run will publish it and send the digest."
