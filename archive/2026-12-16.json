@@ -1,0 +1,625 @@
+{
+ "mode": "gemini",
+ "cover": {
+  "headline": "BYD Deploys 1,500 kW Flash Chargers in the UK",
+  "dek": "Ultra-fast charging milestones accelerate globally as hardware capability leaps forward.",
+  "url": "https://cnevpost.com/2026/12/15/byd-brings-1500-kw-flash-chargers-to-uk/",
+  "source": "CnEVPost",
+  "section": "ev"
+ },
+ "take": "The tech sell-off is dragging down markets as macro jitters and valuation worries hit risk assets, but hardware and infrastructure builders keep pushing forward. In the charging space, flash chargers are setting new speed benchmarks that will make traditional station economics look outdated very soon. Keep an eye on supply chains and regional execution rather than getting distracted by daily index swings.",
+ "telegram": [
+  {
+   "text": "BYD partners with Be.EV to deploy 1,500 kW flash chargers in the UK, starting in Manchester.",
+   "url": "https://cnevpost.com/2026/12/15/byd-brings-1500-kw-flash-chargers-to-uk/"
+  },
+  {
+   "text": "Deepseek's newest V4.1 Flash model tops the Blackbox Arena leaderboard for hacking tasks at $1.08 per solution.",
+   "url": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/"
+  },
+  {
+   "text": "OpenAI notes that enterprise AI leaders are pulling ahead, with the top 10 percent generating 8.1 times more tokens.",
+   "url": "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/"
+  },
+  {
+   "text": "Cambodia-Singapore trade surges 88.8 percent to $2.13 billion.",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbVdheF9kM3drTE96THBJVXZ0SjRiNmhPc3JYRlBJVXFLakMwRGg0YVVGamJOdmx4UV82ekc0QVBZMUhrcXVYbkQ0T2JPN3ZDZlBoWUFDcHI2ZHQ1TTRvWDR2a1dqUE1IMWVqMmhrejc4eWxfMG51QVdUV01kYUNSaklHUWJ1bHVIemhJNzdoUjJ3TFUtNmhN?oc=5"
+  },
+  {
+   "text": "Open Government Products apologizes for a Parking.sg data breach affecting nearly 48,000 session records.",
+   "url": "https://www.channelnewsasia.com/singapore/open-government-products-parkingsg-data-breach-6718121"
+  },
+  {
+   "text": "Wall Street slides as tech and inflation fears weigh on equities to close out the year.",
+   "url": "https://www.wsj.com/finance/stocks/dow-and-nasdaq-lose-2026-gains-amid-tech-inflation-fears-a0a638a8?mod=rss_markets_main"
+  },
+  {
+   "text": "Anta’s Zone 2 90 running shoe gets a full performance breakdown from testing teams.",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5MYmNyRWZSaVdPUTZVZE9kd0FoRzUweGFLUzFnbWRlNU9vaGZodTlxNjhWNlJkcWJnTGRmYTRkY3RnNjJoc1NvQ1Y3V1JyeXpHak1aZF92N3BHVUNpUGxzV01WSVNOY0ZaRld5TF9iUQ?oc=5"
+  }
+ ],
+ "singapore": [
+  {
+   "text": "Economists expect Singapore's economy to grow 3.8% in 2027 while flagging potential AI bubble risks.",
+   "url": "https://www.channelnewsasia.com/singapore/singapore-economy-gdp-growth-ai-bubble-mas-survey-6716571"
+  },
+  {
+   "text": "Open Government Products apologised for a data breach exposing 47,820 parking session records.",
+   "url": "https://www.channelnewsasia.com/singapore/open-government-products-parkingsg-data-breach-6718121"
+  },
+  {
+   "text": "Singapore police seized infrastructure linked to the Akira ransomware group following international operations.",
+   "url": "https://www.channelnewsasia.com/singapore/akira-ransomware-cybercrime-police-operation-infrastructure-6716701"
+  },
+  {
+   "text": "Dyson won S$159 million in damages over defective vacuum cleaner components.",
+   "url": "https://www.channelnewsasia.com/singapore/dyson-vacuum-cleaner-damager-component-6717766"
+  }
+ ],
+ "canucks": "The Canucks are sitting at the bottom of the NHL standings while trade rumors swirl around the roster.",
+ "markets_line": "S&P 500 down 1.3% to 6,893 | Nasdaq down 0.87% to 23,106 | Hang Seng up 0.47% to 22,332 | Brent crude down 3.4% to $81.90 | BTC $45,146 (-2.69%) | ETH $1,398.86 (-1.81%)",
+ "sections": [
+  {
+   "id": "ev",
+   "title": "Charge+ & EV",
+   "kicker": "Charging",
+   "intro": "Flash charging rollouts are accelerating from Asia into Europe, pushing connector speeds to unprecedented levels.",
+   "stories": [
+    {
+     "id": "12fc57aba9",
+     "headline": "BYD Teams Up with Local Operator to Bring 1,500 kW Flash Chargers to UK",
+     "summary": "BYD signed a deal with UK public charging network operator Be.EV to deploy flash chargers capable of delivering up to 1,500 kW per connector.",
+     "why": "Direct proof of the hardware scaling speeds you watch across global networks.",
+     "deep_dive": "",
+     "url": "https://cnevpost.com/2026/12/15/byd-brings-1500-kw-flash-chargers-to-uk/",
+     "source": "CnEVPost",
+     "published": "2026-12-15T05:07:30+00:00"
+    },
+    {
+     "id": "6ed932b3cf",
+     "headline": "South Korean EV Charger Firm Chaevi to Build Network at 53 Indonesian Highway Rest Stops",
+     "summary": "Chaevi secured a major contract to deploy highway charging infrastructure across 53 rest stops in Indonesia.",
+     "why": "Highlights how regional infrastructure footprints continue to expand across Southeast Asia.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE52RVNfUlRvYUxRZUVzSTVteFp0dEd5dDYxazhtVjhWMkVBa3A5dGRMTUc1MjJUb0VBaTRyaTNrcENEZ0k5Y09GOXJXM1U2dU1Rc1c1RUFlZw?oc=5",
+     "source": "헤럴드경제",
+     "published": "2026-12-15T08:15:39+00:00"
+    },
+    {
+     "id": "2201c1401f",
+     "headline": "Huawei-Backed Aito Launches New M7 SUV with Lower Starting Price, Upgraded 800V Platform",
+     "summary": "The new Aito M7 debuted with a lower starting price point and an upgraded 800-volt high-voltage architecture.",
+     "why": "800V adoption speed dictates where platform compatibility and charging speeds are heading.",
+     "deep_dive": "",
+     "url": "https://cnevpost.com/2026/12/15/aito-launches-new-m7/",
+     "source": "CnEVPost",
+     "published": "2026-12-15T09:20:22+00:00"
+    }
+   ]
+  },
+  {
+   "id": "diamonds",
+   "title": "Lab-Grown Diamonds",
+   "kicker": "Diamonds",
+   "intro": "Industrial applications and retail expansion continue to redefine lab-grown diamonds far beyond jewelry.",
+   "stories": [
+    {
+     "id": "b99c3854bf",
+     "headline": "Kara Raises $8.2M to Fight AI Chip Heat with Lab-Grown Diamond",
+     "summary": "Kara secured an $8.2 million seed round led by Initialized to develop lab-grown diamond thermal solutions for cooling high-performance AI chips.",
+     "why": "A compelling non-jewelry industrial use case that proves diamond thermal conductivity has commercial weight.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNX0M5S1lLTGhrTWdvclZVa194Rk1CalMwd0x6WGhiRTEtUFJtczVlbHd5RlR1eDR1NWJOSlZ0WFIxV3Q1LVlsYl9ySXVGSDA2Y3hyMndIU0Z4X1JObm85ZGJPRGZuTTB6aHhtRkdnZkE3NTJBUG9CNV95dTRfVTI2Y25rU19FSW0wUm9iVFo4Yy1kUmY3OGxn?oc=5",
+     "source": "Cryptopolitan",
+     "published": "2026-12-15T04:59:11+00:00"
+    },
+    {
+     "id": "705224cc07",
+     "headline": "Lab-Grown Diamond Exports Surge 27% in Nov to $95 Million",
+     "summary": "Export data shows continued acceleration in lab-grown diamond production volumes with a 27% month-over-month jump.",
+     "why": "Tracks production momentum and wholesale supply trends.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWHBYZEw2ZXBZQXNnMmthaDU1S0RfVG9ydFNUaTVxUDh5eUV2c1VUeDlReW9LYnpaaGhzUjNYTEF5dHFEZ1BoQnJqTmhKQldRMFB3MWRSLTJ2Y3l0amF0VUIzRVVVNjh0UnNqX2VyR3BSWk5PNFFxWklDS1RnUHhDV0V1aTNOMG9kdVZma05fdmgtcGdBME9NYW5jWTY?oc=5",
+     "source": "DeshGujarat",
+     "published": "2026-12-15T07:08:42+00:00"
+    },
+    {
+     "id": "46575612ae",
+     "headline": "Titan's beYon Targets 100 Stores, Plans 35 Additions Next Year; Explores Quick Commerce",
+     "summary": "Retail brand beYon outlined aggressive store expansion plans and is exploring quick-commerce channels for lab-grown jewelry.",
+     "why": "Retail scaling strategies in major markets show how distribution is maturing.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNa0I3eXZoX0MxWkRMb0MxSHA5YnpEMkZTdzh2OEVqMXV5VVd3dzZHYlFocHJlNlV5TGRaaHJ2dExyblVUOHozV2lER1FqX2N0TXdvWTZkcEttT0RtdUtVTmVTcW0tMXJYOHdidlY0ZkFOOW8tZ2t5N0x5RVZ5SEloLWRhNVdFdVhGTUpQQm13T3FSTjl1QmtVcTlFdTNMM2F2aVg2ODNFUVA4NGpndG9UVVdBTDBKb0NQbTdPVkJXUW1NX1BHSjdMcnVZdm10WFpFNGtmVVdsdTQxVFlOUWxjRXdkRlJZQks4UFBPcHl3Z0RVenBDYlhMcWFkMnpnRzFlU3RfNVZ1ZDZibW5ja2Z3S0JFSkZlZll4SmdHONIBogJBVV95cUxPSzRsRG5VT281VnNOa0FzUGFJb2NMTVZidDRETUlOcHVJYWh3bC1zd0UxS1FOYTNWTlJmdjhicUxYODBlNE1Ca3I0dlhxbnFiYjZqNDZlTmczRHAyUE4wRG1UUW5NQmNqYXNTNUJ1WGl6Q3NPN2x6VnNuMUY1Q25Va2xWdXlNQ01iN3FtUVNGTlV6ODV2cUtIT19HQmd2Slg1TVZrajl5eTNKM2MwRWtqQ1lZdUxOMk96dERHX3ZvNkoxRjQ2N3VlSTg5cHBEMkY1YjJVV3pTSEgwQWVhZTI1VlNNTHBPenAwZ29GQmdQaFVxYUZhX0NRbTJkRlAtbXFfQ0xLa1o2ZW5VeHc3Vm9DTm1PSGpuTGVHTjFENnVhMWdCZw?oc=5",
+     "source": "ET Retail",
+     "published": "2026-12-15T16:06:31+00:00"
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "title": "Cambodia & Singapore Business",
+   "kicker": "Markets & Policy",
+   "intro": "Bilateral trade figures climb across Southeast Asia while cross-border payment links mature.",
+   "stories": [
+    {
+     "id": "68533ec396",
+     "headline": "Cambodia-Singapore Trade Surges 88.8% to $2.13 Billion",
+     "summary": "Bilateral trade between Cambodia and Singapore experienced massive expansion, reaching $2.13 billion.",
+     "why": "Directly impacts cross-border economic ties and business opportunities in your primary operating hubs.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbVdheF9kM3drTE96THBJVXZ0SjRiNmhPc3JYRlBJVXFLakMwRGg0YVVGamJOdmx4UV82ekc0QVBZMUhrcXVYbkQ0T2JPN3ZDZlBoWUFDcHI2ZHQ1TTRvWDR2a1dqUE1IMWVqMmhrejc4eWxfMG51QVdUV01kYUNSaklHUWJ1bHVIemhJNzdoUjJ3TFUtNmhN?oc=5",
+     "source": "Khmer Times",
+     "published": "2026-12-15T10:56:01+00:00"
+    },
+    {
+     "id": "3dea021652",
+     "headline": "Cambodia’s National QR Code Goes Regional as ASEAN Payment Links Multiply",
+     "summary": "Cambodia's domestic QR payment architecture is integrating further into regional ASEAN payment networks.",
+     "why": "Simplifies cross-border commercial transactions and retail collection mechanics across the region.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMndfamgtdG50NjlhM1lrX2JCM215VkJ0Y2lNamgtUXZ3MGRMaV94elJ2VXUyMm80RzRfZThSSG5JRlBCd3NiYjE2dllWd0c3ZWJNRXFSUUtCcGt1QkxFTDZzaV9VbjlvYTBUTEhmS1BSRVFYZjNzLVJHbXZBN2t5eXFLdnp2QmFVNnVVSVNfSDdiS2t2aXljdWdsOEhpdzNpbGY0?oc=5",
+     "source": "IntelliNews",
+     "published": "2026-12-15T01:12:28+00:00"
+    },
+    {
+     "id": "f77cd2998d",
+     "headline": "Hanil Electric Eyes Cambodia for Manufacturing Investment",
+     "summary": "South Korean manufacturer Hanil Electric is actively evaluating Cambodia for a new production facility.",
+     "why": "Signals ongoing foreign manufacturing interest entering the local market.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeE9FVkRwSjN2ZURMNzJRYThNOUV5d2tYakxOR2V3V1o4WEVweXl5VWo1ZGRSWkRaWGtteDBtUncydGg2Vi1MVnNsLXEzQmFJS3dJMjN1Q0JaSGZ6YlN2WkR5alByenRGYmJkeUVZcVNvZXJqRlg4ZExtcGhpb2hITnl0NmNjYXFCa1JzeTF1U1pXdEY3cnYtLXhfMGlmUQ?oc=5",
+     "source": "Khmer Times",
+     "published": "2026-12-14T17:16:52+00:00"
+    }
+   ]
+  },
+  {
+   "id": "food",
+   "title": "Food & F&B",
+   "kicker": "Food",
+   "intro": "Functional ingredients and plant-based iterations continue to dominate new product launches.",
+   "stories": [
+    {
+     "id": "478edb6e55",
+     "headline": "Samyang Foods Revamps Plant-Based Range with Chickpea Protein Snacks",
+     "summary": "The maker of Buldak noodles has rebranded its plant-based snack line under the Chikkippi banner, introducing chickpea-based high-protein options.",
+     "why": "Product evolution trends from major Asian food giants.",
+     "deep_dive": "",
+     "url": "https://www.greenqueen.com.hk/samyang-foods-chikkippi-plant-based-snacks-chickoea-protein-fibre-korea/",
+     "source": "Green Queen",
+     "published": "2026-12-14T09:00:00+00:00"
+    },
+    {
+     "id": "7d9558c6b3",
+     "headline": "Lean On Taps Into Plant-Based Protein to Fuel GLP-1 Nutritional Supplements",
+     "summary": "A US nutrition brand launched specialized supplements using fermented plant protein tailored to dietary changes from GLP-1 users.",
+     "why": "Spotlights fast-moving consumer health trends adapting to pharmaceutical shifts.",
+     "deep_dive": "",
+     "url": "https://www.greenqueen.com.hk/lean-on-glp-1-plant-based-protein-powder-deepsculpt-nutrition-supplements/",
+     "source": "Green Queen",
+     "published": "2026-12-15T12:00:00+00:00"
+    },
+    {
+     "id": "ed23c13f9f",
+     "headline": "Coolty Meat’s Cultivated Dog Food Lands on European Shelves, A First for the Region",
+     "summary": "Cell-cultured protein made its commercial debut in the European pet food aisle via a partnership with Forza10.",
+     "why": "An early commercial test for cultivated protein scaling outside human food channels.",
+     "deep_dive": "",
+     "url": "https://www.greenqueen.com.hk/forza10-coolty-meat-cultivated-dog-food-benemeat-lab-grown-pet-launch/",
+     "source": "Green Queen",
+     "published": "2026-12-15T14:23:40+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI",
+   "kicker": "Artificial Intelligence",
+   "intro": "Agentic workflows and open-weights model performance continue to reset enterprise productivity benchmarks.",
+   "stories": [
+    {
+     "id": "9b0139c980",
+     "headline": "Deepseek's Newest Model Beat Rivals on Hacking Performance and Price",
+     "summary": "Deepseek V4.1 Flash topped the Blackbox Arena leaderboard, solving 37 of 100 hacking tasks at $1.08 per solution without safety refusals.",
+     "why": "An eye-opening benchmark on open-weights capability and cost efficiency.",
+     "deep_dive": "The model achieved top-tier performance on security evaluations while undercutting Western frontier pricing drastically, highlighting how quickly open-weights alternatives are closing the capability gap.",
+     "url": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
+     "source": "The Decoder",
+     "published": "2026-12-15T18:47:30+00:00"
+    },
+    {
+     "id": "1063746322",
+     "headline": "Companies Are Using More AI, But Leaders Are Pulling Further Ahead, OpenAI Says",
+     "summary": "OpenAI data shows the top 10 percent of enterprises generate 8.1 times as many output tokens per user as median firms, driven largely by autonomous agents.",
+     "why": "Validates the operational gap between companies building internal agent workflows and those just chatting.",
+     "deep_dive": "",
+     "url": "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/",
+     "source": "The Decoder",
+     "published": "2026-12-15T19:27:47+00:00"
+    },
+    {
+     "id": "3da4117954",
+     "headline": "Claude Enterprise Gets an Automatic Model Router That Picks Between Haiku, Sonnet, and Opus",
+     "summary": "Anthropic added an automatic routing feature for enterprise users to dynamically assign chat tasks to the most cost-effective model tier.",
+     "why": "Practical token cost optimization directly applicable to automated system architectures.",
+     "deep_dive": "",
+     "url": "https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/",
+     "source": "The Decoder",
+     "published": "2026-12-15T13:13:57+00:00"
+    }
+   ]
+  },
+  {
+   "id": "singapore",
+   "title": "Singapore",
+   "kicker": "🇸🇬 CNA",
+   "intro": "Macro forecasts look steady while cybersecurity and regulatory scrutiny intensify.",
+   "stories": [
+    {
+     "id": "54c68a501d",
+     "headline": "Economists Expect Singapore's Economy to Grow 3.8% in 2027, Flag Potential AI Bubble Burst as Key Risk",
+     "summary": "A MAS survey projects solid medium-term growth while warning of tech-sector volatility.",
+     "why": "Essential macroeconomic context for regional planning.",
+     "deep_dive": "",
+     "url": "https://www.channelnewsasia.com/singapore/singapore-economy-gdp-growth-ai-bubble-mas-survey-6716571",
+     "source": "CNA Singapore",
+     "published": "2026-12-15T04:00:00+00:00"
+    },
+    {
+     "id": "18c39e76bc",
+     "headline": "Open Government Products Apologizes for Parking.sg Data Breach, Steps Up Defences",
+     "summary": "Security lapses exposed nearly 48,000 parking session records before being patched.",
+     "why": "Highlights local data security enforcement and incident response standards.",
+     "deep_dive": "",
+     "url": "https://www.channelnewsasia.com/singapore/open-government-products-parkingsg-data-breach-6718121",
+     "source": "CNA Singapore",
+     "published": "2026-12-15T15:20:00+00:00"
+    },
+    {
+     "id": "cf3b4a1f5b",
+     "headline": "Singapore Police Seize Infrastructure Linked to Akira Ransomware Group in International Operation",
+     "summary": "Local authorities joined international raids targeting ransomware servers tied to millions in domestic losses.",
+     "why": "Reflects ongoing law enforcement crackdowns on regional cybercrime infrastructure.",
+     "deep_dive": "",
+     "url": "https://www.channelnewsasia.com/singapore/akira-ransomware-cybercrime-police-operation-infrastructure-6716701",
+     "source": "CNA Singapore",
+     "published": "2026-12-15T05:13:00+00:00"
+    },
+    {
+     "id": "735895084c",
+     "headline": "Dyson Wins S$159 Million in Damages Over Defective Vacuum Cleaner Components",
+     "summary": "Dyson won a massive legal judgment after a supplier altered manufacturing processes without authorization.",
+     "why": "A stark reminder of the financial stakes in hardware supply chain quality control.",
+     "deep_dive": "",
+     "url": "https://www.channelnewsasia.com/singapore/dyson-vacuum-cleaner-damager-component-6717766",
+     "source": "CNA Singapore",
+     "published": "2026-12-15T13:21:58+00:00"
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "title": "Business & Markets",
+   "kicker": "Money",
+   "intro": "Wall Street closes out the year on a defensive note as tech valuation and inflation anxieties weigh heavily.",
+   "stories": [
+    {
+     "id": "8f94d3c5af",
+     "headline": "Dow and Nasdaq Lose 2026 Gains Amid Tech, Inflation Fears",
+     "summary": "US equities pulled back sharply as investors rotated out of high-flying tech names and locked in year-end defensive positions.",
+     "why": "Broad market sentiment directly impacts global risk appetite and equity portfolios.",
+     "deep_dive": "",
+     "url": "https://www.wsj.com/finance/stocks/dow-and-nasdaq-lose-2026-gains-amid-tech-inflation-fears-a0a638a8?mod=rss_markets_main",
+     "source": "WSJ Markets",
+     "published": "2026-12-15T21:47:00+00:00"
+    },
+    {
+     "id": "83e1f3aff5",
+     "headline": "Crypto Crumbles as U.S. Rate-Rise Bets Hit Sentiment",
+     "summary": "Digital assets slid alongside broader risk markets as the US dollar hit a 21-month high on firming rate-hike expectations.",
+     "why": "Direct market read for portfolio holdings.",
+     "deep_dive": "",
+     "url": "https://www.wsj.com/finance/currencies/crypto-crumbles-as-u-s-rate-rise-bets-hit-sentiment-20a86818?mod=pls_whats_news_us_business_f",
+     "source": "WSJ Business",
+     "published": "2026-12-15T19:25:00+00:00"
+    },
+    {
+     "id": "dc3c9c6f4d",
+     "headline": "LA Times Owner’s Fintech Firm Gets Nod for First Blockchain Venue for U.S. Stocks",
+     "summary": "NantX secured regulatory approval to operate the first Finra-approved venue trading standard exchange-listed shares on a blockchain.",
+     "why": "An interesting regulatory milestone bridging traditional equities and blockchain infrastructure.",
+     "deep_dive": "",
+     "url": "https://www.wsj.com/finance/stocks/la-times-owners-fintech-firm-gets-nod-for-first-blockchain-venue-for-u-s-stocks-bb096e22?mod=rss_markets_main",
+     "source": "WSJ Markets",
+     "published": "2026-12-15T13:01:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fitness",
+   "title": "Run & Train",
+   "kicker": "Fitness",
+   "intro": "Shoe tech and gear developments highlight ongoing design shifts across running brands.",
+   "stories": [
+    {
+     "id": "1973e3ac31",
+     "headline": "Anta Zone 2 90 | Full Review",
+     "summary": "Detailed wear-testing breaks down the performance characteristics and cushioning of Anta's latest daily trainer.",
+     "why": "Solid technical review for Chinese running footwear developments.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5MYmNyRWZSaVdPUTZVZE9kd0FoRzUweGFLUzFnbWRlNU9vaGZodTlxNjhWNlJkcWJnTGRmYTRkY3RnNjJoc1NvQ1Y3V1JyeXpHak1aZF92N3BHVUNpUGxzV01WSVNOY0ZaRld5TF9iUQ?oc=5",
+     "source": "Believe in the Run",
+     "published": "2026-12-15T17:52:43+00:00"
+    },
+    {
+     "id": "44d9f2cf41",
+     "headline": "The Gear Everyone Wanted in 2026 – Strava Reveals Most Popular Running Shoes and Tech",
+     "summary": "Strava's annual data release highlights the dominant footwear and hardware models worn by runners over the past year.",
+     "why": "Great aggregate view of what runners actually lace up in volume.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9lUTFFalFLSjVmcGprZUxvZGVQTE5LanBIbThtbFJTMmxiVV9QRzhld29UdEVzT2pMMTQtU2M1d1JqYjNFdC1YMzUzMWJYQVRtWHM4OGMxeHpEWGxQTlpadHdIWERqZXAwSk5fTThFdTY?oc=5",
+     "source": "220 Triathlon",
+     "published": "2026-12-15T11:33:25+00:00"
+    },
+    {
+     "id": "cb5d33cab5",
+     "headline": "Are Chinese Brands Pushing Out Nike and Adidas? Fact or Rumour",
+     "summary": "Industry analysis evaluates the shifting market share between legacy western footwear giants and rising Chinese brands.",
+     "why": "Tracks the broader commercial ascent of brands like Anta and Li-Ning against incumbents.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMT0ljTDRSQmZXZFU2SmhJakZXSGZvbURaYmVJU1libXBDTlRaTGZINk90RFo1YlB0UUhfWWQ3ZHZtcUUyQkNxbDZ4R21sa1libHJ5bkllWXFnRWpTTDZIVjNHdlV0VFN0N0xkRUF3Z3R4dmdtYXc?oc=5",
+     "source": "arena.ua",
+     "published": "2026-12-14T12:10:17+00:00"
+    }
+   ]
+  },
+  {
+   "id": "offduty",
+   "title": "Off Duty",
+   "kicker": "Films, Games & Travel",
+   "intro": "MCU premieres and multiverse rollouts dominate entertainment headlines.",
+   "stories": [
+    {
+     "id": "ce19e04ea6",
+     "headline": "Avengers: Doomsday First Reactions Are Officially In: 'Pure Marvel Wizardry'",
+     "summary": "Early premiere reactions praise the scale and emotional weight of Marvel's latest massive crossover event.",
+     "why": "Essential tracking for Marvel fans heading into the theatrical release.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1sSVBzRk9OaHh6ZE02UmtScU5zZWdfMThpN1lTYzExYk1rdkwxc3lydmc2Z1lsMHRkMzRQREd0LTN4QzdEZ2lQSnRRcVVQTS1TMy02dDJ3Xy1PdUNsWGpibmFNaE5pcVZ0Qml6b3czX1ZsRGdYb0E?oc=5",
+     "source": "Comic Book Resources",
+     "published": "2026-12-15T21:02:41+00:00"
+    },
+    {
+     "id": "248f3b2ee9",
+     "headline": "Dune Tames Marvel’s Best 2026 Release To Become World’s #1 Sci-Fi Movie",
+     "summary": "Box office tallies place major sci-fi heavyweights neck-and-neck as franchise dominance shifts.",
+     "why": "A fun data point for sci-fi cinematic universe scaling.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdkdxLXIyQUYzWUJsYVBiTTFrVnU5Q0ZDQXBlUUlOR0VQT2xleEotaENQeWdyWjRxVG5kTWh4UXJ1bW9ibmprY2tPWTBXTEg0cG52TDFCd2hlbGxEY2lPTFJlejF4OVd2NjRUR0ZYcWFZbjZOZ3l4UkVwMWZNd09OR0ZLMA?oc=5",
+     "source": "FandomWire",
+     "published": "2026-12-14T14:21:20+00:00"
+    },
+    {
+     "id": "1b654ba264",
+     "headline": "Citizen Unveils Doctor Doom Watch Ahead of Marvel Studios’ Avengers: Doomsday",
+     "summary": "Citizen launched a themed timepiece tied to the villain's introduction in the new MCU arc.",
+     "why": "Character merchandise tie-in for the cinematic release.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSWVwOEtqTTY3V2wybmVwMzB3anlfN19Vdk1NQUN5b2lFbkN4UUxDMG5JNmlmSE14dWdKM2R1U1V2WkQ2VkdVQzhTalhLbTVGb0ozSW1VSWpzSkVpVktQOHNvcUhVSWd3U29UZUY3dWY1ejNnMDZRenRmOHhBcUpRLXAtblgweWlrb3lQM1BBWkJHQlFrenJDb1EwZWxwb0VuQURINg?oc=5",
+     "source": "aBlogtoWatch",
+     "published": "2026-12-15T16:01:01+00:00"
+    }
+   ]
+  }
+ ],
+ "editor_model": "gemini-2.5-flash",
+ "date": "2026-12-16",
+ "date_label": "Wednesday 16 December 2026",
+ "edition_name": "The Morning Edition",
+ "tagline": "Nick's daily read: EV, diamonds, business, food, AI, sport",
+ "goatcounter": "",
+ "generated_label": "16 Dec 05:11 +07",
+ "data": {
+  "sports": [],
+  "weather": [
+   {
+    "name": "Phnom Penh",
+    "hi": 32,
+    "lo": 26,
+    "rain": 0,
+    "label": "Cloudy",
+    "icon": "☁️"
+   },
+   {
+    "name": "Singapore",
+    "hi": 30,
+    "lo": 24,
+    "rain": 100,
+    "label": "Thunderstorms",
+    "icon": "⛈️"
+   },
+   {
+    "name": "Vancouver",
+    "hi": 7,
+    "lo": 4,
+    "rain": 79,
+    "label": "Cloudy",
+    "icon": "☁️"
+   }
+  ],
+  "crypto": [
+   {
+    "label": "BTC",
+    "price": 45146,
+    "change": -2.69
+   },
+   {
+    "label": "ETH",
+    "price": 1398.86,
+    "change": -1.81
+   }
+  ],
+  "fx": [
+   {
+    "label": "USD/SGD",
+    "price": 1.298935
+   },
+   {
+    "label": "SGD/USD",
+    "price": 0.7698614634296559
+   },
+   {
+    "label": "USD/KHR",
+    "price": 4078.80013
+   }
+  ],
+  "indices": [
+   {
+    "label": "S&P 500",
+    "price": 6893.4599609375,
+    "change": -1.3
+   },
+   {
+    "label": "Nasdaq",
+    "price": 23106.427734375,
+    "change": -0.87
+   },
+   {
+    "label": "Hang Seng",
+    "price": 22332.369140625,
+    "change": 0.47
+   },
+   {
+    "label": "Brent",
+    "price": 81.9000015258789,
+    "change": -3.4
+   }
+  ],
+  "podcasts": [
+   {
+    "show": "The Journal (WSJ)",
+    "title": "The Semester When AI Changed Math Forever",
+    "url": "https://video-api.wsj.com/podcast/rss/wsj/the-journal",
+    "summary": "The world of mathematics is in turmoil. In 2026, artificial intelligence companies Anthropic and OpenAI have solved some of the hardest math mysteries, from Erdős problems to the Riemann Hypothesis. WSJ’s Ben Cohen explains how students…",
+    "date": "2026-12-15"
+   },
+   {
+    "show": "Business Daily (BBC)",
+    "title": "Founders: From small-town Pakistan to a multi-billion-dollar footwear company",
+    "url": "http://www.bbc.co.uk/programmes/w3ct98t1",
+    "summary": "Sidra Qasim grew up in a small town in Pakistan, where she was expected to marry young and follow a traditional path. Instead, she defied cultural expectations and set off on a journey which took her to Silicon Valley and a…",
+    "date": "2026-12-15"
+   }
+  ],
+  "headlines": [
+   {
+    "outlet": "Wall Street Journal",
+    "items": [
+     {
+      "title": "Tesla’s Future Hangs on Self-Driving. Europe Is About to Test That Bet.",
+      "url": "https://www.wsj.com/business/autos/teslas-future-hangs-on-self-driving-europe-is-about-to-test-that-bet-9882ba2a?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "DoorDash Merger Attracts Scrutiny From Congressional Democrats",
+      "url": "https://www.wsj.com/business/doordash-merger-attracts-scrutiny-from-congressional-democrats-5dd085bf?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "Business Wire Seeks a New CEO as AI Reshapes Corporate PR",
+      "url": "https://www.wsj.com/cmo-today/business-wire-seeks-a-new-ceo-as-ai-reshapes-corporate-pr-94b00026?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "Books Became His Mentors. As CEO, He Still Turns to One Author.",
+      "url": "https://www.wsj.com/articles/books-became-his-mentors-as-ceo-he-still-turns-to-one-author-852ef7c1?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "Manhattan’s High-End Office Market Is Entering a New Golden Era",
+      "url": "https://www.wsj.com/real-estate/commercial/manhattans-high-end-office-market-is-entering-a-new-golden-era-f06f790e?mod=pls_whats_news_us_business_f"
+     }
+    ]
+   },
+   {
+    "outlet": "New York Times",
+    "items": [
+     {
+      "title": "Why Some Viewers Say They Left ‘60 Minutes’: ‘Trust, Leadership, Bias’",
+      "url": "https://www.nytimes.com/2026/12/15/business/media/cbs-60-minutes-bari-weiss-ratings.html"
+     },
+     {
+      "title": "Judge Dismisses Medicare Fraud Lawsuit Against UnitedHealth",
+      "url": "https://www.nytimes.com/2026/12/15/business/united-healthcare-medicare-billing-lawsuit.html"
+     },
+     {
+      "title": "Blood Test Risks Fruitless Hunts for Cancer, Experts Warn",
+      "url": "https://www.nytimes.com/2026/12/15/science/grail-galleri-blood-test-cancer-confusion.html"
+     },
+     {
+      "title": "Former Tesla Executive Sterling Anderson Could Succeed Mary Barra at GM",
+      "url": "https://www.nytimes.com/2026/12/15/business/general-motors-sterling-anderson-mary-barra.html"
+     },
+     {
+      "title": "F.D.A. Approves Blood Test to Detect Multiple Cancers",
+      "url": "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html"
+     }
+    ]
+   },
+   {
+    "outlet": "CNBC",
+    "items": [
+     {
+      "title": "UnitedHealth issues mixed 2027 outlook as it cuts costs",
+      "url": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html"
+     },
+     {
+      "title": "People from all walks of life are using AI more than ever before, CNBC survey finds",
+      "url": "https://www.cnbc.com/2026/12/15/ai-usage-survey.html"
+     },
+     {
+      "title": "H&R Block to pay $5 million in refunds in free tax filing settlement",
+      "url": "https://www.cnbc.com/2026/12/15/hr-block-free-tax-filing-settlement.html"
+     },
+     {
+      "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+      "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html"
+     },
+     {
+      "title": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
+      "url": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html"
+     }
+    ]
+   },
+   {
+    "outlet": "CNA",
+    "items": [
+     {
+      "title": "Commentary: Look beyond prices when assessing StarHub-M1’s proposed merger",
+      "url": "https://www.channelnewsasia.com/commentary/starhub-m1-merger-prices-plans-5g-coverage-security-6717291"
+     },
+     {
+      "title": "Commentary: A cyberattack every 6 minutes - that's just the beginning",
+      "url": "https://www.channelnewsasia.com/commentary/cyberattack-woolworths-changi-data-breach-artex-6717441"
+     },
+     {
+      "title": "Nvidia provided Oracle's $15.7 billion equipment financing, Semafor reports",
+      "url": "https://www.channelnewsasia.com/business/nvidia-provided-oracles-157-billion-equipment-financing-semafor-reports-6718741"
+     },
+     {
+      "title": "Michigan sues Meta over allegedly profiting from scam advertisements",
+      "url": "https://www.channelnewsasia.com/business/michigan-sues-meta-over-allegedly-profiting-scam-advertisements-6718716"
+     },
+     {
+      "title": "Vulnerabilities in AI financing could amplify a market correction, says Bank of Canada",
+      "url": "https://www.channelnewsasia.com/business/vulnerabilities-in-ai-financing-could-amplify-market-correction-says-bank-canada-6718571"
+     }
+    ]
+   }
+  ]
+ },
+ "health": {
+  "ok": 77,
+  "failed": {}
+ },
+ "stats": {
+  "candidates": 251,
+  "sources_ok": 77
+ }
+}
