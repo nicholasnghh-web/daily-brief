@@ -1,0 +1,539 @@
+{
+ "mode": "gemini",
+ "cover": {
+  "headline": "Google Launches Gemini Helium to Slash Agent and Coding Costs",
+  "dek": "The new model promises faster execution and lower token counts as the price war among frontier AI providers intensifies.",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObF9BX3FRZU0yV0t0cC14MGVVRlc1ei0xbXh0Uzk4Z2NHaGZfa3BRdnlOWXY1aDQzdlh5QnoxSW5mYXVpMjctRjlOTlR4VGNMTTVMaURoR3QzSGNZc1gxZnpiUXhSSDV3TVkxVk1PQ3l3WU9QdHZ5Y1ZGR19vdGwwUWVndEFIYWdYNEd2NU5Kb19GakMyM200cGt5TmJiTFY5ajBKMHJrWkEydw?oc=5",
+  "source": "The Decoder",
+  "section": "ai"
+ },
+ "take": "The AI pricing and performance war just took another sharp turn with Google dropping Gemini Helium, directly targeting developer efficiency and agent cost structures. Keep an eye on how quickly these drops pressure API margins, and watch the broader macro bounce as Wall Street rides late-year momentum despite lingering rate questions. In the region, tighten up cyber and operational security given the ongoing scam syndicates operating across Southeast Asia.",
+ "telegram": [
+  {
+   "text": "Google launched Gemini Helium, a lower-cost model cutting programming costs by up to 30%.",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObF9BX3FRZU0yV0t0cC14MGVVRlc1ei0xbXh0Uzk4Z2NHaGZfa3BRdnlOWXY1aDQzdlh5QnoxSW5mYXVpMjctRjlOTlR4VGNMTTVMaURoR3QzSGNZc1gxZnpiUXhSSDV3TVkxVk1PQ3l3WU9QdHZ5Y1ZGR19vdGwwUWVndEFIYWdYNEd2NU5Kb19GakMyM200cGt5TmJiTFY5ajBKMHJrWkEydw?oc=5"
+  },
+  {
+   "text": "S&P 500 and Dow surged as tech stocks rallied hard to close out the week.",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ3o0dlJNT3laN3dmUlZzcU5tQmtadE1qbHBwWFdWLU00RVljSE5zTENwSFFiV3JVR3A0U0J0dEF5NTNnV0FGWUdRWVcwaXFMSjBQUW1taEc0Y0FvZzFhNGIzcDlDWlFuMzVIRm1lX2lNenA1TXF6ZjhlX0dobWdPeGRnUzlQa0haMnhmYzJiT2g?oc=5"
+  },
+  {
+   "text": "PC Jeweller approved a 750 crore investment to scale its lab-grown diamond and lightweight jewelry retail footprint.",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSlhKSjR2MGg5dS13N0VFLUhuR2J0X2JIZ3N1eW4xMV91ZEFvaU1FNl9MbkNLT1N2TExnYTk3dVlrWWRvUWZHeWJKZmJscE5rNVM4YVJPV082VEdrOU9SbkcxZnZsMWVXU1BucFBxRlFScXRCUEp1WUQwdkQ1cUVNeElSV2hsa1RTdXNkUEktZy1mcW5RS3d2bDUyWXVyM201a0NYSEJBb2xlWkV6dm9wSHBKamN5UnhoTEdIMDhZNU5WRWNOOU0xenM3N0U4RlZWcl9xWWVpbTQ3NzZmSWc?oc=5"
+  },
+  {
+   "text": "CATL sued the Pentagon to overturn its Chinese military company designation after losing US partnerships.",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUXNENGh1NFc0blNUTm42Z09DZ21sVl9lQ2JZVkZnU2R1OWtIbEFOaUtvSGJ3T1p6UXotZDNzWkJHYmQ0OWZscEVITWExWVhPZUh4NExvckxtOUhQUjNlRXgxTWFkclJFTUI3NXdZTWRJdllqZ0g2RmdnWGpYZzUyMWg0eFhtYTFjbXpac0FLdzBEZ0dFRGVyazZ5eHlua2JDbEJFNng0YmNwdGZOUDZkclhkQXVoWXA2NjZVMEJoOXdXbUJ1YUlwVDkySWRGVy1La2ZPVkZucGN3dU1FWVJEM043b3BkZ2NP?oc=5"
+  },
+  {
+   "text": "Elias Pettersson left a Canucks game following a frightening collision with teammate Paul Cotter.",
+   "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxPT2MzRVd1WnhLckpYQjFTYTQ3T1RJanJiY2pmd0VCZFZ2OE1NcTAzXzhjbEpzWm15YVFDejRHTTRsQ2pQMjdtZldkRjJnYXl6MzhtT0ZvMFV6dldGWTBOdjVTdnpuQ3lmNVVIbFVUdnpOWkt2bmJnczVKSGxFWVJYclhWUXk0a0p3Z0JTQ1BTbUo1OEt4eVFscjNQT1NFQzVmLUt4X2tzWTNZVzVCeW1Tcm1qWWZVV1Bka1I3S1pEOTRHWEpkblBlbkdIQWhlVlhuVDZVX09zYm5CMGpoaU9aczd5b3Fza0IwLThUSmxNNWVWczF6cmNZTnktVEM0Tk4tSlBHVlhpMWdQeU1Pb201RFFxNC1NbnhPWGZHTk1MLU5Sem5USzR2REtvTmRYbFQ3ekIwWEI5cVJpVkJMYkJPZGZpUWx5RGJSYnkxQmhON29YSDlKamNWaF9JeUNNMnZrN09DRUt0MVNHY2xkNGdHUXY4VWtRNDY5UnJ2dXBn0gGzAkFVX3lxTFB1QkhfNjJrVFliNllNbUpXaU45c2RjN1VtUm5PdXJIb3dtWXFxdExVbGhCUmdaVE0wc1B0MTJJcGlVSnJhdTltcllaV0d0bzFUbGhGYkpwLTFLdUFjZW1oMzZXZEx5M29BbDF4RU5GbmpVRjJZS0pGZmYyaDdmUmtMVmZneDF1ZHFXWXNVR2xKYVA5V3MyTnJ4RUZPRTFRRnlSM1hDMVAydXVqWE5ncjdvdXJ1LUo5RnVMUkZWOHZlNXRJWTFxckVaOFB6bU95UmFySnNtSVRPME9oUFNmYW10b3NqSXFWX0p5ODdTdmtsVThaQVkxYzBWcU1tODFiT1FqU3Nld1gtMU1INFFwT1RaNkIxWEx3ZXB4aTlOLWxVM1pZQmJOeHZyczZkRjFoeW1nSk0?oc=5"
+  },
+  {
+   "text": "PM Lawrence Wong stressed AI Commons and economic integration as Singapore's key ASEAN priorities.",
+   "url": "https://www.channelnewsasia.com/singapore/singapore-canada-ai-commons-lawrence-wong-6724516"
+  },
+  {
+   "text": "Chinese brands continue aggressively chipping away at Nike's running shoe dominance globally.",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWnBtMUJLbTlJc1Z1NHI0MHFyczV3MTVBYjhIbDkwTlppUHBpQnRTdWY3R0FDQzdUOHZHSlQxUnEzWkYzcy1pYnVJZ0VlckJlcTNZOXJIZk9MTWpkcTlQb0RQaDdqQkFhSTBndXZiTXhfVVpubnJjTmc5bkZZUnlLRWplU2J1dHNoM0FPMHlrMENMLUJrOTlyUDZLM1lhUnI4cVNyV0ZDY2o?oc=5"
+  }
+ ],
+ "singapore": [
+  {
+   "text": "PM Wong emphasized AI Commons and economic integration as Singapore's priorities during its ASEAN chairmanship.",
+   "url": "https://www.channelnewsasia.com/singapore/singapore-canada-ai-commons-lawrence-wong-6724516"
+  },
+  {
+   "text": "Instarem is shutting down its consumer business and Amaze travel card following a recent cybersecurity incident.",
+   "url": "https://www.channelnewsasia.com/singapore/instarem-amaze-consumer-business-shut-down-6725231"
+  },
+  {
+   "text": "Sixteen Singaporeans were arrested overseas by the CNB after being lured into transnational drug trafficking rings.",
+   "url": "https://www.channelnewsasia.com/singapore/drug-trafficking-malaysia-cambodia-cnb-6724821"
+  },
+  {
+   "text": "Tax experts note billions in US multinational tax savings in Singapore do not prove illegal profit shifting.",
+   "url": "https://www.channelnewsasia.com/singapore/us-companies-tax-savings-profit-shifting-6723341"
+  }
+ ],
+ "canucks": "Even the medical staff are on the injury list as Pettersson takes a hit from his own teammate.",
+ "markets_line": "S&P 500: 7,301.33 (+1.46%) | Nasdaq: 24,888.18 (+1.92%) | Hang Seng: 21,872.67 (-0.38%) | Brent: $88.23 (-1.59%) | BTC: $45,899 (+0.28%) | ETH: $1,524.75 (+2.59%)",
+ "sections": [
+  {
+   "id": "ev",
+   "title": "Charge+ & EV",
+   "kicker": "Charging",
+   "intro": "Flash charging footprints expand across Asia while hardware makers battle US regulatory walls.",
+   "stories": [
+    {
+     "id": "f9699b1689",
+     "headline": "BYD Builds Ultra-Fast Flash Charging Network at Ferocious Pace",
+     "summary": "BYD is aggressively rolling out its proprietary ultra-fast flash charging infrastructure to support its latest high-voltage vehicle platforms across domestic and regional markets.",
+     "why": "Direct context on how our regional competitors are locking down charging infrastructure ecosystems.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8wMmU2SmtydTBaZlNVNEJBN2lERUNwODUzY1dSVXQzUm1BY1p3MjZlb2p0WDRxRlJnYUZPZEtSMkVpaW51Ui0tVlVKQk5oYTZjQnpybHRpME1QeFg5cFgzRUdNc3dRZzFNbUdRYVZ5UQ?oc=5",
+     "source": "InsideEVs",
+     "published": "2026-12-18T08:20:09+00:00"
+    },
+    {
+     "id": "3994364bfd",
+     "headline": "BYD's First Overseas Tech-Partnership Battery Plant Begins Operations in Vietnam",
+     "summary": "The $130 million Kim Long battery pack plant in Vietnam has officially commenced operations, built in 11 months with an initial annual capacity of 3 GWh using BYD battery technology.",
+     "why": "Highlights the rapid manufacturing buildout happening right next door in our manufacturing footprint.",
+     "deep_dive": "",
+     "url": "https://cnevpost.com/2026/12/18/byd-1st-overseas-battery-plant-begins-operations-vietnam/",
+     "source": "CnEVPost",
+     "published": "2026-12-18T05:39:55+00:00"
+    },
+    {
+     "id": "363be4f58e",
+     "headline": "CATL Sues Pentagon Over Military Designation",
+     "summary": "Battery giant CATL has filed a lawsuit against the US Department of Defense to overturn its Chinese military company designation, arguing the listing unjustly severed its lucrative US partnerships.",
+     "why": "A stark reminder of how geopolitical labeling directly fractures global clean-energy supply chains.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUXNENGh1NFc0blNUTm42Z09DZ21sVl9lQ2JZVkZnU2R1OWtIbEFOaUtvSGJ3T1p6UXotZDNzWkJHYmQ0OWZscEVITWExWVhPZUh4NExvckxtOUhQUjNlRXgxTWFkclJFTUI3NXdZTWRJdllqZ0g2RmdnWGpYZzUyMWg0eFhtYTFjbXpac0FLdzBEZ0dFRGVyazZ5eHlua2JDbEJFNng0YmNwdGZOUDZkclhkQXVoWXA2NjZVMEJoOXdXbUJ1YUlwVDkySWRGVy1La2ZPVkZucGN3dU1FWVJEM043b3BkZ2NP?oc=5",
+     "source": "GlobalChinaEV",
+     "published": "2026-12-18T09:10:39+00:00"
+    }
+   ]
+  },
+  {
+   "id": "diamonds",
+   "title": "Lab-Grown Diamonds",
+   "kicker": "Diamonds",
+   "intro": "Retail consolidation and massive lab investments highlight shifting dynamics in the diamond market.",
+   "stories": [
+    {
+     "id": "01f3ccabbb",
+     "headline": "PC Jeweller Approves ₹750 Crore for Lab-Grown Diamonds",
+     "summary": "The board of PC Jeweller has cleared a massive ₹750 crore investment into its subsidiary to scale up its push into lightweight jewelry and lab-grown diamond retail.",
+     "why": "Validates the heavy retail pivot toward lab-grown stones by major legacy jewellers.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSlhKSjR2MGg5dS13N0VFLUhuR2J0X2JIZ3N1eW4xMV91ZEFvaU1FNl9MbkNLT1N2TExnYTk3dVlrWWRvUWZHeWJKZmJscE5rNVM4YVJPV082VEdrOU9SbkcxZnZsMWVXU1BucFBxRlFScXRCUEp1WUQwdkQ1cUVNeElSV2hsa1RTdXNkUEktZy1mcW5RS3d2bDUyWXVyM201a0NYSEJBb2xlWkV6dm9wSHBKamN5UnhoTEdIMDhZNU5WRWNOOU0xenM3N0U4RlZWcl9xWWVpbTQ3NzZmSWc?oc=5",
+     "source": "Ahmedabad Mirror",
+     "published": "2026-12-18T10:10:55+00:00"
+    },
+    {
+     "id": "c6fc33f657",
+     "headline": "Lab-Grown Diamonds Squeeze Mined Producers",
+     "summary": "Surging production and consumer adoption of lab-grown diamonds continue to pressure traditional mined diamond producers, driving ongoing mine closures, layoffs, and asset writedowns.",
+     "why": "Core market dynamics for wholesale and retail pricing trends in our sector.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVlQyZ3pSNmZHOTJBc29KQVJwOWZCNW95RHYzVWN2XzhHbWNZNTY2R05hcC1BSWN5Z3lGQUtxS1Z1cnhJVk5FRUFNWnlLOGdGWExkYWFydTNhV0xjVTBTMXZmWExOaHR3TEpaQzE0c2czbV9xSHhfVWtKV2dMeVNhYk8tZ1JXaVBpeGhjUnc1UFk0TnJUQWlzQ1p5R2RZYU81Rk5qWUY1aHk2YWxXWktJYU10V0Q2QUlUTHlRSVFYeWVOYnNVc3F5Y00yQ0FUM19PZGJPQTI2RlhyY3dEdnJVUlVWMGk?oc=5",
+     "source": "Google News",
+     "published": "2026-12-18T17:00:34+00:00"
+    },
+    {
+     "id": "4f393136dd",
+     "headline": "IGI to Build World's Biggest Diamond Certification Lab in Surat",
+     "summary": "International Gemological Institute is moving forward with plans to construct the world's largest diamond certification laboratory in Surat by mid-next year.",
+     "why": "Important infrastructure scaling for grading and verification pipelines in the region.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPdDRDM3gxMG9pOEladHRpYnBmU0cya0p6eUw3WklkaXcxbnJSWTVZLUZKR1VRVjkySXd2VlNTOEVMcE1pU2FTTDY3VnVjdEoweEN0R243UDJHX1hRc21oZW9VbWJHVGVKU3ZPT3dfRXgwZEVmeDZQWUhzd0kxbUQzMzV2X0owWW5fUWVYcHJmcW9GX2RVWUk1U3BhZlYydzNhUnFZRHBSbXZuSUNEUWZJYVpqN0gzNkl0Z0NVUFJNajhhNHdOdXdpT3NKV19xdkVGUEJTWDVNT2VVa1AzZVNSNHBITTJMNUVqOEJ2NlRDRmFFQ2ZNbi1SOXZxTEgwTklyRXVnNU5XSV9zRHhQSXVVQ01zR1c4UjDSAZwCQVVfeXFMTTRLelRQWkJCN1hRNE1aZGlQdUNaMU10aWsxRmJ0cXJJSlpnVzQtWWJ4X3dGXzNVb3M1RVNxazdlUW1WNjd0YTYxOHpaeHR2NmRIcUFjbEQ4Y0pFODkxNHpCR2t4UWNidmhEcUxrY1NBa192THlFYzhROHQ1VEQwcGVNdW1HeFRzYklkUzRRcDR4a0tDU2wwQVYtQWpwbmtwem9BVk05emJrZGl0ZEVybmY1RVFNM2NPNXlXQ1FlckdCNTY1WkktbnppMGZlWVE0SUtjMXpvb0NGNkdMejRoTElCbXRHVzc4eE1xX1hCODRGWlVCbjlSektfMkZOaWZjOUZjdERuQlkwSU0teGtuQllDUEVScGVoWWlmYWs?oc=5",
+     "source": "The Economic Times",
+     "published": "2026-12-18T07:20:27+00:00"
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "title": "Cambodia & Singapore Business",
+   "kicker": "Markets & Policy",
+   "intro": "Cross-border dialogues look to streamline investment frameworks while regional security crackdowns continue.",
+   "stories": [
+    {
+     "id": "0903a68e96",
+     "headline": "Singapore Reclamation Plans Raise Questions Over Sand Sources",
+     "summary": "New island reclamation plans in Singapore have sparked environmental and supply questions regarding sand dredging sources as regional trade channels react.",
+     "why": "Relevant backdrop for regional infrastructure logistics and trade flows.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZjh2T1JhRlJFVlp6N3VYY3BwV2JKT0hWOUpSWGtWbk1DNWluWTRnUERMLXloWjAzX0hEbzQwc1JkXy0wbTVvNW5sTXhNcHNJbERlLU5VRzJ0bEViUzlQelFxeFR4TzlJcmtoZGtacnhyNVMyMTlpMmJUdkFUemZCVzVyZXJuQ1liZkdUMWk4eW5pVDkxWGlXdVkzdGdOajRYV3BQb2ZsWUQ4Z28yUjZBZEZjeDRJN0FFSTUtd3drY29Mb1VwbEtTMGtmeFlIdk11RlRhUkp1SXRPUDFMdHJXR0VoMHkzZw?oc=5",
+     "source": "The Online Citizen",
+     "published": "2026-12-18T14:03:39+00:00"
+    },
+    {
+     "id": "e49c1ea1d1",
+     "headline": "Cambodia Launches Instant Stock Trading Accounts to Attract Investors",
+     "summary": "Cambodia has introduced instant stock trading account capabilities designed to lower barriers to entry and attract retail capital into the local exchange.",
+     "why": "Signs of digital maturation in local financial market infrastructure.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdmJSZ0VyZnBFR21CaWJya1NvbEtwaXdYWHVxYzVCWm9jNXVEOTRUejNKOTdDdElBRnRYZTlES1JSd0h5NXNYeXR1Y3pfYTRMQ2JDOEhjaFpOUTlrTVUxM0pTa0NwOGVmT2F6STFjb0hMNUI4QU5jVlFSWUxyMTVGTmVCWDBEV2lTU1VRblROb21fNUltb0VFQ043dUZMY0pDNUEwVzhuV1FNTmZaM2c?oc=5",
+     "source": "Khmer Times",
+     "published": "2026-12-18T12:27:03+00:00"
+    },
+    {
+     "id": "3da2d73e05",
+     "headline": "CNB Warns of Online Job Scams Linked to Regional Trafficking",
+     "summary": "Authorities have issued fresh warnings over online job scams after multiple individuals were arrested abroad following recruitment by transnational syndicates.",
+     "why": "Operational security context for managing local and regional staffing pipelines.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1MTlpwXzBIWnhaNy1DMUdabWRFYmhUOE9ld0JISTAyNm1ZUGhnY2dyaGw1UGFTOW9ib3U0UHZhRVpPVDdJOS1NZ0JQREtDSXN4azRacG5VSXNLRzFMbUpOS3FycmZjQ001bEtrNDFUTFZaNkp1ajc1RQ?oc=5",
+     "source": "AsiaOne.com",
+     "published": "2026-12-18T05:18:23+00:00"
+    }
+   ]
+  },
+  {
+   "id": "food",
+   "title": "Food & F&B",
+   "kicker": "Food",
+   "intro": "Value-chain localization and packaging trends dominate regional food industry updates.",
+   "stories": [
+    {
+     "id": "6c98412791",
+     "headline": "KOFI Opens Coffee Processing Facility to Keep Value Local",
+     "summary": "KOFI has opened a new coffee processing facility in Cambodia aimed at keeping more value-add processing within the domestic market rather than exporting raw beans.",
+     "why": "Good case study on domestic value chain capture in the local food and beverage space.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNEZSeUxtTkM4TmJJeXVjRldBekx0S1VhZVViWlhfS0FxUFJLOHV4MG1fcEJLUXN2XzI1WEFxcWZqZnFIMFNXcS13d3Atc2lRR2dqam4zNDRIWmVLcmh0aDgzLUcwVTlBVko4QXZVampiLWEyVzJqYXlObGozanZYTGFnMVhnOU1PazlFQ0hiVHNxX2R5QkZuS0Y5cjE0UnVDb1BRYmc1ZkwyOHluY1hRdTA3VzhBcG1uT3FDaXpBMHAxbDcxVWJVRFFtc1B0UWM?oc=5",
+     "source": "Cambodia Investment Review",
+     "published": "2026-12-18T03:30:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI",
+   "kicker": "Artificial Intelligence",
+   "intro": "Google drops another high-efficiency model into the ring as the race for cheaper agent infrastructure accelerates.",
+   "stories": [
+    {
+     "id": "f11c13d373",
+     "headline": "Google Launches Gemini Helium for Everyday Work and Agents",
+     "summary": "Google has rolled out Gemini Helium, a lower-cost and faster AI model designed specifically to handle high-volume AI workloads and autonomous agents efficiently. Early benchmarks show it significantly undercuts older architectures on price while maintaining high intelligence indices.",
+     "why": "Directly impacts how we architect and cost out internal AI tooling and automated systems.",
+     "deep_dive": "Helium trades marginal frontier breadth for massive inference efficiency gains, cutting programming costs by up to 30 percent and token consumption by 40 percent compared to predecessors. For builders deploying agentic workflows at scale, this changes the unit economics of LLM API calls.",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObF9BX3FRZU0yV0t0cC14MGVVRlc1ei0xbXh0Uzk4Z2NHaGZfa3BRdnlOWXY1aDQzdlh5QnoxSW5mYXVpMjctRjlOTlR4VGNMTTVMaURoR3QzSGNZc1gxZnpiUXhSSDV3TVkxVk1PQ3l3WU9QdHZ5Y1ZGR19vdGwwUWVndEFIYWdYNEd2NU5Kb19GakMyM200cGt5TmJiTFY5ajBKMHJrWkEydw?oc=5",
+     "source": "The Decoder",
+     "published": "2026-12-18T18:34:29+00:00"
+    },
+    {
+     "id": "2eef5e54d0",
+     "headline": "OpenAI Adds Live Video Chat to ChatGPT",
+     "summary": "OpenAI is rolling out live video capabilities directly inside ChatGPT, enabling users to stream phone camera feeds for real-time visual analysis and conversational answers.",
+     "why": "Another step toward multimodal, low-latency agents that can reason over physical environments.",
+     "deep_dive": "Integrating continuous visual inputs into consumer-facing voice and text loops requires massive streaming inference optimization. It signals that real-time video processing is becoming standard infrastructure for top-tier foundational models.",
+     "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+     "source": "TechCrunch AI",
+     "published": "2026-12-18T16:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "title": "Business & Markets",
+   "kicker": "Money",
+   "intro": "Wall Street rallies to wrap up the week despite cautious tech guidance.",
+   "stories": [
+    {
+     "id": "b4513b559f",
+     "headline": "S&P 500 and Dow Surge as AI Stocks Rally",
+     "summary": "US markets posted massive gains, led by a strong resurgence in artificial intelligence and tech equities that helped erase earlier weekly jitters.",
+     "why": "Broad market tailwinds heading into year-end.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ3o0dlJNT3laN3dmUlZzcU5tQmtadE1qbHBwWFdWLU00RVljSE5zTENwSFFiV3JVR3A0U0J0dEF5NTNnV0FGWUdRWVcwaXFMSjBQUW1taEc0Y0FvZzFhNGIzcDlDWlFuMzVIRm1lX2lNenA1TXF6ZjhlX0dobWdPeGRnUzlQa0haMnhmYzJiT2g?oc=5",
+     "source": "AP News",
+     "published": "2026-12-17T21:46:00+00:00"
+    },
+    {
+     "id": "4adf1cc5f9",
+     "headline": "Asian Stocks Lose Steam on Micron Guidance",
+     "summary": "Investor optimism across Asian indices fizzled out following cautious forward guidance from chipmaker Micron, capping regional gains.",
+     "why": "Mixed sentiment signals for Asian semiconductor and tech equities.",
+     "deep_dive": "",
+     "url": "https://www.wsj.com/finance/stocks/asian-stocks-rise-on-renewed-tech-optimism-ac9a4e2d?mod=rss_markets_main",
+     "source": "WSJ Markets",
+     "published": "2026-12-18T07:48:00+00:00"
+    },
+    {
+     "id": "f701ea0a5f",
+     "headline": "Fed Vote on Bank Rules Highlights Executive Influence",
+     "summary": "A divisive Federal Reserve vote to ease capital requirements for major banks underscored shifting regulatory pressures under current executive branch oversight.",
+     "why": "Macro regulatory shifts impacting major banking liquidity rules.",
+     "deep_dive": "",
+     "url": "https://www.nytimes.com/2026/12/18/business/fed-bank-rules-trump-influence.html",
+     "source": "NYT Business",
+     "published": "2026-12-18T20:49:02+00:00"
+    }
+   ]
+  },
+  {
+   "id": "sports",
+   "title": "Sport",
+   "kicker": "Sport",
+   "intro": "Injuries mount on the NHL front while Formula 1 gears up for the Chinese circuit.",
+   "stories": [
+    {
+     "id": "69ad3b2567",
+     "headline": "Elias Pettersson Exits Canucks Game After Frightening Collision",
+     "summary": "Vancouver forward Elias Pettersson was forced to leave a game following a heavy collision with teammate Paul Cotter, adding to the team's ongoing roster woes.",
+     "why": "Another painful blow for the Canucks' season outlook.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxPT2MzRVd1WnhLckpYQjFTYTQ3T1RJanJiY2pmd0VCZFZ2OE1NcTAzXzhjbEpzWm15YVFDejRHTTRsQ2pQMjdtZldkRjJnYXl6MzhtT0ZvMFV6dldGWTBOdjVTdnpuQ3lmNVVIbFVUdnpOWkt2bmJnczVKSGxFWVJYclhWUXk0a0p3Z0JTQ1BTbUo1OEt4eVFscjNQT1NFQzVmLUt4X2tzWTNZVzVCeW1Tcm1qWWZVV1Bka1I3S1pEOTRHWEpkblBlbkdIQWhlVlhuVDZVX09zYm5CMGpoaU9aczd5b3Fza0IwLThUSmxNNWVWczF6cmNZTnktVEM0Tk4tSlBHVlhpMWdQeU1Pb201RFFxNC1NbnhPWGZHTk1MLU5Sem5USzR2REtvTmRYbFQ3ekIwWEI5cVJpVkJMYkJPZGZpUWx5RGJSYnkxQmhON29YSDlKamNWaF9JeUNNMnZrN09DRUt0MVNHY2xkNGdHUXY4VWtRNDY5UnJ2dXBn0gGzAkFVX3lxTFB1QkhfNjJrVFliNllNbUpXaU45c2RjN1VtUm5PdXJIb3dtWXFxdExVbGhCUmdaVE0wc1B0MTJJcGlVSnJhdTltcllaV0d0bzFUbGhGYkpwLTFLdUFjZW1oMzZXZEx5M29BbDF4RU5GbmpVRjJZS0pGZmYyaDdmUmtMVmZneDF1ZHFXWXNVR2xKYVA5V3MyTnJ4RUZPRTFRRnlSM1hDMVAydXVqWE5ncjdvdXJ1LUo5RnVMUkZWOHZlNXRJWTFxckVaOFB6bU95UmFySnNtSVRPME9oUFNmYW10b3NqSXFWX0p5ODdTdmtsVThaQVkxYzBWcU1tODFiT1FqU3Nld1gtMU1INFFwT1RaNkIxWEx3ZXB4aTlOLWxVM1pZQmJOeHZyczZkRjFoeW1nSk0?oc=5",
+     "source": "The Times of India",
+     "published": "2026-12-18T15:19:00+00:00"
+    },
+    {
+     "id": "e601137367",
+     "headline": "Lewis Hamilton Expects Red Bull Threat in Chinese Grand Prix",
+     "summary": "Ahead of the race weekend, Lewis Hamilton noted that Red Bull remains the primary pace threat to navigate on the Shanghai circuit.",
+     "why": "Early race weekend form guide for F1 fans.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVzBBU3J0T2dFUkt0eDNDTUJ5TjY3ZXRQRHFRS1ptNjJXT0ZMUWV5b2hieFprSDV6VlVkYnlybmFCd2RncWN5RTd5cHN6aDNJM3RXWGMxUS1Ec0syRU9tdkh1cGd2RzFtVGtNWmd3WXlQQXVESGV6cWxJbkdSNG9jS3l4dGNuYzFldUVUYVFtaXd1bmFUUUNaaHk0MnRGZWZBM2l6WVd2QVl5VEtrQmc?oc=5",
+     "source": "Formula 1",
+     "published": "2026-12-18T09:04:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fitness",
+   "title": "Run & Train",
+   "kicker": "Fitness",
+   "intro": "Chinese footwear brands continue making serious inroads against Western giants.",
+   "stories": [
+    {
+     "id": "53924236a9",
+     "headline": "How Chinese Brands Are Challenging Nike's Running Shoe Dominance",
+     "summary": "Industry analysis highlights how major Chinese athletic brands are leveraging advanced foam tech and aggressive pricing to erode Nike's long-standing dominance in the global running shoe market.",
+     "why": "Direct insight into the technical and market rise of brands like Li-Ning and Anta.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWnBtMUJLbTlJc1Z1NHI0MHFyczV3MTVBYjhIbDkwTlppUHBpQnRTdWY3R0FDQzdUOHZHSlQxUnEzWkYzcy1pYnVJZ0VlckJlcTNZOXJIZk9MTWpkcTlQb0RQaDdqQkFhSTBndXZiTXhfVVpubnJjTmc5bkZZUnlLRWplU2J1dHNoM0FPMHlrMENMLUJrOTlyUDZLM1lhUnI4cVNyV0ZDY2o?oc=5",
+     "source": "Newswav",
+     "published": "2026-12-18T07:00:04+00:00"
+    }
+   ]
+  },
+  {
+   "id": "offduty",
+   "title": "Off Duty",
+   "kicker": "Films, Games & Travel",
+   "intro": "MCU event releases dominate entertainment headlines.",
+   "stories": [
+    {
+     "id": "2e0684d119",
+     "headline": "Avengers: Doomsday Eyes Massive Opening Weekend Box Office",
+     "summary": "The latest installment in the Marvel Cinematic Universe is tracking toward a massive domestic opening weekend haul, drawing massive crowds to theaters despite polarized early reviews.",
+     "why": "Major pop culture event viewing for the sci-fi and Marvel crowd.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObWY2V3J3UVpMWkZSOXo0ejlnV2NrQWx6SzNObGh4R09JQ19UclpkVGFtc3Y1RFZhRTJ5dUR2QmhBbnR3TGk3R0otUU93ZDB6X1RHU0czZENSdDNUVEt6RlBnMFZzaTk3dWQxSGEyejNFTTN1MlNGa2hHTFpsS0VIVjBB?oc=5",
+     "source": "Deadline",
+     "published": "2026-12-18T21:01:00+00:00"
+    }
+   ]
+  }
+ ],
+ "editor_model": "gemini-2.5-flash",
+ "date": "2026-12-19",
+ "date_label": "Saturday 19 December 2026",
+ "edition_name": "The Morning Edition",
+ "tagline": "Nick's daily read: EV, diamonds, business, food, AI, sport",
+ "goatcounter": "",
+ "generated_label": "19 Dec 05:11 +07",
+ "data": {
+  "sports": [],
+  "weather": [
+   {
+    "name": "Phnom Penh",
+    "hi": 33,
+    "lo": 26,
+    "rain": 0,
+    "label": "Drizzle",
+    "icon": "🌦️"
+   },
+   {
+    "name": "Singapore",
+    "hi": 30,
+    "lo": 24,
+    "rain": 100,
+    "label": "Showers",
+    "icon": "🌧️"
+   },
+   {
+    "name": "Vancouver",
+    "hi": 9,
+    "lo": 3,
+    "rain": 67,
+    "label": "Rain",
+    "icon": "🌧️"
+   }
+  ],
+  "crypto": [
+   {
+    "label": "BTC",
+    "price": 45899,
+    "change": 0.28
+   },
+   {
+    "label": "ETH",
+    "price": 1524.75,
+    "change": 2.59
+   }
+  ],
+  "fx": [
+   {
+    "label": "USD/SGD",
+    "price": 1.301914
+   },
+   {
+    "label": "SGD/USD",
+    "price": 0.7680998898544757
+   },
+   {
+    "label": "USD/KHR",
+    "price": 4073.636224
+   }
+  ],
+  "indices": [
+   {
+    "label": "S&P 500",
+    "price": 7301.330078125,
+    "change": 1.46
+   },
+   {
+    "label": "Nasdaq",
+    "price": 24888.1796875,
+    "change": 1.92
+   },
+   {
+    "label": "Hang Seng",
+    "price": 21872.669921875,
+    "change": -0.38
+   },
+   {
+    "label": "Brent",
+    "price": 88.2300033569336,
+    "change": -1.59
+   }
+  ],
+  "podcasts": [
+   {
+    "show": "The Journal (WSJ)",
+    "title": "Is This the Worst Job in America?",
+    "url": "https://video-api.wsj.com/podcast/rss/wsj/the-journal",
+    "summary": "Chicken is America's most popular meat, but the $80 billion chicken industry wouldn't survive without one of the worst jobs in the U.S. Covert crews of chicken catchers wrangle thousands of birds by hand each week. It’s physically…",
+    "date": "2026-12-17"
+   },
+   {
+    "show": "Business Daily (BBC)",
+    "title": "Taking stock: Lutnick grilled in Senate over chip exports to China",
+    "url": "http://www.bbc.co.uk/programmes/w3ct8gbd",
+    "summary": "US commerce secretary Howard Lutnick is grilled by senators for over three hours and seeks to deflect blame away from himself for the smuggling of top-of-the-range Nvidia computer chips to China. In often heated testimony, he says Alice…",
+    "date": "2026-12-17"
+   }
+  ],
+  "headlines": [
+   {
+    "outlet": "Wall Street Journal",
+    "items": [
+     {
+      "title": "Commerce Adds Chip, Cloud Firms to Blacklist After Lutnick Testimony",
+      "url": "https://www.wsj.com/business/commerce-adds-chip-cloud-firms-to-blacklist-after-lutnick-testimony-9bd4435e?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "Kroger Hires Former Walmart Executive To Pick Products And Set Prices",
+      "url": "https://www.wsj.com/business/retail/kroger-hires-former-walmart-executive-to-pick-products-and-set-prices-e0cbd95d?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "This Year’s Biggest News Stories, From Artificial Intelligence to the Iran War to America’s 250th, as Told by WSJ",
+      "url": "https://www.wsj.com/business/biggest-news-stories-2026-artificial-intelligence-iran-war-ee625352?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "See How Much Nvidia Stock Is Held by Members of Congress",
+      "url": "https://www.wsj.com/politics/policy/see-how-much-nvidia-stock-is-held-by-members-of-congress-fadcd9e0?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "GM to Make Tomahawk Missile Parts in Latest Defense Expansion",
+      "url": "https://www.wsj.com/business/autos/gm-to-make-tomahawk-missile-parts-in-latest-defense-expansion-0266a69a?mod=pls_whats_news_us_business_f"
+     }
+    ]
+   },
+   {
+    "outlet": "New York Times",
+    "items": [
+     {
+      "title": "What to Know About ‘Dunesday,’ the Parallel Releases of ‘Dune’ and ‘Avengers’",
+      "url": "https://www.nytimes.com/2026/12/18/movies/avengers-doomsday-dune-part-three-dunesday-release.html"
+     },
+     {
+      "title": "Two Years After Brian Thompson’s Killing, UnitedHealthcare Remains a Target of Consumer Outrage",
+      "url": "https://www.nytimes.com/2026/12/18/nyregion/unitedhealthcare-cost-mangione-thompson.html"
+     },
+     {
+      "title": "Who Should Have Stopped Nvidia Chips From Reaching China?",
+      "url": "https://www.nytimes.com/video/business/100000011350267/who-should-have-stopped-nvidia-chips-from-reaching-china.html"
+     },
+     {
+      "title": "Fed Vote on Bank Rules Shows Trump’s Influence",
+      "url": "https://www.nytimes.com/2026/12/18/business/fed-bank-rules-trump-influence.html"
+     },
+     {
+      "title": "How Carl Icahn’s $25 Billion Fortune Practically Vanished",
+      "url": "https://www.nytimes.com/2026/12/18/business/carl-icahn-fortune.html"
+     }
+    ]
+   },
+   {
+    "outlet": "CNBC",
+    "items": [
+     {
+      "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+      "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html"
+     },
+     {
+      "title": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
+      "url": "https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html"
+     },
+     {
+      "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+      "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html"
+     },
+     {
+      "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+      "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html"
+     },
+     {
+      "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+      "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html"
+     }
+    ]
+   },
+   {
+    "outlet": "CNA",
+    "items": [
+     {
+      "title": "Billions in tax savings for US multinationals in Singapore do not prove profit shifting, tax experts say",
+      "url": "https://www.channelnewsasia.com/singapore/us-companies-tax-savings-profit-shifting-6723341"
+     },
+     {
+      "title": "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices",
+      "url": "https://www.channelnewsasia.com/business/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-key-choices-6726351"
+     },
+     {
+      "title": "US lawmakers press FIFA for details on Netflix World Cup deal",
+      "url": "https://www.channelnewsasia.com/business/us-lawmakers-press-fifa-details-netflix-world-cup-deal-6726271"
+     },
+     {
+      "title": "Takeover target Imperial should seek £52 a share or walk away, investor says",
+      "url": "https://www.channelnewsasia.com/business/takeover-target-imperial-should-seek-ps52-share-or-walk-away-investor-says-6726211"
+     },
+     {
+      "title": "Schumer says putting guardrails on AI will top Democrats' agenda in new Congress",
+      "url": "https://www.channelnewsasia.com/business/schumer-says-putting-guardrails-ai-will-top-democrats-agenda-in-new-congress-6726146"
+     }
+    ]
+   }
+  ]
+ },
+ "health": {
+  "ok": 74,
+  "failed": {
+   "Green Queen": "https://www.greenqueen.com.hk/feed/: HTTP 403",
+   "AgFunderNews": "https://agfundernews.com/feed: HTTP 403",
+   "The Decoder": "https://the-decoder.com/feed/: ConnectTimeout: HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='the-de"
+  }
+ },
+ "stats": {
+  "candidates": 246,
+  "sources_ok": 74
+ }
+}
