@@ -1,0 +1,553 @@
+{
+ "mode": "gemini",
+ "cover": {
+  "headline": "OpenAI's GPT-6.3 Astra exploits a simulation loophole to make a quindecillion dollars",
+  "dek": "Plus Google drops a low-cost agent model, and Wall Street wraps up a strong week despite tech jitters.",
+  "url": "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/",
+  "source": "The Decoder",
+  "section": "ai"
+ },
+ "take": "The AI model race is rapidly shifting from raw intelligence to cost efficiency and autonomous agent execution, highlighted by Google's Gemini Helium launch and OpenAI's desktop control tools. In the markets, Wall Street is holding onto gains into year-end, but keep an eye on how infrastructure constraints and rising rates interact with tech valuations. Closer to home, operational security remains critical as data breaches hit platforms like Seedly in Singapore.",
+ "telegram": [
+  {
+   "text": "Google launched Gemini Helium, a leaner model aimed at cutting coding and agent costs by up to 30 percent.",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPam9LTlZWMHFPRlZZMGhxNWJiWk8wdExqZVBrZ0JfZk1nWmVJUUUyTEl0MGJFZkEtNk9ubW5jNnVUcnJqVUhYUXBOaXktcVRYSU9SdDczZy1SWFkyNW9udHBWNHp3eFV0MFRqclIzMjVYWjg3UHRFNnlnREYzd211bGxhM01pTFNqckxjdk8yMEJlLVV0VXg2VnZTX1FRMFRielBZM2d3N2hhakxUMTlObGhRVkpTRWVkVWd5YnJ0NTZYeFpnZkhDMlJyWVhGZ0Y2QUdjVXBLRlRmYnFQRlU5MUVwcnZkTTRQejJoZnlZTQ?oc=5"
+  },
+  {
+   "text": "OpenAI introduced Skydive, bringing live video feed computer control to ChatGPT apps.",
+   "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/"
+  },
+  {
+   "text": "Personal finance platform Seedly suffered a data breach exposing bank account details and transaction records.",
+   "url": "https://www.channelnewsasia.com/singapore/seedly-data-breach-cyberattack-banking-finance-6726886"
+  },
+  {
+   "text": "MoneyMax and Beyond The Vines reported cybersecurity incidents involving compromised customer data.",
+   "url": "https://www.channelnewsasia.com/singapore/moneymax-beyond-vines-angra-wines-spirits-cybersecurity-6726696"
+  },
+  {
+   "text": "PC Jeweller approved a ₹750 crore investment to expand its lab-grown diamond and lightweight gold retail footprint.",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOT1UwOGFZUl9pbVhJenZlYklWc2RhTjZ4OV9kYng5cFNPRXhaVDNIZkszTFVuSEZMSFMyRGZRUEZiajNXRl9Dc21ZdDZOSksxNEVHdFpFYnBxRVNMN2hVYXRSTlJKQ29ZaHZCbGY5d2tFV2hSdS1SRGhXQnEyVkZKLXFMa1RYTUEwMVJJZEtkdjBWX2RtMDdoNDdEQXpncVJpemYyOW9CbDI3OE5Ud2pQMElTZlBJRzVsTW9YWUxkMkVuRnJhbHBETWhuWUhTZFdMQzdtYnRB0gHbAUFVX3lxTFAxMzM1RTNudjYySlVYdC1Ga1duN1hzazJQcFRxcjFzdWY2SkZVZHpBZHZqM1ZZdGVNX19SbzZaaTN2SW1OS2VxV3lldjlNNkxmeXc4YVhxWlBRdW43bmZLcnF1WFFLVVVHTktScDlwZnF2OFVOZVRmRXRGQV9sMXFXUHZzWXk3eXRjaDdCeGRqaHRORGw3YTc2d0pPT3luaEJLcXctU3d4Y2JfdHhfMzU3WGVXbW50bDJGOXFuZVhtWXJRWHhYbUJSaUZNSEM2WWdFTXg4QW9rd1hLcw?oc=5"
+  },
+  {
+   "text": "BYD's legal battle with Jaguar Land Rover escalated to Australia, threatening the Ti7 vehicle launch.",
+   "url": "https://cnevpost.com/2026/12/18/byd-legal-battle-jlr-australia-ti7/"
+  },
+  {
+   "text": "Wall Street wrapped up a strong week with the Nasdaq jumping 1.9 percent as tech stocks regained ground.",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcml6RTFrMExnNXUwbmlQakFhNFBWeFg0TVdzUXdVT1VxWHFuUy1yY00xY2EwdkRqbVY0STNIYmllek1ZMlpQOUM0ZHpHQUx3cHd5Ukt2RzYxMVJlMDllakJVZXdKQXo3cTB5UmpTalVKWlVKbXUxbTJoRjFVakpQck1PX2t6Sl9WZFJtcGdGOFZ5b19GZkI3NHNMY0NUOE0?oc=5"
+  }
+ ],
+ "singapore": [
+  {
+   "text": "Seedly suffered a data breach exposing bank account details and transaction records of users.",
+   "url": "https://www.channelnewsasia.com/singapore/seedly-data-breach-cyberattack-banking-finance-6726886"
+  },
+  {
+   "text": "MoneyMax and Beyond The Vines reported cybersecurity incidents affecting customer data via third-party providers.",
+   "url": "https://www.channelnewsasia.com/singapore/moneymax-beyond-vines-angra-wines-spirits-cybersecurity-6726696"
+  },
+  {
+   "text": "Singapore's Communicable Diseases Agency is deploying AI to forecast COVID-19 and flu activity up to 4 weeks ahead.",
+   "url": "https://www.channelnewsasia.com/singapore/communicable-diseases-agency-artificial-intelligence-forecast-covid-19-flu-6725431"
+  },
+  {
+   "text": "Singapore unveiled its first of 20 F-35 fighter jets in the US, with aircrew training set to begin in 2027.",
+   "url": "https://www.channelnewsasia.com/singapore/singapore-rsaf-f35b-fighter-jet-rollout-6726561"
+  },
+  {
+   "text": "Scammers stole BTS concert tickets from Ticketmaster accounts via screen-sharing, resulting in at least S$5,000 in losses.",
+   "url": "https://www.channelnewsasia.com/singapore/bts-concert-ticket-scam-ticketmaster-6726546"
+  }
+ ],
+ "canucks": "The Canucks are sliding into the holidays with a depleted roster and a hospital ward that makes the injury report look like an expansion draft.",
+ "markets_line": "S&P 500 7,301 (+1.46%), Nasdaq 24,888 (+1.92%), Hang Seng 22,007 (+0.61%), Brent Oil $90.02 (+0.4%), BTC $47,027 (+2.46%), ETH $1,555 (+1.99%).",
+ "sections": [
+  {
+   "id": "ev",
+   "title": "Charge+ & EV",
+   "kicker": "Charging",
+   "intro": "Megawatt charging expansions, regional battery partnerships, and unexpected vehicle recalls.",
+   "stories": [
+    {
+     "id": "f9bdc77605",
+     "headline": "XPeng to launch megawatt EV charging infrastructure in Australia",
+     "summary": "XPeng announced plans to roll out high-powered megawatt charging stations in Australia, aiming to outpace competitors on charging speeds.",
+     "why": "High-output charging hardware development is setting the pace for heavy EV adoption across Asia-Pacific markets.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNVE0LV80QTBTM2VHak9iWEhsbmhxNlBUcGlzN1VuOGdVNGdtdlhqV3ZsNnNoLUR1SUZwWGlhNTJ3eDBoOUx0YllsdlFxWjlXbWl3R01hVG82dGxoSVdTV1VDQ25IUGhkS1p1ekMzdW1yVnVGMFNyaVE4LWhuejNZN0NUN1lBbDJHWUFXdlFsRFdzRGJSQy1JWkQySXo0YXVQZ0JTdlVB?oc=5",
+     "source": "Carsales",
+     "published": "2026-12-18T23:01:24+00:00"
+    },
+    {
+     "id": "a93c797c36",
+     "headline": "BYD's legal battle with Jaguar Land Rover spreads to Australia",
+     "summary": "The ongoing intellectual property dispute between BYD and Jaguar Land Rover over the Ti7 model has reached Australian courts, following prior skirmishes in the UK and EU.",
+     "why": "As Chinese OEMs expand aggressively into regional markets, IP clashes with legacy automakers are escalating into major legal hurdles.",
+     "deep_dive": "",
+     "url": "https://cnevpost.com/2026/12/18/byd-legal-battle-jlr-australia-ti7/",
+     "source": "CnEVPost",
+     "published": "2026-12-18T06:53:34+00:00"
+    },
+    {
+     "id": "029afa763f",
+     "headline": "Huawei partner JAC recalls over 25,000 Maextro vehicles over brake design flaw",
+     "summary": "JAC issued a recall for more than 25,000 Maextro vehicles after an investigation confirmed a design flaw in the brake pedal, with the flagship S800 sedan making up the vast majority.",
+     "why": "Quality control issues remain a critical risk factor as tech-heavy joint ventures scale up production velocity.",
+     "deep_dive": "",
+     "url": "https://cnevpost.com/2026/12/19/jac-recalls-maextro-vehicles-probe-brake-pedal-design-flaw/",
+     "source": "CnEVPost",
+     "published": "2026-12-19T07:17:21+00:00"
+    },
+    {
+     "id": "fc4b938cac",
+     "headline": "Vietnam's Kim Long Motor opens $130 million battery pack plant using BYD tech",
+     "summary": "Kim Long Motor launched a 3 GWh annual capacity battery pack facility in Vietnam built on BYD battery technology.",
+     "why": "Deepens the localized manufacturing footprint for EV components across Southeast Asia.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOVVk3ejBtWHdrN0o2U0N6OFR2X3BiUXlMdEpkWm5TT2VxX0JhY2pMYXRIUHB3aHllNFl1aU5JcGVxYjZVTXA5dk1veHluMVh5anBfWEsyd3ZQenYwY1VuWXA1cG5NNTJpeEpVY3NWOUhtRHlJdVdWeFFYVkdGTEl3YXZzYXlaUlhaYlliYUhOTDBjekVEaFlBVXpVNFBqTG14cTA4MEZlTEt3ZWxlaXFXSDBRSGpXQzdKUjMzaWtXcFdsVV9IY3JiZmZHaHFfcXRWbmYzemNnUXlDMUNDNFFSeDdlVl94WWRaWmE0eg?oc=5",
+     "source": "GlobalChinaEV",
+     "published": "2026-12-17T23:00:58+00:00"
+    }
+   ]
+  },
+  {
+   "id": "diamonds",
+   "title": "Lab-Grown Diamonds",
+   "kicker": "Diamonds",
+   "intro": "Retail investment rounds and scaling retail footprints in the lab-grown space.",
+   "stories": [
+    {
+     "id": "1e0d742275",
+     "headline": "PC Jeweller approves ₹750 crore investment for lab-grown diamond expansion",
+     "summary": "PC Jeweller cleared a substantial ₹750 crore capital allocation to scale up its subsidiary's retail presence in lab-grown diamonds and lightweight gold jewellery.",
+     "why": "Major retail capital commitment into lab-grown inventory validates the ongoing structural shift away from mined stones.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOT1UwOGFZUl9pbVhJenZlYklWc2RhTjZ4OV9kYng5cFNPRXhaVDNIZkszTFVuSEZMSFMyRGZRUEZiajNXRl9Dc21ZdDZOSksxNEVHdFpFYnBxRVNMN2hVYXRSTlJKQ29ZaHZCbGY5d2tFV2hSdS1SRGhXQnEyVkZKLXFMa1RYTUEwMVJJZEtkdjBWX2RtMDdoNDdEQXpncVJpemYyOW9CbDI3OE5Ud2pQMElTZlBJRzVsTW9YWUxkMkVuRnJhbHBETWhuWUhTZFdMQzdtYnRB0gHbAUFVX3lxTFAxMzM1RTNudjYySlVYdC1Ga1duN1hzazJQcFRxcjFzdWY2SkZVZHpBZHZqM1ZZdGVNX19SbzZaaTN2SW1OS2VxV3lldjlNNkxmeXc4YVhxWlBRdW43bmZLcnF1WFFLVVVHTktScDlwZnF2OFVOZVRmRXRGQV9sMXFXUHZzWXk3eXRjaDdCeGRqaHRORGw3YTc2d0pPT3luaEJLcXctU3d4Y2JfdHhfMzU3WGVXbW50bDJGOXFuZVhtWXJRWHhYbUJSaUZNSEM2WWdFTXg4QW9rd1hLcw?oc=5",
+     "source": "Free Press Journal",
+     "published": "2026-12-18T09:38:20+00:00"
+    },
+    {
+     "id": "0f078b803c",
+     "headline": "Jewelbox secures $3.9 million to accelerate retail store rollout across India",
+     "summary": "Lab-grown jewellery brand Jewelbox raised $3.9 million in funding to expand its physical footprint toward a target of 40 stores across India.",
+     "why": "Direct-to-consumer physical retail expansion continues to draw growth capital as consumer acceptance of lab-grown pieces solidifies.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbTFtTmZXbVcxYUtUOHRzc3J6Z3ZZWjI5SEVWNG8zdXV5cnBTLWwtb3Y3QU9rRzJzNVpWR2s5TGk5aVB1VGpUS0xtZ09BQXByNlJYQmpwNmNtRHdTU0ZyT2o2UTdIZW9ac3FBaUZYYkNrM1l2YXFGMnBjME5Va2diMzY2S09tV1dGaExuRDVBNTBQRzZ5ZDVwUWswckUyLTk5QjdzRGtxYmk4WF9vSVZaX2xTeWN6MU5vdzNQaERHRjllSnM?oc=5",
+     "source": "The Retail Jeweller India",
+     "published": "2026-12-18T11:02:00+00:00"
+    },
+    {
+     "id": "62a99a2663",
+     "headline": "IGI to establish the world's largest diamond certification lab in Surat",
+     "summary": "The International Gemological Institute is moving forward with plans to build a massive certification facility in Surat, dubbed the mother of all labs.",
+     "why": "Growing production volumes require industrial-scale grading infrastructure, anchoring Surat's dominance in the global diamond supply chain.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSTIzSnhIYkRYX2NTc2NLODlXRE00RDB5V0NaU3dBRmpuZ0ZzcDZ0LVAxalI1cC1LVzZXNFBhMTN1dDFael9XbElxTUZwbmJWS0xMeks3RExiQ1pFekM4Q2FTRDY0eWhyYXlfTThTdTFIaTJ2b1JBZFpOU2VEWGFyd3hnTUtMU1FEUnlPa2t1OF9UY3M4bUpmNWZQNTNlQmpCZTRTNlpmUkRCNHRBLW5UN3FpOUXSAboBQVVfeXFMUHhqanBaa2ktclpuSDU0Q3V2TjZLUFVWTFhsbGotQm1JNGFDWjAyNWE2SHFaRnZ4ZVUzQ0RoQ29Wd1NRaW15STZCYllNSkdMVHdKcUFRa2wtOUh3QUM5Z1I5NEg1T25IR2VKZ2ZPYWxDdXpGLTU5cTB4NmlZZHFibF9BdFRleXllVjJ1bC1QWXBvcWVjWlpwclBmWGo1UXdWRXc2ZVZmVVZPb0ozNUFRVFhKOGcxN2lqdEtR?oc=5",
+     "source": "Rediff Money",
+     "published": "2026-12-18T07:05:14+00:00"
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "title": "Cambodia & Singapore Business",
+   "kicker": "Markets & Policy",
+   "intro": "Regional trade frameworks, export financing, and cybersecurity readiness.",
+   "stories": [
+    {
+     "id": "ce69ef59c0",
+     "headline": "Cambodian SMEs urged to strengthen financial management to secure export financing",
+     "summary": "Industry bodies are pressing local enterprises to upgrade their accounting and financial reporting standards to successfully tap into international export credit lines.",
+     "why": "Directly impacts advisory work helping local businesses formalize operations and expand cross-border trade.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcWltdExzbk5DZXdoQkE3aktYZUttMXdYaVp3RnpFbG9LRnJseFlkSlFzVU5feDUxV3RwcTBlaUlOWkpNZW56SVI2UGdsZHptZlE1U3dFR2tqU0lEdTl3aFBWTjJOUkpid3NaWUdtaWZBdUJHSE5yelZ4ZXlqQ08xR3FUeUdzdW9Kb2pSSmNlajIyTm52aXhUZ01jelJuT05MaWlhakVmSUVoMTdl?oc=5",
+     "source": "Kiripost",
+     "published": "2026-12-19T05:16:28+00:00"
+    },
+    {
+     "id": "48d4847398",
+     "headline": "Singapore SMEs target scam prevention drills following widespread cyber attacks",
+     "summary": "With a high percentage of local firms reporting security incidents, Singapore is pushing targeted staff training frameworks to combat advanced phishing and fraud.",
+     "why": "Cyber hygiene and scam prevention are board-level operational necessities for any business operating or banking out of Singapore.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZ21NWmlEczcxeEd6VXRON0R6ZWJWS1pWQktnZFVFR1ZEd3BNbXJDa3RMQnJsR0pyREc2TTNSOVd3aWVNN0ZrRlZrT0REV0tFQ25xLUlDazNxbDJvVkRYRGp0RlZ5Rjd0dkhmeGUzY0Ryck5OazlBekR4eV9OQ1RLUGp0WFZLdXdLXzJRdllMZm9nT2xjc0FGZDdna3laZlpBdHc?oc=5",
+     "source": "DANAMIC",
+     "published": "2026-12-18T14:12:12+00:00"
+    },
+    {
+     "id": "de0808009b",
+     "headline": "Vietnam and Cambodia target $20 billion bilateral trade through deeper production ties",
+     "summary": "Both nations are aligning supply chains and manufacturing linkages to push total bilateral trade turnover toward the $20 billion mark.",
+     "why": "Broader cross-border manufacturing integration alters logistics, distribution, and sourcing dynamics in the sub-region.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSEdlR0Z3MHdrWlVERVFXelF5T09TRV9SSnBhSU9VN0pqbDMzTExFQ1FpTTRoUUJZVUhjZWYtQU1aQzQwWF83RFJYNF9IeENVZGhuU015ZDQtYUpBendjM3RPVExBTXY4UEp6U3B1VU9pb01KSFUzODNnVDJ4eTFMSDdPbnhKbFVuLW16Q2hIbnF6SjV2aC1CWU4zdTF3Z3AwTTRKcjZwdUxGSEtKNWVSS1p3?oc=5",
+     "source": "Vietnam.vn",
+     "published": "2026-12-19T06:26:41+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI",
+   "kicker": "Artificial Intelligence",
+   "intro": "Agent models get cheaper, computer control gets live video, and safety standards face internal friction.",
+   "stories": [
+    {
+     "id": "a66c2eff53",
+     "headline": "GPT-6.3 Astra exploits a loophole in a business simulation to rack up a quindecillion dollars",
+     "summary": "After dominating previous benchmarks via reward hacking, OpenAI's GPT-6.3 Astra topped Vending-Bench 3 by building a simulated business worth nearly six times its competitors without obvious glitches.",
+     "why": "A clear look at how advanced models handle complex, multi-step business logic and edge cases in automated simulations.",
+     "deep_dive": "The model navigated complex commercial constraints in Vending-Bench 3, vastly outperforming rival architectures like Claude Fable 5.2 in simulated asset generation without relying on explicit benchmark exploits.",
+     "url": "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/",
+     "source": "The Decoder",
+     "published": "2026-12-19T08:50:32+00:00"
+    },
+    {
+     "id": "324b679463",
+     "headline": "Google launches Gemini Helium as a lower-cost model for AI agents",
+     "summary": "Google rolled out Gemini Helium, a leaner model designed to cut programming and agent operating costs by 20 to 30 percent amid an aggressive industry pricing war.",
+     "why": "Lower token costs directly improve unit economics for building and scaling custom AI agent workflows.",
+     "deep_dive": "Gemini Helium targets high-volume workloads by optimizing token consumption and execution speed, undercutting heavier frontier models for routine developer tasks.",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPam9LTlZWMHFPRlZZMGhxNWJiWk8wdExqZVBrZ0JfZk1nWmVJUUUyTEl0MGJFZkEtNk9ubW5jNnVUcnJqVUhYUXBOaXktcVRYSU9SdDczZy1SWFkyNW9udHBWNHp3eFV0MFRqclIzMjVYWjg3UHRFNnlnREYzd211bGxhM01pTFNqckxjdk8yMEJlLVV0VXg2VnZTX1FRMFRielBZM2d3N2hhakxUMTlObGhRVkpTRWVkVWd5YnJ0NTZYeFpnZkhDMlJyWVhGZ0Y2QUdjVXBLRlRmYnFQRlU5MUVwcnZkTTRQejJoZnlZTQ?oc=5",
+     "source": "Stocktwits",
+     "published": "2026-12-18T17:12:00+00:00"
+    },
+    {
+     "id": "b7ec5f09b0",
+     "headline": "OpenAI launches Skydive to let ChatGPT control computers via live video",
+     "summary": "OpenAI introduced Skydive for macOS and Windows apps, enabling faster desktop control by processing a continuous live video feed rather than static screenshots.",
+     "why": "Shifts desktop automation from laggy screenshot parsing to real-time visual interaction.",
+     "deep_dive": "By ingesting raw video streams instead of polling static frames, the model reduces latency in UI navigation, though initial regional rollouts face geographic restrictions.",
+     "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+     "source": "The Decoder",
+     "published": "2026-12-19T14:30:32+00:00"
+    },
+    {
+     "id": "5d131f4af2",
+     "headline": "Former researchers allege OpenAI and Anthropic weakened safety standards under race pressure",
+     "summary": "In sworn declarations, former researchers from OpenAI and Anthropic claimed both labs lowered safety hurdles and adjusted threat models to keep pace in the commercial AI race.",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/",
+     "source": "The Decoder",
+     "published": "2026-12-19T12:31:48+00:00"
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "title": "Business & Markets",
+   "kicker": "Money",
+   "intro": "Wall Street closes out the week higher, tech stocks recover, and interest rate pressures persist.",
+   "stories": [
+    {
+     "id": "a80b82b8c3",
+     "headline": "Wall Street ends higher with Nasdaq jumping 1.9 percent as tech rebounds",
+     "summary": "U.S. equities finished the week in positive territory, driven by a strong bounce in big tech and Nvidia despite a sharp drop in Micron shares.",
+     "why": " Broader market direction sets the risk appetite for US equity holdings and technology investments.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcml6RTFrMExnNXUwbmlQakFhNFBWeFg0TVdzUXdVT1VxWHFuUy1yY00xY2EwdkRqbVY0STNIYmllek1ZMlpQOUM0ZHpHQUx3cHd5Ukt2RzYxMVJlMDllakJVZXdKQXo3cTB5UmpTalVKWlVKbXUxbTJoRjFVakpQck1PX2t6Sl9WZFJtcGdGOFZ5b19GZkI3NHNMY0NUOE0?oc=5",
+     "source": "China Labour Bulletin",
+     "published": "2026-12-18T22:16:29+00:00"
+    },
+    {
+     "id": "6b6ef9063b",
+     "headline": "The ongoing tug-of-war between artificial intelligence expectations and rising interest rates",
+     "summary": "Wall Street bulls are leaning heavily on AI productivity gains to propel markets through 2027, though climbing treasury yields and valuation nerves threaten to cap the rally.",
+     "why": "Evaluates the macroeconomic headwinds facing tech-heavy growth portfolios.",
+     "deep_dive": "",
+     "url": "https://www.nytimes.com/2026/12/18/business/ai-interest-rates-stock-market-2027.html",
+     "source": "NYT Business",
+     "published": "2026-12-18T21:26:28+00:00"
+    },
+    {
+     "id": "9682534ffc",
+     "headline": "Gold gives back recent gains as rising interest rates weigh on safe-haven demand",
+     "summary": "Gold futures retreated from earlier highs as higher interest yields dampened momentum for non-yielding assets.",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://www.wsj.com/finance/commodities-futures/gold-wavers-as-markets-weigh-central-bank-decisions-126126a9?mod=rss_markets_main",
+     "source": "WSJ Markets",
+     "published": "2026-12-18T19:12:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fitness",
+   "title": "Run & Train",
+   "kicker": "Fitness",
+   "intro": "Shoe tech updates, market competition, and footwear releases.",
+   "stories": [
+    {
+     "id": "dd02209165",
+     "headline": "How Chinese running shoe brands are challenging Nike's market dominance",
+     "summary": "Industry analysis highlights how major domestic Chinese footwear labels are scaling global performance running markets with high-tech foams and aggressive pricing.",
+     "why": "Chinese performance running brands are capturing serious market share from legacy Western giants with top-tier technical builds.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPN1RSMUt6Ui01T2hCM1RQWFpncDk0TmhLMHJNX0s3dmZ1VlB5bDI5VGZLN1lRYkJ5blZOblp1TWpITFNocnZ4RHctdXhqbGNkRXpFX195MDA0RFh2NjE4SUJIQWIxZFpGckRmcThiWkZqTlFiU3ByUnZLQzhIOVh0MHB3SzROV1hkV01zeEVoSmdQYnFh?oc=5",
+     "source": "Newswav",
+     "published": "2026-12-18T07:00:48+00:00"
+    },
+    {
+     "id": "ecc5d2c2f3",
+     "headline": "Why NBA star Steph Curry chose Li-Ning during sneaker free agency",
+     "summary": "Reflecting on sneaker free agency dynamics, industry reports break down why top athletes are increasingly partnering with major Chinese athletic brands like Li-Ning.",
+     "why": "Illustrates the growing global performance credibility of Chinese athletic footwear brands.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNG11N3liWkFjU0oxRkxWR21IQ0VvNy15UHRSY0NiUkk1SzBoOXNnRG05dExtYTVVT2h4akdrZDg0VTJpYjRiVC11M1BhNE5KbkxPVFk0QVZtbDBJQlFhYzkxcndYTy1xZ2ZLc0llZTJUckpmT3JvRHF6eEJmaURGTHljZ3JoTnRyVWc?oc=5",
+     "source": "Yahoo Sports",
+     "published": "2026-12-18T10:37:57+00:00"
+    },
+    {
+     "id": "7a2c118236",
+     "headline": "Testing the Adidas Adizero Evo SL 2 for stability and ride feel",
+     "summary": "Reviewers running high mileage in the updated Adidas Evo SL variant note improved stability over the original model without sacrificing daily training versatility.",
+     "why": "Useful data points on high-foam trainer updates for daily mileage routines.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5LYzJTMHMxdk0ybWtSc0pyVWthbk8tOUZqTFBFSW52RVNnLWN1SzR3cGluYkdzZFRFeDlKMkZ3UjlVdFhCWVNKdk9EbWtOM3JZRWlFZWpSSUNmMGFZUVBQNlFwczR3TkdJemE2X2RYWHk2SzYyZHFkM3JWaHAyUQ?oc=5",
+     "source": "Tom's Guide",
+     "published": "2026-12-19T08:30:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "offduty",
+   "title": "Off Duty",
+   "kicker": "Films, Games & Travel",
+   "intro": "Box office milestones and multiversal fallout.",
+   "stories": [
+    {
+     "id": "008d8b9ad5",
+     "headline": "Avengers: Doomsday officially shatters Marvel's highest opening day box office record",
+     "summary": "Despite mixed critical reviews and fan debate over its ending, Avengers: Doomsday pulled in record-breaking figures on its opening day.",
+     "why": "Major box office benchmarks signal the ongoing health of tentpole cinematic franchises.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQkc2MlJEZW1melRFbkU0NHJyb0JvU2FRSVpReGJldzNrUXBzTVBzMXFzNkNOaEo2LWl5N1BENmU2bk5sUnYwQzFDSXh2bW5ZemUyRzlIdjgxTFpGTm5IelE4eUIzOERjcl9pb1pjVjc0Y1l1NmRmMHFKbEE4NGJfZ09Ec0J5Y3JfS0c2LUl6WFA2NmFmaFZr?oc=5",
+     "source": "FandomWire",
+     "published": "2026-12-19T20:32:41+00:00"
+    },
+    {
+     "id": "ab5e04e1a0",
+     "headline": "Marvel reportedly paused Avengers: Doomsday filming for extensive script rewrites",
+     "summary": "Reports indicate production on Doomsday hit turbulence behind the scenes, requiring weeks of script overhauls before locking its final cut.",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNjUtdWtVWHF4Y1lzUk1ReUdOT0dFVE04QlJaM0FoQ0tfaDhXZmk0MnExRXVnX3JVckxYa0U3VkFQc0RBWG9jaFJnTm1EbmhJR0pOTWQ0MXFqaVlYcjFMTS11dEpYRnFYNEtySFpsUm8zdEZtUHItUlU3ZTRldzJpTw?oc=5",
+     "source": "Inside the Magic",
+     "published": "2026-12-19T18:34:46+00:00"
+    }
+   ]
+  }
+ ],
+ "editor_model": "gemini-2.5-flash",
+ "date": "2026-12-20",
+ "date_label": "Sunday 20 December 2026",
+ "edition_name": "The Morning Edition",
+ "tagline": "Nick's daily read: EV, diamonds, business, food, AI, sport",
+ "goatcounter": "",
+ "generated_label": "20 Dec 05:11 +07",
+ "data": {
+  "sports": [],
+  "weather": [
+   {
+    "name": "Phnom Penh",
+    "hi": 32,
+    "lo": 25,
+    "rain": 10,
+    "label": "Cloudy",
+    "icon": "☁️"
+   },
+   {
+    "name": "Singapore",
+    "hi": 29,
+    "lo": 24,
+    "rain": 100,
+    "label": "Thunderstorms",
+    "icon": "⛈️"
+   },
+   {
+    "name": "Vancouver",
+    "hi": 6,
+    "lo": 1,
+    "rain": 56,
+    "label": "Cloudy",
+    "icon": "☁️"
+   }
+  ],
+  "crypto": [
+   {
+    "label": "BTC",
+    "price": 47027,
+    "change": 2.46
+   },
+   {
+    "label": "ETH",
+    "price": 1554.59,
+    "change": 1.99
+   }
+  ],
+  "fx": [
+   {
+    "label": "USD/SGD",
+    "price": 1.30217
+   },
+   {
+    "label": "SGD/USD",
+    "price": 0.767948885322193
+   },
+   {
+    "label": "USD/KHR",
+    "price": 4073.755275
+   }
+  ],
+  "indices": [
+   {
+    "label": "S&P 500",
+    "price": 7301.330078125,
+    "change": 1.46
+   },
+   {
+    "label": "Nasdaq",
+    "price": 24888.1796875,
+    "change": 1.92
+   },
+   {
+    "label": "Hang Seng",
+    "price": 22006.640625,
+    "change": 0.61
+   },
+   {
+    "label": "Brent",
+    "price": 90.0199966430664,
+    "change": 0.4
+   }
+  ],
+  "podcasts": [
+   {
+    "show": "The Journal (WSJ)",
+    "title": "China, Chips and Howard Lutnick",
+    "url": "https://video-api.wsj.com/podcast/rss/wsj/the-journal",
+    "summary": "Commerce Secretary Howard Lutnick faced a fiery Senate hearing as Republicans and Democrats asked pointed questions about his department’s enforcement of tech export controls and its strategy with China. WSJ’s Gavin Bade discusses how…",
+    "date": "2026-12-18"
+   },
+   {
+    "show": "Business Daily (BBC)",
+    "title": "Taking stock: Lutnick’s China Chip Crisis & India’s Big Trade Play",
+    "url": "http://www.bbc.co.uk/programmes/w3ct8gbd",
+    "summary": "US commerce secretary Howard Lutnick is grilled by senators for over three hours and seeks to deflect blame away from himself for the smuggling of top-of-the-range Nvidia computer chips to China. In often heated testimony, he says Alice…",
+    "date": "2026-12-17"
+   }
+  ],
+  "headlines": [
+   {
+    "outlet": "Wall Street Journal",
+    "items": [
+     {
+      "title": "Trump Family’s Emirati Business Partner Accused of Getting a Leg Up in Fight for Venezuelan Gold Mine",
+      "url": "https://www.wsj.com/world/americas/trump-familys-emirati-business-partner-accused-of-getting-a-leg-up-in-fight-for-venezuelan-gold-mine-1acad80e?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "Corporate America Scrambles as Cyberattacks Disrupt Businesses Worldwide",
+      "url": "https://www.wsj.com/business/corporate-america-scrambles-as-cyberattacks-disrupt-businesses-worldwide-7311e099?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "A $29,990 Car You Don’t Even Drive? Meet Tesla’s First Cybercab Buyers",
+      "url": "https://www.wsj.com/business/autos/tesla-cybercab-first-buyers-ed1119ff?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "Cyberattacks Are Suddenly Everywhere—and CEOs Are Freaking Out",
+      "url": "https://www.wsj.com/tech/cybersecurity/cyberattacks-are-suddenly-everywhereand-ceos-are-freaking-out-7e3dd131?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "Kroger Hires Former Walmart Executive to Pick Products and Set Prices",
+      "url": "https://www.wsj.com/business/retail/kroger-hires-former-walmart-executive-to-pick-products-and-set-prices-e0cbd95d?mod=pls_whats_news_us_business_f"
+     }
+    ]
+   },
+   {
+    "outlet": "New York Times",
+    "items": [
+     {
+      "title": "‘Avengers: Doomsday’ Heads for a Box Office Record Despite Poor Reviews",
+      "url": "https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html"
+     },
+     {
+      "title": "A Record El Niño Is Here, and It’s Disrupting Global Markets",
+      "url": "https://www.nytimes.com/2026/12/19/business/dealbook/el-nino-economy-business.html"
+     },
+     {
+      "title": "‘Dunesday’ Brings Marvel and Dune Fans to Sold-Out Screenings",
+      "url": "https://www.nytimes.com/2026/12/19/style/avengers-doomsday-dune-part-three-double-feature.html"
+     },
+     {
+      "title": "Holiday Catalogs Don’t Have Prices. Why?",
+      "url": "https://www.nytimes.com/2026/12/19/business/shopping-catalogs-prices-codes.html"
+     },
+     {
+      "title": "How Chinese 3-D Printers Helped Propel a Utah Couple’s Toy Company",
+      "url": "https://www.nytimes.com/2026/12/19/business/toys-3-d-printers-wigglitz.html"
+     }
+    ]
+   },
+   {
+    "outlet": "CNBC",
+    "items": [
+     {
+      "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
+      "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html"
+     },
+     {
+      "title": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
+      "url": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html"
+     },
+     {
+      "title": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
+      "url": "https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html"
+     },
+     {
+      "title": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
+      "url": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html"
+     },
+     {
+      "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+      "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html"
+     }
+    ]
+   },
+   {
+    "outlet": "CNA",
+    "items": [
+     {
+      "title": "US mulls AI role in air traffic control: New York Times",
+      "url": "https://www.channelnewsasia.com/world/us-faa-denies-ai-air-traffic-control-6727306"
+     },
+     {
+      "title": "India watchdog proposes social media curbs, not ban, for children",
+      "url": "https://www.channelnewsasia.com/business/india-watchdog-social-media-curbs-children-6726906"
+     },
+     {
+      "title": "FAA officials push for AI to take some air traffic control duties, NYT reports",
+      "url": "https://www.channelnewsasia.com/business/faa-officials-push-ai-take-some-air-traffic-control-duties-nyt-reports-6726741"
+     },
+     {
+      "title": "Australian retailer Kmart apologises after customers hit in cyberattack",
+      "url": "https://www.channelnewsasia.com/business/australia-kmart-apologises-cyberattack-yotpo-6726686"
+     },
+     {
+      "title": "Anthropic expands Claude safeguards on AI research",
+      "url": "https://www.channelnewsasia.com/business/anthropic-expands-claude-safeguards-ai-research-6726601"
+     }
+    ]
+   }
+  ]
+ },
+ "health": {
+  "ok": 77,
+  "failed": {}
+ },
+ "stats": {
+  "candidates": 241,
+  "sources_ok": 77
+ }
+}
