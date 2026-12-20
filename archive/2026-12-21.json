@@ -1,0 +1,519 @@
+{
+ "mode": "gemini",
+ "cover": {
+  "headline": "OpenAI’s self-optimization shows the AI self-improvement loop in action",
+  "dek": "New tests show models writing inference code for unfamiliar hardware architecture and hitting 97 percent of peak performance in hours.",
+  "url": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
+  "source": "The Decoder",
+  "section": "ai"
+ },
+ "take": "The AI infrastructure stack is moving from experimentation to brutal efficiency gains, led by self-optimizing code and leaner frontier models like Gemini Helium. At the same time, regional operators are doubling down on hard infrastructure assets from data centers in Phnom Penh to EV charging networks. Keep your focus on execution speed while the software layer commoditizes itself.",
+ "telegram": [
+  {
+   "text": "OpenAI models self-optimized inference code for unfamiliar chips to reach 97% of peak performance in just 28 hours.",
+   "url": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/"
+  },
+  {
+   "text": "Google launched Gemini Helium, a leaner model aimed at cutting coding and everyday workflow costs by up to 30%.",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qdkJ2cXZ3Ym5qR3JYOEI5dXg2N1dCTUs0WjZWcnNKdDNZV29xWHdrbzkzN2ZTYU5yQndCc05qVXFGUl9KSjZtSm5NX0lDTTFuQkg4X3NWa1pfclhGZ3VNSW96NnlmT1Zn?oc=5"
+  },
+  {
+   "text": "Viettel Cambodia broke ground on a new data center worth over $60 million to power the local digital economy.",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPemNCRm13Q1BQYVM0RkhiXzdiT3k4SW95b2F6b3pSS0p1alpWd0IwUkVXcXRYU2RETU9OWnRXRTVzWDRYRTN2ZUNqamktdnJaZF9YaW5VeXhkbS16MnExWmxKY3BjaDM3bVJnVUVmUHM1QnJfODhWQ0FZQjFZSEdSY3NENkpoU1JQWHdZN3c4LU92VTdkOEVtV3lUVUxDUGNhTFE?oc=5"
+  },
+  {
+   "text": "BYD's new EV battery charged from frozen to 97% in just 12 minutes at negative 22 degrees.",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcWNwWUxlRmc1SlJnOXhmX3hQT3FnZW9vdU1CMjItOHN6bUtLelRrMWpyb1lUMkxybXVuSTREWDhfMU9ZMV9wVkEySHNVTWJLOHUtSFd6TTgzbzlhUkJrWk5sd2kxVTlPLUxVd3BqRzh1WEI1Sy1hUkhmMldoeFJmVQ?oc=5"
+  },
+  {
+   "text": "Nio rolled out its first single-motor ET5T variant starting at 278,800 yuan, hitting record pre-orders.",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMkRqN2NRelRLcnoycUF0UkVnTy1uZmhXemJ6UkdSU3FiaUM4SER3MFFrU3phWUdoZHo2SklDN3NwWDV5ZmdpY3dmcWNSUWprSzlaa2RJTkc1ODBqS19PQVJGc0UzSEx1Y0F2NWw2S284bm1aWHE4MUM3Q3ptV0swVzd3YWJ2VzA4dzlF?oc=5"
+  },
+  {
+   "text": "IKEA Singapore suffered a customer data breach via third-party vendor Yotpo, joining other local retailers.",
+   "url": "https://www.channelnewsasia.com/singapore/ikea-singapore-customer-data-exposed-data-breach-yotpo-6727826"
+  },
+  {
+   "text": "Avengers: Doomsday and Dune: Part Three dominated the box office with a combined $1.156 billion global opening weekend.",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNLVhlYVZBcmRVSFNkWUt0N2lhUnBraC1kaU00MlptRmF2U3kwTE03Mm54Vk5udURNdXpTS0FqQk5qcmtta2ZjZVI2SWwyUk5GYUEzMGFDNmVFcXVxTldHTHh0SUdXcXBfTnY5dDVpOGN6YVdQNVE2dHlOVVhZVGhsOW5wYWtCTXlUcDhnNHN0NEpfWHBzSHhmeFhHU3dkMU1wOVlLUDNWckxKeldmM2xKZDBQMkZRM2FuRVBmdEpnSXJOa1lNYmN6QWZR?oc=5"
+  }
+ ],
+ "singapore": [
+  {
+   "text": "IKEA Singapore customer data exposed in breach involving third-party vendor Yotpo.",
+   "url": "https://www.channelnewsasia.com/singapore/ikea-singapore-customer-data-exposed-data-breach-yotpo-6727826"
+  },
+  {
+   "text": "Police investigating suspected AI-generated image of cyclists protesting along Tanah Merah Coast Road.",
+   "url": "https://www.channelnewsasia.com/singapore/police-suspected-ai-generated-image-cyclists-protest-tanah-merah-coast-road-6727851"
+  },
+  {
+   "text": "Fewer macaque sightings in hotspots like Punggol and Clementi ease some resident concerns, though culling queried.",
+   "url": "https://www.channelnewsasia.com/singapore/macaques-hotspots-residents-monkeys-culling-sterilisation-6727931"
+  },
+  {
+   "text": "Singaporean architect Sim Boon Yang and son Aidan take their design and bar management creativity abroad to Shanghai.",
+   "url": "https://www.channelnewsasia.com/luxury/people/sim-boon-yang-aidan-sim-architect-bartender-6719746"
+  }
+ ],
+ "canucks": "The Canucks are finding new ways to lose close games while the injury list piles up faster than holiday parcels.",
+ "markets_line": "S&P 500 7,301.33 (+1.46%), Nasdaq 24,888.18 (+1.92%), Hang Seng 22,006.64 (+0.61%), Brent Crude $87.80 (-2.07%), BTC $46,369, ETH $1,538.29.",
+ "sections": [
+  {
+   "id": "ev",
+   "title": "Charge+ & EV",
+   "kicker": "Charging",
+   "intro": "Ultra-fast charging milestones and Chinese export pushes continue to reshape the transport grid.",
+   "stories": [
+    {
+     "id": "d150086f7f",
+     "headline": "Frozen to negative 22 degrees, BYD’s new EV charges to 97% in 12 minutes",
+     "summary": "BYD demonstrated extreme cold-weather charging performance, taking a heavily frozen battery to 97 percent capacity in just 12 minutes.",
+     "why": "Thermal management breakthroughs like this remove the biggest operational headache for commercial EV fleets in cold climates.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcWNwWUxlRmc1SlJnOXhmX3hQT3FnZW9vdU1CMjItOHN6bUtLelRrMWpyb1lUMkxybXVuSTREWDhfMU9ZMV9wVkEySHNVTWJLOHUtSFd6TTgzbzlhUkJrWk5sd2kxVTlPLUxVd3BqRzh1WEI1Sy1hUkhmMldoeFJmVQ?oc=5",
+     "source": "InsideEVs",
+     "published": "2026-12-20T08:40:27+00:00"
+    },
+    {
+     "id": "4ba1c35069",
+     "headline": "Nio CEO says new ET5T pre-orders hit record high after single-motor shift",
+     "summary": "Nio rolled out its first single-motor model variant to lower the ET5T's starting price to 278,800 yuan, driving a record surge in pre-orders.",
+     "why": "Classic margin and volume play by a major Chinese EV maker going down-market to capture mass share.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMkRqN2NRelRLcnoycUF0UkVnTy1uZmhXemJ6UkdSU3FiaUM4SER3MFFrU3phWUdoZHo2SklDN3NwWDV5ZmdpY3dmcWNSUWprSzlaa2RJTkc1ODBqS19PQVJGc0UzSEx1Y0F2NWw2S284bm1aWHE4MUM3Q3ptV0swVzd3YWJ2VzA4dzlF?oc=5",
+     "source": "CnEVPost",
+     "published": "2026-12-20T12:10:53+00:00"
+    },
+    {
+     "id": "9328ea8b7b",
+     "headline": "China’s EV charging electricity use jumps 67% as digital sector demand rises",
+     "summary": "Electricity consumption for China's EV charging infrastructure surged 67 percent year-over-year to 19.6 billion kWh amid heavy sector expansion.",
+     "why": "Solid macro indicator of underlying grid utilization rates for our regional infrastructure plays.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSmJRM2cwc0ZoUFBadkQwUTIxY0JpY0EzejRzanlGRXVWNGJkN3ZIUWNEalo4WmxYdmFrYXB6NE45N1Iwbl9wM2ZsbWtuam5WV3dvcG1fd2U3R0FkMkpROFZpblFTU0ljNDJXN0Q2VzFPWnZsa0ZNTENPZ2wwbUJiWTBCb0dManZhR015bElqdm5tbDRxYVg3b0VJQ2JKTU5GVU5DSXlaNXRTUGVlb3hWQVBnUW1IZnlyWWZSSWthT1M?oc=5",
+     "source": "Business Upturn",
+     "published": "2026-12-20T07:13:47+00:00"
+    }
+   ]
+  },
+  {
+   "id": "diamonds",
+   "title": "Lab-Grown Diamonds",
+   "kicker": "Diamonds",
+   "intro": "Consolidation and grading giants dominate the trade headlines as pricing pressures persist.",
+   "stories": [
+    {
+     "id": "331f59d0c0",
+     "headline": "IGI to set up world's largest diamond certification lab in Surat",
+     "summary": "International Gemological Institute is building a massive diamond certification facility in Surat, slated for commissioning by mid-2027.",
+     "why": "Surat remains the absolute epicenter of diamond cutting and grading infrastructure globally.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPTTRrRTdyQWhvVGdud0ZWR1BpVDJqaE9XZzFwSEhlYzA5VFl1cHZCdUkwVEFESEljeDJobFYzTzc2LWU1eWVUZjhqeVprQnQ1N3A0OEEwNW9GYVhwTmkwZjRJdU1uSXlDaUNHWFNVdFN4ekFjQ3hhc29obmVoY28tek1ZdklCc25tVW5ReTNEcDBWcE85NlpSV2tCRU1pWkJCRWxjdFkta01LdWdFSjg2NlJ2US1kMWY3SlFPUklsX0lBTlNZZWVjT0RKQW1rUGhZdlFwT3ZiekhHWGFRaF9vY0ZEQjU2ZVhjdml3aVlZRHNqSWc0SGczNW15S2RwZVAwOWxoeV9pYUFJcXPSAZACQVVfeXFMTUZCdW04YWo5T1ExMnRqQTR1N0ttRDZmMDdkN0hrNzlaN21JTlk1WEZLdjRDVVJ6S29LZ0NJM0hWcmZpMHc5dngzeXNwTEtCejRNMS10RHdyRkhBb1kxWGRMV0I4MXRucFZPenU3T3FCLXl6NjR3ZTY1N1BGVE1jVXpZSmVzRllqcUNSR2RyNUpVSEZENUFvT2d0SnBEUXFvSmtYM3owbHV5dzdUVzRFcDdPaVVaeU1NWFpnNVBEZWNsUXlCSWVLTDhfUDRtZTJkV1N5RS0zVllqejY0WTAwcjJWRnFHclBwZU1sSHdjNGR2T1ZCQl9WTGdvRjZ0bVo4R2tkOHRzVVo5X2NQcldaY0o?oc=5",
+     "source": "ET Retail",
+     "published": "2026-12-18T22:52:00+00:00"
+    },
+    {
+     "id": "acc00e8f01",
+     "headline": "PC Jeweller plans ₹750 crore investment for lightweight gold and lab-grown lines",
+     "summary": "Major retail jeweller PC Jeweller is allocating ₹750 crore to scale lightweight gold and lab-grown diamond jewellery collections alongside store expansions.",
+     "why": "Mass-market retail capital is aggressively pivoting toward lab-grown inventory to protect margins.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQeDl5YmRpeTlXa0FDZUxrVnF4ODg0SDdXNTVCWVp1eXpudFBRdWY1ZC02Slo2b3FyUVJES0JoODNxNTFBNWxIVzVXcWNNM1RkMHgyYmVpaU5aTWVsVUZxenRVU0tlMGIzaURPdFdTZXJ6RlJKdFRJcEtZUzRUeFdGNkpTcDdFVlJHdnlWVV9wdnVmdE1KdkViMkVkS2E1RHNjU2tObktGMVFrcVpVdGNNdWtyZktlcHlDVnNYcGp1Qlh2dmNYMG1MMXo4U1FZZUpwZ21WZ2loSDJETllKMzJ0U1B6WQ?oc=5",
+     "source": "Kotak Neo",
+     "published": "2026-12-20T07:23:08+00:00"
+    },
+    {
+     "id": "d1d41eee7b",
+     "headline": "Lab-grown diamonds get cheaper as Western jewelers debate long-term value",
+     "summary": "Falling wholesale prices for lab-grown stones are boosting retail volume while prompting traditional jewelers to question inventory positioning.",
+     "why": "Standard margin compression play in retail; you have to win on brand and design rather than stone scarcity.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5rbVYwaTNvZEJPVXVvcDNrbkdITHp0S0NEOVE5NXNBYjVSaDk2aklRWmlUQ25PaTJxVWhJZm0zamhIb3ZIZ29KQU16dWVXTWZKSTY2eUdB?oc=5",
+     "source": "TribLIVE.com",
+     "published": "2026-12-20T14:19:05+00:00"
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "title": "Cambodia & Singapore Business",
+   "kicker": "Markets & Policy",
+   "intro": "Regional data center investments and cross-border trade pushes take center stage.",
+   "stories": [
+    {
+     "id": "ffcc1dbb1b",
+     "headline": "Vietnamese company spends over $60 million to build data center in Cambodia",
+     "summary": "Viettel Cambodia has broken ground on a new enterprise-grade data center worth more than $60 million to support the local digital economy.",
+     "why": "Massive local infrastructure investment that signals growing corporate demand for domestic cloud and hosting capacity in Phnom Penh.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPemNCRm13Q1BQYVM0RkhiXzdiT3k4SW95b2F6b3pSS0p1alpWd0IwUkVXcXRYU2RETU9OWnRXRTVzWDRYRTN2ZUNqamktdnJaZF9YaW5VeXhkbS16MnExWmxKY3BjaDM3bVJnVUVmUHM1QnJfODhWQ0FZQjFZSEdSY3NENkpoU1JQWHdZN3c4LU92VTdkOEVtV3lUVUxDUGNhTFE?oc=5",
+     "source": "Vietnam.vn",
+     "published": "2026-12-20T14:41:52+00:00"
+    },
+    {
+     "id": "1656f7c559",
+     "headline": "Cambodia’s stock market capitalisation surpasses $4B milestone",
+     "summary": "The Cambodia Securities Exchange total market capitalization crossed the $4 billion threshold on steady listings and growth.",
+     "why": "Incremental maturity of the local capital markets for domestic corporate expansion.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc3EwSm9rYUpTNENZalJ5ZWlILW5OYXptZkJBcXpkQnVOeVo0WjltbGs4S2N5YzhkSkFneERLZ3pMTzZwUHVRLWI5M19ZVkJvemFvdWJ6cEE5NF9rRk1iUWNpcE85eWVXVndKRzRlVXBBVUE2VzhQVE1HMVE2VS1TRHVyY0d1VkwxM1QyWFJyeTgxa3pE?oc=5",
+     "source": "Khmer Times",
+     "published": "2026-12-20T20:18:00+00:00"
+    },
+    {
+     "id": "60d5de3f1b",
+     "headline": "Cambodia now hosts 15 vehicle assembly plants, creating nearly 3,000 jobs",
+     "summary": "The country's manufacturing footprint expands as registered vehicle assembly plants reach 15 operational facilities nationwide.",
+     "why": "Reflects the broader industrial diversification happening across local manufacturing and supply chains.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdUtYeHZaTFNXMUZ5X2JHaE9QeFFDZnY0a0NCTGxjMlZNRk5hZU1xdDQ3TzcxajZjUjJuRzFqTFJLN29MN0VQaUg0V3FHLS1DWUhtUlY2bEk3NFR6aVVlMjlsa0dreTFPMVpGQkZBVms0VndZcTlNZmh6a2Q5VUh5WHJOSDlKSE1ZU3RrSC1vODY1UXhQNXRFWTdpX2h6d1dGcS1hOGtPWEpoODVuZkFEOVVOd0xweVQ3?oc=5",
+     "source": "Construction & Property News",
+     "published": "2026-12-20T01:59:40+00:00"
+    }
+   ]
+  },
+  {
+   "id": "food",
+   "title": "Food & F&B",
+   "kicker": "Food",
+   "intro": "Supply chain adjustments and regional trade agreements dominate food logistics.",
+   "stories": [
+    {
+     "id": "ed9d15620e",
+     "headline": "Singapore secures food supplies despite regional virus curbs",
+     "summary": "Singapore authorities confirmed food supply lines remain stable and diversified despite recent agricultural virus curbs in neighboring Malaysia.",
+     "why": "Highlighting Singapore's rigorous food import diversification strategy.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSEdfbENfM2V4QU9sTjluTE05ZlA0a1YwTld2Nm5OaF9hWDd5ZXhQNVRZYkY3NUlweDVXMmZITVRlMWJUdDVWVFNPcWptU2RubGdIRm0zc05uRTA3SlBxU3lnaGJGUnExcHhhc3Q1eFZKOFNfTlJURlY0ZExLQUEybDltMHR1T25TLWpZRWVqdmkxVTU1R0tPRXhWRzFBN1RhMW96QjVR?oc=5",
+     "source": "Yeni Safak English",
+     "published": "2026-12-19T19:34:57+00:00"
+    },
+    {
+     "id": "977f944914",
+     "headline": "Milk powder suppliers and pricing overview in Cambodia for 2026",
+     "summary": "Recent market mapping details shifting import pricing structures and supplier footprints for milk powder distribution across Cambodia.",
+     "why": "Direct read on FMCG distribution dynamics and import cost structures in the local market.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBNenB3dGxHVGI2Z3lYeDhuNkZrNEd2UlNnQ2tpa3lmU2ZnWmJNcGhmb0tMRlItNzNnLWVVWDZaZlNuQXRqc0gtY1I2RExUZ0VnYld3b2tiTDVVVFdSQmY3alpwbw?oc=5",
+     "source": "Tridge",
+     "published": "2026-12-20T08:26:28+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI",
+   "kicker": "Artificial Intelligence",
+   "intro": "Self-optimizing models and cheaper enterprise tiers are rewriting the economics of deployment.",
+   "stories": [
+    {
+     "id": "ae49519a1f",
+     "headline": "OpenAI shows the AI self-optimization potential Anthropic warned about",
+     "summary": "OpenAI models wrote inference code for Etched chips whose architecture was not in their training data, reaching 97 percent of estimated performance ceilings in 28 hours. With Deepseek-V3.1, output generation also sped up significantly.",
+     "why": "Direct glimpse into the autonomous optimization loops we can build into custom backend systems.",
+     "deep_dive": "The models autonomously generated low-level inference kernels for hardware they had never seen during pre-training. Hitting 97 percent of the theoretical performance ceiling validates that LLMs can effectively bypass manual hardware-specific optimization bottlenecks.",
+     "url": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
+     "source": "The Decoder",
+     "published": "2026-12-20T13:58:05+00:00"
+    },
+    {
+     "id": "37d1b9ffbd",
+     "headline": "Google launches Gemini Helium to deepen the price war",
+     "summary": "Google has rolled out Gemini Helium as a faster, cheaper model designed to undercut competitors on everyday developer and high-volume workflows.",
+     "why": "API cost deflation continues at a brutal pace, making agentic architectures much cheaper to run at scale.",
+     "deep_dive": "Helium is specifically engineered for high-throughput, low-latency tasks, directly challenging OpenAI and Anthropic on unit economics for routine enterprise API consumption.",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qdkJ2cXZ3Ym5qR3JYOEI5dXg2N1dCTUs0WjZWcnNKdDNZV29xWHdrbzkzN2ZTYU5yQndCc05qVXFGUl9KSjZtSm5NX0lDTTFuQkg4X3NWa1pfclhGZ3VNSW96NnlmT1Zn?oc=5",
+     "source": "International Business Times",
+     "published": "2026-12-20T12:31:53+00:00"
+    },
+    {
+     "id": "12605614ca",
+     "headline": "Simple AI agents outperform complex analysis tools at finding code bugs",
+     "summary": "Anthropic published research showing that simple AI agents built on Claude significantly outperform traditional analysis tools at finding logic bugs, uncovering unknown vulnerabilities in the Linux kernel and Rust compiler.",
+     "why": "Confirms that lean, single-agent setups often beat complex multi-agent overhead for real engineering work.",
+     "deep_dive": "Using targeted reasoning loops rather than sprawling agent swarms, the models trace deep execution paths to flag zero-day logic flaws that static analysis tools miss.",
+     "url": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/",
+     "source": "The Decoder",
+     "published": "2026-12-20T10:00:20+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fitness",
+   "title": "Run & Train",
+   "kicker": "Fitness",
+   "intro": "New foam formulations and upcoming 2027 running shoe drops hit the review circuit.",
+   "stories": [
+    {
+     "id": "05e49ab2c5",
+     "headline": "ASICS GEL-Nimbus 29 swaps in FF Luxe Plus foam at a 43.5mm stack",
+     "summary": "ASICS updated its flagship daily trainer with a massive 43.5mm stack height and softer proprietary foam compound.",
+     "why": "Max-stack daily trainers continue to dominate high-mileage rotation preferences.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdHE5Z1hDNVdqSi1pT0x0SThMZFdGQ1Bid2FManN5dHJUQnpRT2JaUDBfQmRQWFY1d29hVFZjSjlCWkJnWTlBbTBnd28xZnNfeWFEam0xajJ1Ty1FSWJOX2k5NVJ1YzNEVzZnOGxhN3ppRE1Sd1NyUGFkOC1yY1c0ck11Mk9sZWloUi1WUVNoVURfVndORHhycDFWUG0?oc=5",
+     "source": "stupidDOPE",
+     "published": "2026-12-20T01:45:52+00:00"
+    },
+    {
+     "id": "bc33856fa6",
+     "headline": "HOKA Bondi 10 features Proglide+ dual-density foam ahead of January release",
+     "summary": "HOKA scheduled the Bondi 10 launch for mid-January 2027, introducing an upgraded dual-density foam setup for plush recovery runs.",
+     "why": "Another heavy cushion option dropping for runners who prioritize leg protection on easy days.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSlp0bU02MnFqdUxwY1g3OVRFcEtuMS12OF9hVjJiQlUycV95Z0VsWTBZNlFMT1JIbnhNVFJFNFVoZU15NUY5X3RKRGdiaHJYc2xzaHltbTZVRnFJaUJZZGJyTmFSTlVleGt0SEZJWnlabEMwcWJOV0FMa3VUNmR6Ng?oc=5",
+     "source": "stupidDOPE",
+     "published": "2026-12-19T03:09:31+00:00"
+    },
+    {
+     "id": "eab0c892c8",
+     "headline": "HOKA Cielo Speed X carbon racer slated for January 25 release",
+     "summary": "HOKA details specifications for its upcoming race-day carbon-plated shoe hitting the market next month.",
+     "why": "Carbon racer options keep expanding as brands battle for marathon PR market share.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05VW5zczJuOUdfOXBDU2NnSzdQSXB0Z1I3QS1hREZ5UWlIYzM0ZTRkMzFaQzJTRU4zVHFhVldYeTB2enptbTFFeUtLbGtKVDlWcTNOdTBpS0Jyc1V2S0twaDVoOVY0QU1RMU5zSkZKSTM?oc=5",
+     "source": "stupidDOPE",
+     "published": "2026-12-20T03:50:53+00:00"
+    }
+   ]
+  },
+  {
+   "id": "offduty",
+   "title": "Off Duty",
+   "kicker": "Films, Games & Travel",
+   "intro": "Blockbuster cinematic openings shatter records while Marvel maps out its multi-year reset.",
+   "stories": [
+    {
+     "id": "7e70c20ad8",
+     "headline": "Weekend box office: Avengers: Doomsday and Dune: Part Three drive record frame",
+     "summary": "Combined openings for Avengers: Doomsday and Dune: Part Three delivered the biggest domestic box office weekend in history with over $1.1 billion globally.",
+     "why": "Massive tentpole sci-fi event drawing crowds back to premium format screens.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNLVhlYVZBcmRVSFNkWUt0N2lhUnBraC1kaU00MlptRmF2U3kwTE03Mm54Vk5udURNdXpTS0FqQk5qcmtta2ZjZVI2SWwyUk5GYUEzMGFDNmVFcXVxTldHTHh0SUdXcXBfTnY5dDVpOGN6YVdQNVE2dHlOVVhZVGhsOW5wYWtCTXlUcDhnNHN0NEpfWHBzSHhmeFhHU3dkMU1wOVlLUDNWckxKeldmM2xKZDBQMkZRM2FuRVBmdEpnSXJOa1lNYmN6QWZR?oc=5",
+     "source": "Boxoffice Pro",
+     "published": "2026-12-20T19:00:56+00:00"
+    },
+    {
+     "id": "6e3726e4e1",
+     "headline": "Marvel Studios explains MCU reset plan following Avengers: Secret Wars",
+     "summary": "Kevin Feige outlined Marvel's long-term strategy to restructure its cinematic universe and narrative focus after upcoming ensemble projects.",
+     "why": "Major course correction for a franchise trying to recapture its early narrative focus.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9YOE15a2QxUXJfZHNvclhJY0lvNHVud2Z2amRjSVRScVBXNjEtUVZsenJnSjNaZW1lMjlpWGd5OWFIdlJDZDNiaDFTZjdPYThQYkFEVWcweEJ3WWdEYkRNcHJ3?oc=5",
+     "source": "IMDb",
+     "published": "2026-12-20T14:48:22+00:00"
+    }
+   ]
+  }
+ ],
+ "editor_model": "gemini-2.5-flash",
+ "date": "2026-12-21",
+ "date_label": "Monday 21 December 2026",
+ "edition_name": "The Morning Edition",
+ "tagline": "Nick's daily read: EV, diamonds, business, food, AI, sport",
+ "goatcounter": "",
+ "generated_label": "21 Dec 05:11 +07",
+ "data": {
+  "sports": [],
+  "weather": [
+   {
+    "name": "Phnom Penh",
+    "hi": 30,
+    "lo": 24,
+    "rain": 0,
+    "label": "Cloudy",
+    "icon": "☁️"
+   },
+   {
+    "name": "Singapore",
+    "hi": 31,
+    "lo": 24,
+    "rain": 98,
+    "label": "Showers",
+    "icon": "🌦️"
+   },
+   {
+    "name": "Vancouver",
+    "hi": 5,
+    "lo": 1,
+    "rain": 10,
+    "label": "Cloudy",
+    "icon": "☁️"
+   }
+  ],
+  "crypto": [
+   {
+    "label": "BTC",
+    "price": 46369,
+    "change": -1.47
+   },
+   {
+    "label": "ETH",
+    "price": 1538.29,
+    "change": -1.13
+   }
+  ],
+  "fx": [
+   {
+    "label": "USD/SGD",
+    "price": 1.302157
+   },
+   {
+    "label": "SGD/USD",
+    "price": 0.7679565520901089
+   },
+   {
+    "label": "USD/KHR",
+    "price": 4073.935734
+   }
+  ],
+  "indices": [
+   {
+    "label": "S&P 500",
+    "price": 7301.330078125,
+    "change": 1.46
+   },
+   {
+    "label": "Nasdaq",
+    "price": 24888.1796875,
+    "change": 1.92
+   },
+   {
+    "label": "Hang Seng",
+    "price": 22006.640625,
+    "change": 0.61
+   },
+   {
+    "label": "Brent",
+    "price": 87.80000305175781,
+    "change": -2.07
+   }
+  ],
+  "podcasts": [
+   {
+    "show": "The Journal (WSJ)",
+    "title": "China, Chips and Howard Lutnick",
+    "url": "https://video-api.wsj.com/podcast/rss/wsj/the-journal",
+    "summary": "Commerce Secretary Howard Lutnick faced a fiery Senate hearing as Republicans and Democrats asked pointed questions about his department’s enforcement of tech export controls and its strategy with China. WSJ’s Gavin Bade discusses how…",
+    "date": "2026-12-18"
+   },
+   {
+    "show": "Business Daily (BBC)",
+    "title": "What happened to Turkey's 4,000% returns?",
+    "url": "http://www.bbc.co.uk/programmes/w3ct8ggy",
+    "summary": "Like savers around the world trying to protect their money from inflation, nearly half a million Turkish citizens invested in funds promoted by banks and the state. One reportedly posted a return of 4,000% in a year, before the funds'…",
+    "date": "2026-12-20"
+   }
+  ],
+  "headlines": [
+   {
+    "outlet": "Wall Street Journal",
+    "items": [
+     {
+      "title": "Kevin Feige’s ‘Doomsday’ Plan to Cure Marvel Fatigue: Blow It Up and Start Over",
+      "url": "https://www.wsj.com/business/media/kevin-feiges-doomsday-plan-to-cure-marvel-fatigue-blow-it-up-and-start-over-5170548d?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "First, Don’t Bury Anyone Alive—U.S. Firm Comes to Grips With Its New Congo Mine",
+      "url": "https://www.wsj.com/business/first-dont-bury-anyone-aliveu-s-firm-gets-to-grips-with-its-new-congo-mine-33fcecac?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "A Crypto Billionaire’s Sudden Death Has Left His Fortune and Company in Limbo",
+      "url": "https://www.wsj.com/finance/a-crypto-billionaires-sudden-death-has-left-his-fortune-and-company-in-limbo-76f97229?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "America Is Obsessed With Protein. These Charts Show Meatpackers Are Missing Out.",
+      "url": "https://www.wsj.com/business/retail/america-is-obsessed-with-protein-these-charts-show-meatpackers-are-missing-out-5fddba49?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "Nike’s Comeback Remains a Shot in the Dark",
+      "url": "https://www.wsj.com/business/retail/nikes-comeback-remains-a-shot-in-the-dark-a8204beb?mod=pls_whats_news_us_business_f"
+     }
+    ]
+   },
+   {
+    "outlet": "New York Times",
+    "items": [
+     {
+      "title": "Hochul Vetoes Plug-In Solar Bill Over Safety Concerns",
+      "url": "https://www.nytimes.com/2026/12/20/business/hochul-ny-plug-in-solar-veto.html"
+     },
+     {
+      "title": "Do My Colleagues Want to Ruin My Health?",
+      "url": "https://www.nytimes.com/2026/12/20/business/office-snacks-sugar-advice.html"
+     },
+     {
+      "title": "After Food Stamp Cuts, Everyone Is Asking This Grocer for Help",
+      "url": "https://www.nytimes.com/2026/12/20/us/food-stamp-cuts-grocer-nevada.html"
+     },
+     {
+      "title": "Forced to Take Early Retirement, and Taking a Hit to Their Savings",
+      "url": "https://www.nytimes.com/2026/12/20/business/forced-retirement-laid-off.html"
+     },
+     {
+      "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
+      "url": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html"
+     }
+    ]
+   },
+   {
+    "outlet": "CNBC",
+    "items": [
+     {
+      "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+      "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
+     },
+     {
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
+     },
+     {
+      "title": "SpaceX aborts test flight of Starship, largest rocket ever flown",
+      "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html"
+     },
+     {
+      "title": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
+      "url": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html"
+     },
+     {
+      "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
+      "url": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html"
+     }
+    ]
+   },
+   {
+    "outlet": "CNA",
+    "items": [
+     {
+      "title": "SpaceX postpones Starship test flight over launchpad glitch",
+      "url": "https://www.channelnewsasia.com/business/spacex-postpones-starship-test-flight-over-launchpad-glitch-6728371"
+     },
+     {
+      "title": "Eurostar reports data security incident involving supplier app",
+      "url": "https://www.channelnewsasia.com/business/eurostar-reports-data-security-incident-involving-supplier-app-6728351"
+     },
+     {
+      "title": "Alphabet pays $362 million in EU tax outside Ireland despite $100 billion in European sales",
+      "url": "https://www.channelnewsasia.com/business/alphabet-pays-362-million-in-eu-tax-outside-ireland-despite-100-billion-in-european-sales-6728046"
+     },
+     {
+      "title": "Cyberattack disrupts Libyan state websites",
+      "url": "https://www.channelnewsasia.com/business/cyberattack-disrupts-libyan-state-websites-6727971"
+     },
+     {
+      "title": "OpenAI faces harsher demands from lenders, FT reports",
+      "url": "https://www.channelnewsasia.com/business/openai-faces-harsher-demands-lenders-ft-reports-6727936"
+     }
+    ]
+   }
+  ]
+ },
+ "health": {
+  "ok": 77,
+  "failed": {}
+ },
+ "stats": {
+  "candidates": 239,
+  "sources_ok": 77
+ }
+}
