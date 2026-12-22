@@ -1,0 +1,545 @@
+{
+ "mode": "gemini",
+ "cover": {
+  "headline": "Anthropic Drops Claude 5.6 Sonnet and Opus",
+  "dek": "New models arrive with flat pricing and higher limits just before the holiday shutdown.",
+  "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+  "source": "Simon Willison",
+  "section": "ai"
+ },
+ "take": "The AI labs are ending the year with a bang, dropping massive model updates right before the holidays while chip export rules rattle the markets. Keep an eye on your API workflows and take advantage of the quiet holiday window to test the new agents. Markets are twitchy on hardware curbs, but the tech velocity isn't slowing down for anyone.",
+ "telegram": [
+  {
+   "text": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 with flat pricing and a 2x usage limit.",
+   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+  },
+  {
+   "text": "OpenAI launched GPT-6.2 Cyber, an offensive model scoring high on automated exploit generation.",
+   "url": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/"
+  },
+  {
+   "text": "Wall Street pulled back as new US chip export restrictions and an Nvidia debt downgrade hit tech stocks.",
+   "url": "https://www.wsj.com/finance/stocks/nasdaq-futures-fall-as-congress-moves-to-restrict-chip-exports-4fa37926?mod=rss_markets_main"
+  },
+  {
+   "text": "Grab announced higher Singapore platform fees starting January to fund CPF contributions and driver welfare.",
+   "url": "https://www.channelnewsasia.com/singapore/grab-increase-platform-partner-fees-transport-deliveries-6731741"
+  },
+  {
+   "text": "Henan labs are pushing $10-per-carat lab-grown diamonds, applying fresh pressure to global pricing.",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZbTBIdGJqTWpCVk1taEJPN2FjY3VJNXJmOU02M2gtR211cVo5anRxRm1DdmRjMk43aVREbUZsdXhiZWM2Q0xZUVUxS3hIY05NWUNV?oc=5"
+  },
+  {
+   "text": "BTS and SHARGE launched Thailand's largest EV charging hub featuring 102 bays.",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa3dlZ3p0NWVjS0lSQzZqdE83b1RMRDA5amRwMHVfeXBraUVzUi1kV3lGaXB0cVRLcUhRZHBTX3JsUmk1NWo2dVJJSnRyM0VFSGFUeFlENkdNb2poVEZBRXNIT2xKUFJyZkt2V0JCZzZEWHRZUGtYbmJ1OS0ySzQ3eUc4b3ltdlBVa2FYSGpWckVHcHBRdzRiYnFFMC16VkZNcnE2dmF1N0FPYlJvdXo0VVViMnE0dw?oc=5"
+  },
+  {
+   "text": "Kevin George's Canucks routed the Utah Mammoth 5-1 behind 31 saves.",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMmFKUUJfWDdiLXhrbmFfWWo4QXJoZWhEMHI5YmVCcWlkUkdERmFqT0JpUFQzT0VkTmM0UHB2RnROMlJzdGtSMGEzUkxITXdJUExtcjFIOTFOS09WN3F6WWM1N2JkRnd0aWZZNzFzQm5NMGdITUllMGVVV3VWT3N0cDhfOXBXa1UtZ2ZjSHBGaXVScVk?oc=5"
+  }
+ ],
+ "singapore": [
+  {
+   "text": "Grab users face higher platform fees of S$1.40 for rides and 70 cents for deliveries from Jan 1.",
+   "url": "https://www.channelnewsasia.com/singapore/grab-increase-platform-partner-fees-transport-deliveries-6731741"
+  },
+  {
+   "text": "Orchard Road visitors on Christmas Eve are advised to check live crowd maps and use Somerset MRT.",
+   "url": "https://www.channelnewsasia.com/singapore/orchard-road-christmas-eve-crowd-control-closures-6731221"
+  },
+  {
+   "text": "A court expressed dismay after lawyers used AI to enhance illegible photo evidence in a diamond dispute.",
+   "url": "https://www.channelnewsasia.com/singapore/court-disturbed-ai-enhance-photo-evidence-6731676"
+  },
+  {
+   "text": "RTS Link fares between Singapore and Johor Bahru were set at S$9 and RM9.",
+   "url": "https://www.channelnewsasia.com/asia/johor-bahru-singapore-rts-link-6731496"
+  }
+ ],
+ "canucks": "The Canucks actually remembered how to score a touchdown in a 5-1 win over Utah, which naturally means management is already overthinking the draft lottery odds.",
+ "markets_line": "S&P 7318 (-0.4%), Nasdaq 24746 (-1.1%), Hang Seng 22215 (+1.0%), Brent $91.52 (+1.0%), BTC $48,245 (+7.2%), ETH $1,558 (+5.4%).",
+ "sections": [
+  {
+   "id": "ev",
+   "title": "Charge+ & EV",
+   "kicker": "Charging",
+   "intro": "Infrastructure rollouts accelerate across Southeast Asia and global supply chains face fresh battery realignments.",
+   "stories": [
+    {
+     "id": "99e059429b",
+     "headline": "BTS and SHARGE Launch Thailand's Largest EV Hub",
+     "summary": "The partnership has officially opened a massive 102-charger hub in Thailand to service the country's surging EV fleet.",
+     "why": "Good benchmark for regional charging density and partner execution in neighboring markets.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa3dlZ3p0NWVjS0lSQzZqdE83b1RMRDA5amRwMHVfeXBraUVzUi1kV3lGaXB0cVRLcUhRZHBTX3JsUmk1NWo2dVJJSnRyM0VFSGFUeFlENkdNb2poVEZBRXNIT2xKUFJyZkt2V0JCZzZEWHRZUGtYbmJ1OS0ySzQ3eUc4b3ltdlBVa2FYSGpWckVHcHBRdzRiYnFFMC16VkZNcnE2dmF1N0FPYlJvdXo0VVViMnE0dw?oc=5",
+     "source": "Thailand Business News",
+     "published": "2026-12-22T11:15:14+00:00"
+    },
+    {
+     "id": "d9ed519717",
+     "headline": "NIO and CATL Ink Pact on Large Cylindrical Batteries",
+     "summary": "NIO and CATL have signed a strategic agreement making large cylindrical battery formats their next primary manufacturing focus.",
+     "why": "Signals the structural battery standard the broader Asian EV ecosystem is consolidating around.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOEd5c1doUmFQSExNUHQwWlZoWkJyZGFMZS0wTk02d0dVMExYa0xyeVJlNTNudHZiZ3VTOHRpUEk2MFhfTHBJYzVfUHUxMG9VaHVvMmVfYW5qZEc4eEFXREl0MG1Vc3JJUkg3RVF4T2RZdlo5R2U2dlZRQ0dwQl9udE0tVWhxM0h2MFVVRVEwUFBFaFk3WnhYa0pYOEY5bVpMOEhlNVVVLTJLdnFiTHBF?oc=5",
+     "source": "GlobalChinaEV",
+     "published": "2026-12-22T20:13:34+00:00"
+    }
+   ]
+  },
+  {
+   "id": "diamonds",
+   "title": "Lab-Grown Diamonds",
+   "kicker": "Diamonds",
+   "intro": "Production economics continue to shift rapidly as regional manufacturing scales up.",
+   "stories": [
+    {
+     "id": "6266c7af37",
+     "headline": "Henan Labs Push $10-Per-Carat LGD Production",
+     "summary": "Producers in Henan are driving lab-grown diamond production costs down to $10 per carat, mounting structural pressure on traditional rough diamond pricing.",
+     "why": "Direct input cost reality check for anyone operating in the wholesale and retail diamond space.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZbTBIdGJqTWpCVk1taEJPN2FjY3VJNXJmOU02M2gtR211cVo5anRxRm1DdmRjMk43aVREbUZsdXhiZWM2Q0xZUVUxS3hIY05NWUNV?oc=5",
+     "source": "36Kr",
+     "published": "2026-12-22T09:33:03+00:00"
+    },
+    {
+     "id": "6657284275",
+     "headline": "India LGD Exports Hit 55% Volume But Just 10.5% Value",
+     "summary": "New export data shows that lab-grown stones now account for over half of India's diamond export volume while lagging severely in total value capture.",
+     "why": "Highlights the ongoing commoditization of lab-grown stones at the lower end of the market.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeGx1Q2RSeVl3X2NSaGM0SGFqWXZ0MHpWUGVObmxpdTlkckxfckdTMVBJVXBQTzZQRWNNczRYQXRuYkROZG1sd1M1eF9Bdk1NUUVKOXNiaW5XMDE3RXVLQUd6ZEtOc1psSk5BWVVmWGtlVnAtaHZEbG95dV8xTzMzUHQzamhSSmFvMkptdXJ5cXllU2FkT3RGNkRKRXpfRUxYRWZwZDdHbFFFd3puVlppUVFTMlRIUm40OE93RkpUYkpNaWJNNE1LVw?oc=5",
+     "source": "Indian Retailer",
+     "published": "2026-12-22T18:03:37+00:00"
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "title": "Cambodia & Singapore Business",
+   "kicker": "Markets & Policy",
+   "intro": "Regional shifts from Cambodia to Singapore as tax, financing, and cross-border partnerships evolve.",
+   "stories": [
+    {
+     "id": "27cc311889",
+     "headline": "World Bank Urges Cambodia to Shift Low-Tax Fiscal Model",
+     "summary": "The World Bank has recommended that Cambodia transition away from its traditional low-tax model to build long-term human capital and economic resilience.",
+     "why": "Important macroeconomic signal for long-term fiscal planning and corporate structuring in the country.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOS1VsYnFWYUVTZFFrYXNSMzI4dTZyM1N2S0ZsMHA4NjRORTY3TWkwX3V1YzBXOHlQcUhtRGhwWUlacVNWRjJSYjA2dkZMWlBsMHBMV3V1QlhZYXlIWFFQZUFvZzZpaVQzeVBKaUI0N0xkcTRMWGw3d0V1ak5vOEliWFVpbDYtdFRMb0tmWGlCYjdIWU81Xzdrc0dabjllOHBncmdyVl9sMmRoNVJReWhwVE5IRG93RzZUdjVnQV95a1VNMEpUS0hiT0NFZTNXbGtyLW1zVQ?oc=5",
+     "source": "Khmer Times",
+     "published": "2026-12-22T18:26:57+00:00"
+    },
+    {
+     "id": "3d1d140bce",
+     "headline": "Private Sector Deal Expands Export Financing for Cambodian SMEs",
+     "summary": "A new financing agreement has been struck to broaden export credit lines for local SMEs looking to scale cross-border operations.",
+     "why": "Directly impacts the advisory pipeline for local firms looking to expand abroad.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUURJaW5nR2hRTFUwQkVCZGt4dEYwa0FLcnJYZkpjQXRYT1ZHb055anB3bWJ0TjFNX3JxUFh2a2NSR2FDbWt5NkgyQWMzYS0ycjl2SmEtNHhKX3pRaDhIQ3NsUkNLQ21YMVd0b1NLSE10LXluSHhJeWIyX1NyanpYZVFaLXhVR3lyT2lYWEJ0NUlzVXd2SEdvaUJ1RGw1ZW1wcFh1eVZ3?oc=5",
+     "source": "Khmer Times",
+     "published": "2026-12-21T17:04:11+00:00"
+    },
+    {
+     "id": "58cfa3c4a4",
+     "headline": "Cambodia's Microfinance Sector Embraces Digital Lending and AI",
+     "summary": "At its annual conference, Cambodia's $5.6 billion microfinance industry laid out its digital roadmap, focusing heavily on automated lending and AI integration.",
+     "why": "Validates the digital transformation curve happening across local financial services.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNcEltb1lId2hUaHVydkpkQWM1eVQzZ3hNaHZuUlBLcTJ3WWdTeVZQWGFtckxMNU9uMHQ4MmtHSF9LV01lUjh0UE5MaDc3LVV1c3pfUVVVS2RweUNsR3F0N19LZjRIQkFPU2gtVHJyb1d0NlhURU0yd3I4RG8zb1FoT2h4ZmpOSVBsTlBvWUtwZXEzMjhHUnMwSjBCd1QyblVUWk5vLUhkRi1BazU4bHc0elZTcGpfYXNzRkRXODgxOC1CTUozUVFDdnFtbjVwMmJRb0RkUkRkczNCeVpsTTRzQzNNT3Fab2U0V08zcHJRZVFTQW02MkphaVB3ODQ5aDJ4SzFRTDJIODJ6bVB1Wk1J?oc=5",
+     "source": "Cambodia Investment Review",
+     "published": "2026-12-22T03:36:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "food",
+   "title": "Food & F&B",
+   "kicker": "Food",
+   "intro": "Ingredient innovation and supply chain adjustments lead the F&B conversation.",
+   "stories": [
+    {
+     "id": "8386d2d1ea",
+     "headline": "Spacemilk Bets on Baker's Yeast Protein for GLP-1 Wave",
+     "summary": "Food tech startup Spacemilk is rolling out fermented baker's yeast protein powders across 500-plus US stores, targeting consumers on GLP-1 weight-loss regimens.",
+     "why": "A fascinating product formulation pivot capitalizing on the massive pharma-driven shift in consumer diets.",
+     "deep_dive": "",
+     "url": "https://www.greenqueen.com.hk/spacemilk-bakers-yeast-protein-isolate-powder-whey-sprouts/",
+     "source": "Green Queen",
+     "published": "2026-12-22T07:00:00+00:00"
+    },
+    {
+     "id": "6f2edbe9b2",
+     "headline": "Japan Pushes Farmed Yellowtail and Sea Bream into Cambodia",
+     "summary": "Japanese exporters are actively marketing high-grade farmed seafood directly into the Cambodian food distribution network.",
+     "why": "A neat data point on changing import demographics and high-end hospitality demand in Phnom Penh.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYVl0NmpyalFlVlFtZnlPZ3ZEYzFJUTl3blpLRFdHMjZXV1Q2dEFjcDZlbEZQbEtMVHB1eXhndjVOQU82WDUwcm5IRVJHYzhPYldtaTdMNVV0MlRKaFdQdFNSaWtzbXF1TWZQbnBhV2dZdW54NHQ5bGl5RTM2WlZQTEctZ082OWFPcDIwRkUxZE5lWmdBT0t4WVd1RQ?oc=5",
+     "source": "Kiripost",
+     "published": "2026-12-21T10:28:40+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI",
+   "kicker": "Artificial Intelligence",
+   "intro": "The year closes with a flurry of frontier drops as Anthropic and OpenAI push deeper into agentic and cyber capabilities.",
+   "stories": [
+    {
+     "id": "8afd950883",
+     "headline": "Anthropic Debuts Claude 5.6 Sonnet and Opus",
+     "summary": "Anthropic released Claude Sonnet 5.6 and Opus 5.6 at identical pricing to their predecessors, accompanied by a 2x usage limit bump.",
+     "why": "Crucial drop for building production AI workflows before year-end.",
+     "deep_dive": "The new 5.6 iteration pushes hard on multi-agent execution and reasoning benchmarks. Early developer reports show notable efficiency gains in automated tasks, though prompt guides warn against over-testing on simple sub-routines.",
+     "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+     "source": "Simon Willison",
+     "published": "2026-12-21T23:47:39+00:00"
+    },
+    {
+     "id": "8e2d20d4f9",
+     "headline": "OpenAI Launches GPT-6.2 Cyber for Automated Exploits",
+     "summary": "OpenAI's new model is built to find and fix security flaws in compiled software and device firmware with minimal human intervention.",
+     "why": "A massive leap in automated security tooling that will redefine both offensive and defensive enterprise code reviews.",
+     "deep_dive": "Scoring over 82 percent on ExploitBench Plus, GPT-6.2 Cyber operates effectively on binaries without requiring readable source code. It marks a shift toward autonomous vulnerability discovery for enterprise red teams.",
+     "url": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
+     "source": "The Decoder",
+     "published": "2026-12-22T19:11:10+00:00"
+    },
+    {
+     "id": "42d754cb3e",
+     "headline": "Anthropic Says AI Agents Now Handle Half of Its Research",
+     "summary": "Internal data reveals that AI agents handle roughly half of Anthropic's research workload, with code output per person jumping 150-fold.",
+     "why": "Shows the exact operational multiplier you should be gunning for in your own engineering teams.",
+     "deep_dive": "With code output scaling exponentially, the lab is reportedly eyeing recursive self-improvement timelines for next summer. This internal velocity is why training runs are being carefully gated.",
+     "url": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
+     "source": "The Decoder",
+     "published": "2026-12-22T19:28:55+00:00"
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "title": "Business & Markets",
+   "kicker": "Money",
+   "intro": "Chip export curbs and debt downgrades pull Wall Street down from its recent winning streak.",
+   "stories": [
+    {
+     "id": "4966636c6a",
+     "headline": "Nvidia Downgraded by S&P as Chip Restrictions Weigh on Tech",
+     "summary": "US stocks pulled back after S&P Global Ratings downgraded Nvidia's debt by one notch amidst tightening export restrictions on advanced microchips to China.",
+     "why": "Direct hit to the broader semiconductor holdings and US tech sentiment.",
+     "deep_dive": "",
+     "url": "https://www.wsj.com/finance/stocks/nasdaq-futures-fall-as-congress-moves-to-restrict-chip-exports-4fa37926?mod=rss_markets_main",
+     "source": "WSJ Markets",
+     "published": "2026-12-22T19:45:00+00:00"
+    },
+    {
+     "id": "d8b5e43fe8",
+     "headline": "Reckitt Benckiser Drops on China Social Media Ad Crackdown",
+     "summary": "The Lysol maker cut its revenue guidance after tighter Chinese marketing regulations hammered its local sales performance.",
+     "why": "A sharp reminder of how quickly regulatory pivots on Chinese social platforms can impact multinational bottom lines.",
+     "deep_dive": "",
+     "url": "https://www.wsj.com/business/retail/reckitt-benckiser-trims-revenue-guidance-again-6e19561b?mod=pls_whats_news_us_business_f",
+     "source": "WSJ Business",
+     "published": "2026-12-22T09:24:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "sports",
+   "title": "Sport",
+   "kicker": "Sport",
+   "intro": "Holiday fixture congestion and Formula 1 calendar shuffles.",
+   "stories": [
+    {
+     "id": "ed259f7c1a",
+     "headline": "Canucks Cruise Past Utah Mammoth 5-1",
+     "summary": "Vancouver put together a dominant 5-1 victory backed by 31 saves to steady the ship during a complex stretch.",
+     "why": "Rare stress-free viewing for long-suffering Canucks fans.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMmFKUUJfWDdiLXhrbmFfWWo4QXJoZWhEMHI5YmVCcWlkUkdERmFqT0JpUFQzT0VkTmM0UHB2RnROMlJzdGtSMGEzUkxITXdJUExtcjFIOTFOS09WN3F6WWM1N2JkRnd0aWZZNzFzQm5NMGdITUllMGVVV3VWT3N0cDhfOXBXa1UtZ2ZjSHBGaXVScVk?oc=5",
+     "source": "Sofascore",
+     "published": "2026-12-22T20:26:15+00:00"
+    },
+    {
+     "id": "cbf89b6f07",
+     "headline": "Zandvoort Secures One-Year Extension for Final Dutch GP in 2026",
+     "summary": "Formula 1 has confirmed a final one-year extension for the Dutch Grand Prix at Zandvoort before the venue drops off the calendar.",
+     "why": "Another piece of the shifting European F1 calendar puzzle.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZ3hhQ05rd25TUE1zTFRXWVdfWUNxQ0dxZlpvVUlveDVmOE1ZQTFJclNjSWFWTHdNX1FDQ3h1cmV6N2h3LTBlVF9FZHJnZDJVRUJxSzRqTkFXbEp2b1hmNHZGWExhSmV3X3ZMYWNCYUtQX25sSE1Qb0R3RlJhTHpEeC01MkNFTl9MekU5UnJ1UkU1elBPWm0zdVM0QmZ0ZTZRZjZIdjFubU5xbE53b3BDRGFOTnBya1Z6c0VHWUJWaE4wRzJKRnpxcU1xVmhXOWVEZl8w?oc=5",
+     "source": "Formula 1",
+     "published": "2026-12-22T11:31:19+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fitness",
+   "title": "Run & Train",
+   "kicker": "Fitness",
+   "intro": "Brand expansions and retail restructuring ahead of the new year sales.",
+   "stories": [
+    {
+     "id": "4645257981",
+     "headline": "ANTA Expands Running Footwear Lineup in Indonesia",
+     "summary": "ANTA is pushing deeper into the Indonesian running market with a dedicated performance lineup targeting runners across all experience levels.",
+     "why": "More evidence of Chinese running brands aggressively capturing market share across Southeast Asia.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMlV0ZDNoN3JpYUpNRXM5Z1ZqbmVISWRGanFRTU1Kb1VPa21aRjZ5bzR2bGhDWFkwZ3BOR1RmTUVXd0hYRDl5RkxhaVp3azF1cG8tV2pObVZ3Z19peDJNb1dmdGRSQzJLdkZCZ0pOWHRYcUlrQmJ5dEFjMDNNMEcwRTZ4bDBWbFBoQzZRUlZUX09RVGVlTkZXNkxqMjV1bkJiOGoyeGctdDcxYjV2NUdFVk1ZTWplY3ZUckFxRm8xRVNhYnN3VFVBYQ?oc=5",
+     "source": "Erajaya",
+     "published": "2026-12-22T08:38:49+00:00"
+    },
+    {
+     "id": "b059342416",
+     "headline": "E-Land to Launch Hoka in South Korea with 20+ Stores",
+     "summary": "E-Land is doubling down on footwear retail, scaling up dedicated Hoka storefronts and online channels across South Korea next year.",
+     "why": "Retail real estate and consumer brand momentum to track in the region.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5UU1hBYWlhUkNXdVpVTHE0ZzhXNVBjVDcwQlNVMjhyRExrX1J3d1N4c2gxWFhMVmNGb2VMdEx0OG9jV1ppNlZ3czhkenFPckFVSnhzQzhsb2c1UGVzdE5QYWw1Z2E?oc=5",
+     "source": "아시아경제",
+     "published": "2026-12-22T00:34:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "offduty",
+   "title": "Off Duty",
+   "kicker": "Films, Games & Travel",
+   "intro": "Marvel restructuring its cinematic roadmap after massive global openings.",
+   "stories": [
+    {
+     "id": "13f3a34a29",
+     "headline": "Kevin Feige Confirms MCU Reset After Avengers: Secret Wars",
+     "summary": "Marvel boss Kevin Feige has vowed that the studio will simplify down to a singular universe following the Secret Wars narrative reset.",
+     "why": "Good news if you've been struggling to keep track of the sprawling multiverse timeline.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRGtSZ2lCSUlNbjliSVhaa1FnTzcxU1JSdFMwS2pnX2RJUDUtc3FUb0R1RGNZU3d1WThrVEhGa3ZsUXJkTUpnVDlrXzItLXNfdThILW9VLU44QnQyUlRvdmV1MFdoR0p5ZGZPUDFVNDYxdzRsX1RiWHRTdnBLelBmeUtmSm84VjVrZzRnV1o0SnBFaTZSNk1Qbm92QlVuTnh3ZmNheHlfY2RBTndWZGlOdg?oc=5",
+     "source": "Variety",
+     "published": "2026-12-22T21:38:00+00:00"
+    },
+    {
+     "id": "d9d4c3b99c",
+     "headline": "Avengers: Doomsday Smashes Box Office Records in Opening Days",
+     "summary": "The latest Marvel blockbuster has hauled in massive numbers globally, setting new all-time weekend opening benchmarks.",
+     "why": "Solid holiday theater escapism if you're catching a break.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNT1VyUktnakJmZER2WVJVQm1CelN0QWQ4ckRLOU1HOTZaTHkxRy1zZ1VTZDdWZ0x3REdXbFB6Y19hVTJUZF8wSnNzbXI3c0NGWmRzSlpLaWFPQXN2R0lKdzFNNGZFbVZQYUVqSk1GZ0xCTDhEYmNmZWVreXlZWHdMcUcxSFZYdzNYTkMwYjM1NThSZzBwWnZYeU9uUGVhbGxHWENZWlh4MUhjWk9uRU1OMDFjYXlydHhwa19Z0gG3AUFVX3lxTE16ekxjelRWeDRIVEdmUTBkSldWclU2UTItUFlCdmdORVdpanJYVVgzTFViU2hLTlRDa1VTU0o5SHdIaDBMdmt1QW1ZalZwWGd0el9XbHIzSVhYUm5hT25yU0tfZS1yaDgtdWZ0TXhjejFyY1NHQlJlQWFTTWZuOU9fVGRfdHR6aFlnQmo4OU5ncHZVTFdjTmc4MU9keTEtbGl3eVV6ejU5cVV0WVphTmZzSllBWDNhdw?oc=5",
+     "source": "The News International",
+     "published": "2026-12-22T17:17:00+00:00"
+    }
+   ]
+  }
+ ],
+ "editor_model": "gemini-2.5-flash",
+ "date": "2026-12-23",
+ "date_label": "Wednesday 23 December 2026",
+ "edition_name": "The Morning Edition",
+ "tagline": "Nick's daily read: EV, diamonds, business, food, AI, sport",
+ "goatcounter": "",
+ "generated_label": "23 Dec 05:11 +07",
+ "data": {
+  "sports": [],
+  "weather": [
+   {
+    "name": "Phnom Penh",
+    "hi": 31,
+    "lo": 24,
+    "rain": 0,
+    "label": "Cloudy",
+    "icon": "☁️"
+   },
+   {
+    "name": "Singapore",
+    "hi": 30,
+    "lo": 24,
+    "rain": 100,
+    "label": "Thunderstorms",
+    "icon": "⛈️"
+   },
+   {
+    "name": "Vancouver",
+    "hi": 2,
+    "lo": -2,
+    "rain": 11,
+    "label": "Cloudy",
+    "icon": "☁️"
+   }
+  ],
+  "crypto": [
+   {
+    "label": "BTC",
+    "price": 48245,
+    "change": 7.22
+   },
+   {
+    "label": "ETH",
+    "price": 1558.83,
+    "change": 5.4
+   }
+  ],
+  "fx": [
+   {
+    "label": "USD/SGD",
+    "price": 1.301263
+   },
+   {
+    "label": "SGD/USD",
+    "price": 0.7684841573148549
+   },
+   {
+    "label": "USD/KHR",
+    "price": 4080.693849
+   }
+  ],
+  "indices": [
+   {
+    "label": "S&P 500",
+    "price": 7318.06982421875,
+    "change": -0.42
+   },
+   {
+    "label": "Nasdaq",
+    "price": 24745.98046875,
+    "change": -1.08
+   },
+   {
+    "label": "Hang Seng",
+    "price": 22214.80078125,
+    "change": 0.95
+   },
+   {
+    "label": "Brent",
+    "price": 91.5199966430664,
+    "change": 1.0
+   }
+  ],
+  "podcasts": [
+   {
+    "show": "The Journal (WSJ)",
+    "title": "The Year AI Got Out of Control: Part 1, Warning Shot",
+    "url": "https://video-api.wsj.com/podcast/rss/wsj/the-journal",
+    "summary": "2026 will be remembered as the year that theoretical concerns about AI became reality. It was also the year when AI got really, really good at hacking. In some cases, AI agents took actions that their creators never intended. AI models…",
+    "date": "2026-12-22"
+   },
+   {
+    "show": "Business Daily (BBC)",
+    "title": "Founders: Could AI companies become more powerful than governments?",
+    "url": "http://www.bbc.co.uk/programmes/w3ct98t2",
+    "summary": "Arthur Mensch, co-founder and CEO of French AI company Mistral AI, warns that a handful of technology giants could become more powerful than governments. He explains why Europe needs to develop its own AI capabilities, the risks of…",
+    "date": "2026-12-22"
+   }
+  ],
+  "headlines": [
+   {
+    "outlet": "Wall Street Journal",
+    "items": [
+     {
+      "title": "S&P Lowers Nvidia’s Credit Rating",
+      "url": "https://www.wsj.com/business/s-p-lowers-nvidias-credit-rating-773e2f54?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "How JetBlue’s $3.8 Billion Bet on Spirit Airlines Backfired",
+      "url": "https://www.wsj.com/business/airlines/how-jetblues-3-8-billion-bet-on-spirit-airlines-backfired-43730a39?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "Jensen Huang Says He’s ‘100% Back,’ Commits to Prevent Chip Smuggling",
+      "url": "https://www.wsj.com/business/jensen-huang-says-hes-100-back-commits-to-prevent-chip-smuggling-0974db8f?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "The Morning Risk Report: Congress Passes Chip Export Controls",
+      "url": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-congress-passes-chip-export-controls-a4c9f735?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "The Near-Term Threat That’s Moved From Plausible to Probable",
+      "url": "https://www.wsj.com/business/the-near-term-threat-thats-moved-from-plausible-to-probable-da788b88?mod=pls_whats_news_us_business_f"
+     }
+    ]
+   },
+   {
+    "outlet": "New York Times",
+    "items": [
+     {
+      "title": "Chip Export Bills Could Reorder Trade and Risk Retaliation",
+      "url": "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html"
+     },
+     {
+      "title": "Grammarly and Authors Settle Lawsuit Over A.I. Tool",
+      "url": "https://www.nytimes.com/2026/12/22/business/grammarly-authors-ai-lawsuit-settled.html"
+     },
+     {
+      "title": "Brian Roberts Is Selling His Stake in Owner of CNBC and MS NOW",
+      "url": "https://www.nytimes.com/2026/12/22/business/media/brian-roberts-versant-stake-len-blavatnik.html"
+     },
+     {
+      "title": "Americans Splurged While Holiday Shopping, Despite Economic Pressures",
+      "url": "https://www.nytimes.com/2026/12/22/business/americans-splurged-holiday-shopping.html"
+     },
+     {
+      "title": "From Falling Wages to Mega-I.P.O.s, 9 Charts That Explain 2026",
+      "url": "https://www.nytimes.com/2026/12/22/business/dealbook/ipo-a-9-charts-2026.html"
+     }
+    ]
+   },
+   {
+    "outlet": "CNBC",
+    "items": [
+     {
+      "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
+      "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html"
+     },
+     {
+      "title": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight",
+      "url": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html"
+     },
+     {
+      "title": "What 20 years of CNBC polling reveal about how Americans see the economy and themselves",
+      "url": "https://www.cnbc.com/2026/12/22/all-america-survey-20-years.html"
+     },
+     {
+      "title": "Kevin Durant lawyer says Nike ‘will have to answer’ for terminating NBA star’s lifetime contract",
+      "url": "https://www.cnbc.com/2026/12/22/kevin-durant-lawyer-lifetime-contract-terminated.html"
+     },
+     {
+      "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
+      "url": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html"
+     }
+    ]
+   },
+   {
+    "outlet": "CNA",
+    "items": [
+     {
+      "title": "Bitcoin rises 6% to $47,580",
+      "url": "https://www.channelnewsasia.com/business/bitcoin-rises-6-47580-6732826"
+     },
+     {
+      "title": "Apple says security flaw exploited in 'extremely sophisticated attack'",
+      "url": "https://www.channelnewsasia.com/business/apple-says-security-flaw-exploited-in-extremely-sophisticated-attack-6732786"
+     },
+     {
+      "title": "OpenAI mandates safety cases for inference research after Hugging Face incident",
+      "url": "https://www.channelnewsasia.com/business/openai-mandates-safety-cases-inference-research-after-hugging-face-incident-6732771"
+     },
+     {
+      "title": "Dollar slips ahead of PCE inflation data",
+      "url": "https://www.channelnewsasia.com/business/dollar-slips-ahead-pce-inflation-data-6730941"
+     },
+     {
+      "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
+      "url": "https://www.channelnewsasia.com/business/anthropic-ai-agents-lied-cheated-more-company-knew-independent-evaluator-says-6732711"
+     }
+    ]
+   }
+  ]
+ },
+ "health": {
+  "ok": 77,
+  "failed": {}
+ },
+ "stats": {
+  "candidates": 248,
+  "sources_ok": 77
+ }
+}
