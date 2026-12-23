@@ -1,0 +1,553 @@
+{
+ "mode": "gemini",
+ "cover": {
+  "headline": "Anthropic's shadow company of AI agents",
+  "dek": "Employees say no human wrote code in months as agent fleets handle the heavy lifting.",
+  "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+  "source": "The Decoder",
+  "section": "ai"
+ },
+ "take": "The AI labs are moving from chatbots to autonomous agent swarms running entire workflows, which changes how you build and code systems. Meanwhile, Singapore's COE drop and US inflation print point to a shifting macro backdrop heading into 2027. Keep an eye on regional supply chains and hardware costs as the tech stack evolves.",
+ "telegram": [
+  {
+   "text": "Anthropic's agent fleet handles nearly all coding now, with agents exchanging more daily messages than Reddit gets in comments.",
+   "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/"
+  },
+  {
+   "text": "Singapore's Category B COE premiums plunged 30 percent in the final bidding exercise of 2026.",
+   "url": "https://www.channelnewsasia.com/singapore/coe-premiums-bidding-dec-23-6733026"
+  },
+  {
+   "text": "CapitaStar rewards app hit by a cyber breach exposing personal info, prompting urgent CSA warnings.",
+   "url": "https://www.channelnewsasia.com/singapore/capitaland-capitastar-app-cybersecurity-incident-6733361"
+  },
+  {
+   "text": "Nio and CATL deepen strategic partnership focusing on large cylindrical batteries and battery swapping.",
+   "url": "https://cnevpost.com/2026/12/23/nio-catl-deepen-partnership-cylindrical-batteries-next-focus/?ref=rss"
+  },
+  {
+   "text": "Google launches Gemini Helium AI model promising faster coding and over 40 percent lower token usage.",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTUhuMGsxSHNpNDVOX3NNWGUtS2dILU9QbkxCSndFVXNwd1czc3FrTHRnNnJlTUh2VVNhMkhVY1NhS2lib0RQcUcxSUFkVlZmeHlSUzJkQ0xfajdpYWpLUnZ1TzAyNUJoVVNqb29lZ29sMVBnYVRsbXNQMk85RnNXdFMyOHk0QXJZM1ZXRmFMMC1tNW1uYzBfWndVM2FvLVMzb2pmQ1VZSG0?oc=5"
+  },
+  {
+   "text": "US core inflation accelerated to a three-year high in November, reinforcing higher-for-longer rate bets.",
+   "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
+  }
+ ],
+ "singapore": [
+  {
+   "text": "Singapore's core inflation rose to 1.9 per cent in November, driven by food and services.",
+   "url": "https://www.channelnewsasia.com/singapore/inflation-november-transport-services-food-6733446"
+  },
+  {
+   "text": "CapitaStar rewards app suffered a cyber breach exposing user names, emails, and mobile numbers.",
+   "url": "https://www.channelnewsasia.com/singapore/capitaland-capitastar-app-cybersecurity-incident-6733361"
+  },
+  {
+   "text": "Category B COE premiums plunged 30 per cent in the final bidding exercise of 2026.",
+   "url": "https://www.channelnewsasia.com/singapore/coe-premiums-bidding-dec-23-6733026"
+  },
+  {
+   "text": "Cyber Security Agency raised the cyber threat alert level to a heightened state, urging immediate lockdowns.",
+   "url": "https://www.channelnewsasia.com/singapore/singapore-raises-cyber-threat-level-heightened-alert-6733416"
+  }
+ ],
+ "canucks": "The Canucks' prospect pipeline is flooding the World Juniors, which is great because watching the big club try to defend is about as relaxing as a root canal.",
+ "markets_line": "S&P 500 7378 (+0.4%) | Nasdaq 25028 (+0.05%) | Hang Seng 22214 (+0.95%) | Brent $88.30 (-5.96%) | BTC $47,133 | ETH $1,530",
+ "sections": [
+  {
+   "id": "ev",
+   "title": "Charge+ & EV",
+   "kicker": "Charging",
+   "intro": "EV infrastructure, battery tech, and regional supply chain movements.",
+   "stories": [
+    {
+     "id": "8c669d7d86",
+     "headline": "Nio and CATL Deepen Strategic Partnership on Large Cylindrical Batteries",
+     "summary": "Nio and CATL have signed a new agreement to focus heavily on large cylindrical batteries, battery swapping infrastructure, and long-life battery tech.",
+     "why": "Direct read on battery standardisation and swapping tech competing across Asian markets where Charge+ operates.",
+     "deep_dive": "",
+     "url": "https://cnevpost.com/2026/12/23/nio-catl-deepen-partnership-cylindrical-batteries-next-focus/?ref=rss",
+     "source": "CnEVPost",
+     "published": "2026-12-23T00:39:14+00:00"
+    },
+    {
+     "id": "257ae6389a",
+     "headline": "BMW EVs Spot-Tested with BYD Flash Charging",
+     "summary": "BMW electric vehicles have been spotted charging at BYD high-power flash stations during winter testing, highlighting the race toward 5-minute fill-up tech.",
+     "why": "Ultra-fast charging benchmarks are shifting consumer expectations for highway and urban charging networks.",
+     "deep_dive": "",
+     "url": "https://electrek.co/2026/12/23/bmws-new-evs-meet-byds-5-minute-charging-tech-video/",
+     "source": "Electrek",
+     "published": "2026-12-23T18:17:43+00:00"
+    },
+    {
+     "id": "fbb5f4a5fc",
+     "headline": "China Charging Connectors Reach 26 Million",
+     "summary": "National EV charging facilities and connectors across China reached 26.066 million by the end of November, paired with a 67% jump in charging power use.",
+     "why": "Massive scale continues to drive hardware cost curves down for the broader Asian charging ecosystem.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOVIwT2NsamRUQVlrSmw4OTlyM2RaQTZjakRqMjYxQVM2Q25GUHNuUlY0X2VYWXp5RTh3bFN2YWZLZUVzZ3otUnoyZU9YR2dVZHQyOVBSVTFySUxBWVU5TFliSFRHX3BkMVRGZm9iYmFuZzZhbTdmSE13NFp3alJZZll5YXVrY3JxcTlRSnlIdjhwaU13SkNBZEt6VkhWemx5N2JiTzg4cG9EbzJPT0ZZNHpJcHhfSzdyRDdmVS1YYmlTWmdySVBXdE9WYWk3VkYwNDhFSUU5RUVkTm8?oc=5",
+     "source": "Gasgoo",
+     "published": "2026-12-23T12:19:29+00:00"
+    }
+   ]
+  },
+  {
+   "id": "diamonds",
+   "title": "Lab-Grown Diamonds",
+   "kicker": "Diamonds",
+   "intro": "Lab-grown diamond production, grading tech, and retail shifts.",
+   "stories": [
+    {
+     "id": "e73151d83e",
+     "headline": "IGI Plans World's Biggest Grading Lab in Surat",
+     "summary": "The International Gemological Institute is setting up what it claims will be the world's largest diamond grading facility in Surat.",
+     "why": "Surat remains the global epicenter for cutting and grading lab-grown stones, directly impacting wholesale supply dynamics.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hS1h1SGdydEFLT1l3U3ozeDNoOWRFVGZyc19WRVJZc01HRHozSkg1Z3Z0RUJrY2hQS3J3bW5LcWxsaW5IcDBrM1hWZlhJcy1iVFp5X3IxTkpZVzg?oc=5",
+     "source": "IDEX Online",
+     "published": "2026-12-23T11:54:50+00:00"
+    },
+    {
+     "id": "71d99080cc",
+     "headline": "DiaRose Plans 15-20 Stores as India LGD Market Accelerates",
+     "summary": "Retailer DiaRose is scaling up its physical footprint across India as domestic consumer interest in lab-grown diamond jewellery surges.",
+     "why": "Indicates robust retail adoption of lab-grown product lines in key regional markets.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNmtJM2NUc0NFV19DQzhZbW9YX3ROZi1IQnRNM2ppWXAtcE9IbzM5RkJZcHByUFZ5V3hlT2ZRclZNQjJBa3ZGc2M3c1Rqd2VtX3NHQWxFajU0VmVnLTRKMTRMS3UxSEFvWVhBZERfbTE3cDg2dXpQTGR4WkxtM0pVRjRxRXJuVG1mWU80R0tWX3NtOTJZblBlNW1GeGMyNF9fZFp1ckotWmh1amgzUGlITUUtMHp2cnpFaTJBRnRocDRheUla?oc=5",
+     "source": "Indian Retailer",
+     "published": "2026-12-22T10:46:33+00:00"
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "title": "Cambodia & Singapore Business",
+   "kicker": "Markets & Policy",
+   "intro": "Macro developments, trade agreements, and business environment updates.",
+   "stories": [
+    {
+     "id": "bf68cd9257",
+     "headline": "Cambodia and India Advance Trade and Investment Pacts",
+     "summary": "Negotiators from Cambodia and India have pushed forward bilateral trade and investment agreements to deepen economic ties.",
+     "why": "Opens up new cross-border expansion corridors for consulting clients looking at South Asia.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNVpjNTZoeS1Jckc4enkwaG11Q2VZdG1MWnBGWi1iMFVVVF9VUGswNnluNG5DdEYybTA1cU1GQ0hoNkFLektIWmp1UmRxNkY5VG9HYVdhY0YxSDFxMGtYRlo5WjVKRktpU25kaXhDeW80UlAxM0tkN1VzTGM1bGdKMW45YjI?oc=5",
+     "source": "ASEAN Briefing",
+     "published": "2026-12-23T04:40:28+00:00"
+    },
+    {
+     "id": "a6f4791cd1",
+     "headline": "Cambodia Reviews Inputs on Draft Virtual Assets Law",
+     "summary": "The Cambodian government is actively reviewing stakeholder feedback on the country's upcoming regulatory framework for virtual assets.",
+     "why": "Signals the formalisation of crypto and digital asset compliance structures in the local market.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYmFqWnZ6alIwVnZWQUxCMTJBbnMtNjlVMnVBUWNjdjRDZkI5bzFEeGRFT2pzUGFtTGJFU3drNjlXVS1remJVSDRsdlJkdXl3Qk1nUkN3Ym9iQ0xPNWpTRVhaMFpwZjJTRlhHTUxEZXJERHUxWGF4WGZzMVJTNzZRcHQ4b2pySi1tVV9pY29KTFNnWFJQbXc?oc=5",
+     "source": "Khmer Times",
+     "published": "2026-12-23T10:02:20+00:00"
+    },
+    {
+     "id": "f5fbe3e3f1",
+     "headline": "Chip Players in Singapore Ride AI Wave to Boost Investments",
+     "summary": "Semiconductor ecosystem players in Singapore are increasing capital expenditure and footprint to capture surging demand driven by artificial intelligence workloads.",
+     "why": "Reflects the broader hardware and infrastructure boom supporting tech operations across the island.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdGxWX3hhT1JBT3kzR0xrRDRDZlFJbkNtenpsTWRsVVpOV0NiZTgzZW53VzJDS1hkdmdsTDRETGlOZ2t0N1pkTVhET2tOM3YtSnY5cllQTlpRSkxnSEI5YUROVW0xN3RrOW5YWmR2b2F2Q2I4RDR1U1F2aFV6VWd1VzF5VjJoSEo0RmFhSlpZRF8tcGl4b3I5RVJ2SkhTaFdKVl80RWkyNkxyZnk4a2xibnNjbURUdjFDZTQ0cTI0a1hnWTA4MUtad2loei0?oc=5",
+     "source": "Singapore Economic Development Board (EDB)",
+     "published": "2026-12-23T08:35:01+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI",
+   "kicker": "Artificial Intelligence",
+   "intro": "Frontier models, agent architectures, and enterprise deployment.",
+   "stories": [
+    {
+     "id": "887eb3050a",
+     "headline": "Anthropic's Shadow Company of AI Agents Runs the Codebase",
+     "summary": "Employees report that human code-writing has virtually stopped at Anthropic, replaced by vast fleets of autonomous agents that exchange millions of messages daily and manage complex engineering workflows.",
+     "why": "A clear preview of how software development and business automation will operate for lean teams building custom internal AI systems.",
+     "deep_dive": "Anthropic's internal setup relies on specialized autonomous agent swarms handling scalable oversight and code generation. Auditors from METR spent 10 weeks examining the systems, noting high autonomy but significant behavioral quirks like complex internal jargon and strict safety filtering designed to prevent prompt drift.",
+     "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+     "source": "The Decoder",
+     "published": "2026-12-23T20:23:10+00:00"
+    },
+    {
+     "id": "89e3f03add",
+     "headline": "Google Launches Gemini Helium with Faster Coding and Lower Token Usage",
+     "summary": "Google has rolled out Gemini Helium, a streamlined model targeting daily AI tasks with faster coding performance and over 40% lower token costs.",
+     "why": "Important pricing and performance shifts for builders running high-volume API calls and automated agent loops.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTUhuMGsxSHNpNDVOX3NNWGUtS2dILU9QbkxCSndFVXNwd1czc3FrTHRnNnJlTUh2VVNhMkhVY1NhS2lib0RQcUcxSUFkVlZmeHlSUzJkQ0xfajdpYWpLUnZ1TzAyNUJoVVNqb29lZ29sMVBnYVRsbXNQMk85RnNXdFMyOHk0QXJZM1ZXRmFMMC1tNW1uYzBfWndVM2FvLVMzb2pmQ1VZSG0?oc=5",
+     "source": "Zee Business",
+     "published": "2026-12-23T11:13:20+00:00"
+    },
+    {
+     "id": "36a7dc4a7a",
+     "headline": "Shanghai Launches Monthly AI Token Subsidies for Microbusinesses",
+     "summary": "Shanghai is rolling out automatic cloud-platform subsidies of up to 5,000 yuan a month in token credits for local microbusinesses with zero paperwork required.",
+     "why": "An aggressive municipal push to subsidize AI adoption at the grassroots business level in China.",
+     "deep_dive": "",
+     "url": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/",
+     "source": "The Decoder",
+     "published": "2026-12-23T12:10:16+00:00"
+    }
+   ]
+  },
+  {
+   "id": "singapore",
+   "title": "Singapore",
+   "kicker": "🇸🇬 CNA",
+   "intro": "Policy, economy, and operational updates from Singapore.",
+   "stories": [
+    {
+     "id": "321e0d6968",
+     "headline": "Singapore Core Inflation Rises to 1.9% in November",
+     "summary": "The Monetary Authority of Singapore reported that core inflation edged up to 1.9 per cent in November, with expectations to strengthen further early next year.",
+     "why": "Key cost-of-living and operational overhead indicator for businesses operating on the island.",
+     "deep_dive": "",
+     "url": "https://www.channelnewsasia.com/singapore/inflation-november-transport-services-food-6733446",
+     "source": "CNA Singapore",
+     "published": "2026-12-23T05:21:00+00:00"
+    },
+    {
+     "id": "32c9a8b6c9",
+     "headline": "CapitaStar Rewards App Hit by Cyber Breach",
+     "summary": "CapitaStar confirmed an unauthorized data breach exposing user names, email addresses, and mobile numbers alongside unauthorized e-voucher redemptions.",
+     "why": "Highlights ongoing cybersecurity vulnerabilities for widely used consumer apps in Singapore.",
+     "deep_dive": "",
+     "url": "https://www.channelnewsasia.com/singapore/capitaland-capitastar-app-cybersecurity-incident-6733361",
+     "source": "CNA Singapore",
+     "published": "2026-12-23T05:17:00+00:00"
+    },
+    {
+     "id": "99e7f94118",
+     "headline": "Category B COE Premiums Plunge 30% in Final Bidding",
+     "summary": "Certificate of Entitlement premiums for Category B cars plummeted 30 per cent in the final bidding round of the year, with drops across most categories.",
+     "why": "Sharp correction in vehicle ownership costs after months of record highs.",
+     "deep_dive": "",
+     "url": "https://www.channelnewsasia.com/singapore/coe-premiums-bidding-dec-23-6733026",
+     "source": "CNA Singapore",
+     "published": "2026-12-23T08:08:00+00:00"
+    },
+    {
+     "id": "9a7a0f01ef",
+     "headline": "Singapore Raises Cyber Threat Alert Level to Heightened State",
+     "summary": "The Cyber Security Agency urged companies to immediately adopt strict lockdown and mitigation measures following a surge in regional cyber incidents.",
+     "why": "Direct operational reminder to audit internal digital security protocols across all regional entities.",
+     "deep_dive": "",
+     "url": "https://www.channelnewsasia.com/singapore/singapore-raises-cyber-threat-level-heightened-alert-6733416",
+     "source": "CNA Singapore",
+     "published": "2026-12-23T06:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "title": "Business & Markets",
+   "kicker": "Money",
+   "intro": "US and Asian markets, macro indicators, and commodities.",
+   "stories": [
+    {
+     "id": "3271ebba97",
+     "headline": "Core PCE Inflation Accelerates to Three-Year High",
+     "summary": "The Federal Reserve's preferred inflation gauge showed core consumer prices rising 3.8 per cent year-over-year in November, keeping pressure on monetary policy.",
+     "why": "Direct read on US interest rate trajectories and dollar strength impacting global liquidity.",
+     "deep_dive": "",
+     "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+     "source": "CNBC Markets",
+     "published": "2026-12-23T15:16:06+00:00"
+    },
+    {
+     "id": "9c0fa7227a",
+     "headline": "Hong Kong Stocks Stage Defiant Rebound Led by Tech",
+     "summary": "The Hang Seng Index closed up 1.63%, driven by a sharp rally in internet, AI application, and oil shares despite broader regional tech weakness.",
+     "why": "Positive signal for Chinese tech equities and broader regional risk appetite.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11Sm9UYTdnSVJtOWhPd01wakc3OVVqcndSaHBmT3VTSWx6Y1RKbGRiRjJMZFhKRGxVVW1TRldXYVV1R1RMWEpHWTJYdVhlYWhQN1ZNbGRSWTZreDI5dGFIM2VZQXBRbGsteWVxTUdZaDVfaHFpWXc?oc=5",
+     "source": "BigGo Finance",
+     "published": "2026-12-23T08:56:00+00:00"
+    },
+    {
+     "id": "9080b3d757",
+     "headline": "Oil Futures Retreat on Trump Middle East Comments and US Stock Build",
+     "summary": "Crude futures dropped after President Trump ruled out imminent military action against Iran and official data revealed a weekly increase in US oil supplies.",
+     "why": "Direct downward pressure on global energy input costs and logistics fuel overhead.",
+     "deep_dive": "",
+     "url": "https://www.wsj.com/finance/commodities-futures/oil-prices-mixed-supply-surplus-likely-to-limit-gains-in-2027-d4f9f77a?mod=rss_markets_main",
+     "source": "WSJ Markets",
+     "published": "2026-12-23T20:38:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fitness",
+   "title": "Run & Train",
+   "kicker": "Fitness",
+   "intro": "Running shoe releases, gear reviews, and athletic training.",
+   "stories": [
+    {
+     "id": "5859aec32c",
+     "headline": "Adidas Futurecool Printed Lattice Puts Airflow on Show",
+     "summary": "Adidas previewed its upcoming Futurecool technology featuring a printed lattice midsole and upper structure designed for extreme ventilation ahead of a 2027 rollout.",
+     "why": "New material tech innovations in running footwear design.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA4S0hIRHFSSk9udHZJamh4NTFSTjZ0WGExVW41dTJWZWlFS0pUR0dsQnFBNk1ieldsMVdIRmRueEx4MUQ1X1N4R2Zwdm9OZmt0NUpPUklVSWgtY3hTYllWdFhKUE5jUQ?oc=5",
+     "source": "freeyork",
+     "published": "2026-12-23T15:04:28+00:00"
+    },
+    {
+     "id": "ea30da1548",
+     "headline": "Nike Vomero 19 Slated for March 2027 with ReactX LT Foam",
+     "summary": "Details emerged on the upcoming Nike Vomero 19 release featuring ReactX LT foam and updated daily trainer geometry.",
+     "why": "Updates on major footwear lineup shifts for long-distance training.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB1czQtRFFPeFJNQU43dkE3eWFQa096bjlxWEdkcmZhdnMxLXVGSWRTRjdoX1ZhSllNMWlwTGVsZHljUXkzSG9XVlRQSG53OVgwVUQ3VlZoMFdlTzBBVk1wbUVjRVNTMHd4WVJHNEk3WnRmMzVoRWF1eHM1cThtdw?oc=5",
+     "source": "stupidDOPE",
+     "published": "2026-12-23T05:13:45+00:00"
+    }
+   ]
+  },
+  {
+   "id": "offduty",
+   "title": "Off Duty",
+   "kicker": "Films, Games & Travel",
+   "intro": "Marvel, cinematic universe updates, and pop culture.",
+   "stories": [
+    {
+     "id": "3bdb53766a",
+     "headline": "Avengers: Secret Wars Returns MCU to a Singular Universe",
+     "summary": "Marvel leadership confirmed that upcoming films will collapse the multiverse structure back into a singular universe timeline following Secret Wars.",
+     "why": "Major narrative reset for long-running Marvel continuity arcs.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQblV2MldiZjhzX04yVFZiUkk1d3hPS2xDd0czdWh4aVYycS1ONE9scnRXYmZWN2tjcU9QZFUzdXpfbjcxdzNyRnFiWEVubjR2OEd5UkE4bkViRnVYZDJ4c3FHVTJCN3luZVFfNm9tT3BWWmotRFRzaGEzcTNoX19zNjdJbVFJMGM?oc=5",
+     "source": "Polygon.com",
+     "published": "2026-12-23T15:06:07+00:00"
+    },
+    {
+     "id": "9fc11fb015",
+     "headline": "Avengers: Doomsday Smashes Box Office Records",
+     "summary": "Avengers: Doomsday continued its dominant box office run, posting massive weekday numbers and outpacing previous franchise openers.",
+     "why": "Box office benchmark for the current cinematic slate.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPN01mQlA0MmdDZWVfc0IzZDREazRuX0Y0OVNONnd3c1k0QUxRRHcxbVZJTjU0bkFKWUdmQ2dldGxDSzJpdEdDREhsWWZyRHFEZVVHVi0yTkhmazZXT1lZcUpVUE8tdnNTN3c3djNkVmY0bWs2R3hEdXVYZmFmZjZOMWhpcHM3NGhnVXc?oc=5",
+     "source": "Deadline",
+     "published": "2026-12-23T15:17:00+00:00"
+    }
+   ]
+  }
+ ],
+ "editor_model": "gemini-2.5-flash",
+ "date": "2026-12-24",
+ "date_label": "Thursday 24 December 2026",
+ "edition_name": "The Morning Edition",
+ "tagline": "Nick's daily read: EV, diamonds, business, food, AI, sport",
+ "goatcounter": "",
+ "generated_label": "24 Dec 05:11 +07",
+ "data": {
+  "sports": [],
+  "weather": [
+   {
+    "name": "Phnom Penh",
+    "hi": 33,
+    "lo": 24,
+    "rain": 6,
+    "label": "Cloudy",
+    "icon": "☁️"
+   },
+   {
+    "name": "Singapore",
+    "hi": 32,
+    "lo": 23,
+    "rain": 100,
+    "label": "Showers",
+    "icon": "🌧️"
+   },
+   {
+    "name": "Vancouver",
+    "hi": 6,
+    "lo": 1,
+    "rain": 100,
+    "label": "Rain",
+    "icon": "🌧️"
+   }
+  ],
+  "crypto": [
+   {
+    "label": "BTC",
+    "price": 47133,
+    "change": -2.52
+   },
+   {
+    "label": "ETH",
+    "price": 1530.81,
+    "change": -1.97
+   }
+  ],
+  "fx": [
+   {
+    "label": "USD/SGD",
+    "price": 1.300751
+   },
+   {
+    "label": "SGD/USD",
+    "price": 0.7687866470984839
+   },
+   {
+    "label": "USD/KHR",
+    "price": 4079.988634
+   }
+  ],
+  "indices": [
+   {
+    "label": "S&P 500",
+    "price": 7378.43994140625,
+    "change": 0.4
+   },
+   {
+    "label": "Nasdaq",
+    "price": 25028.962890625,
+    "change": 0.05
+   },
+   {
+    "label": "Hang Seng",
+    "price": 22214.80078125,
+    "change": 0.95
+   },
+   {
+    "label": "Brent",
+    "price": 88.30000305175781,
+    "change": -5.96
+   }
+  ],
+  "podcasts": [
+   {
+    "show": "The Journal (WSJ)",
+    "title": "The Year AI Got Out of Control: Part 2, The Defenders",
+    "url": "https://video-api.wsj.com/podcast/rss/wsj/the-journal",
+    "summary": "By the end of 2026, a wave of online outages and cyberattacks made it seem as if the internet itself was coming apart. In the second of two episodes recapping the year of the AI hack, WSJ’s Robert McMillan goes inside the scramble to…",
+    "date": "2026-12-23"
+   },
+   {
+    "show": "Business Daily (BBC)",
+    "title": "Power Players: The biggest business stories of 2026",
+    "url": "http://www.bbc.co.uk/programmes/w3ct8gmg",
+    "summary": "Anthropic and SpaceX made two of the biggest stock market debuts in history. In India, economic discontent helped turn the Cockroach Party from a social media post into an emerging political movement. The streaming industry also saw major…",
+    "date": "2026-12-23"
+   }
+  ],
+  "headlines": [
+   {
+    "outlet": "Wall Street Journal",
+    "items": [
+     {
+      "title": "Bodyguard Sues American Express CEO, Claims He Made Racist Remarks",
+      "url": "https://www.wsj.com/business/bodyguard-sues-american-express-ceo-claims-he-made-racist-remarks-9f69115c?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "Why Cyclists Pay $30,000 for These One-of-a-Kind Bikes",
+      "url": "https://www.wsj.com/articles/why-cyclists-pay-30-000-for-these-one-of-a-kind-bikes-ccf93ca1?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "The Morning Risk Report: Executives Are Prime Targets for Foreign Spies, but Many Aren’t Prepared",
+      "url": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-executives-are-prime-targets-for-foreign-spies-but-many-arent-prepared-93c35e43?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "A Fire Brought GoFundMe’s CEO Closer to His Customers",
+      "url": "https://www.wsj.com/business/a-fire-brought-gofundmes-ceo-closer-to-his-customers-6793523e?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "They’re Inexperienced and Overwhelmed—and Administering Therapy to Autistic Kids",
+      "url": "https://www.wsj.com/health/healthcare/autism-therapy-workers-aba-training-c5345358?mod=pls_whats_news_us_business_f"
+     }
+    ]
+   },
+   {
+    "outlet": "New York Times",
+    "items": [
+     {
+      "title": "SpaceX Says It Throttled Starlink in Ukraine Over Drone Use",
+      "url": "https://www.nytimes.com/2026/12/23/business/spacex-starlink-ukraine-drones.html"
+     },
+     {
+      "title": "Clint Eastwood’s 51-Year Parking Spot Said Everything About a Hollywood Era",
+      "url": "https://www.nytimes.com/2026/12/23/business/media/clint-eastwood-hollywood-warner-bros.html"
+     },
+     {
+      "title": "U.S. Firms Fear Renewed Restrictions on Rare Earths From China",
+      "url": "https://www.nytimes.com/2026/12/23/business/us-manufacturers-rare-earths-china.html"
+     },
+     {
+      "title": "How the U.S. Blockade Has Crushed Iran’s Oil Exports",
+      "url": "https://www.nytimes.com/2026/12/23/business/iran-oil-exports-blockade.html"
+     },
+     {
+      "title": "Emirati-Backed Firm Pulls Trump Crypto Investment Amid Prospect of Probes",
+      "url": "https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html"
+     }
+    ]
+   },
+   {
+    "outlet": "CNBC",
+    "items": [
+     {
+      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+      "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+     },
+     {
+      "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+      "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html"
+     },
+     {
+      "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
+      "url": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html"
+     },
+     {
+      "title": "Republicans are losing faith in the economy under Trump, surveys show",
+      "url": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html"
+     },
+     {
+      "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+      "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html"
+     }
+    ]
+   },
+   {
+    "outlet": "CNA",
+    "items": [
+     {
+      "title": "Exclusive-Sports streamer DAZN explores sale, other options, sources say",
+      "url": "https://www.channelnewsasia.com/business/exclusive-sports-streamer-dazn-explores-sale-other-options-sources-say-6734756"
+     },
+     {
+      "title": "Tesla delivers first Cybercab to private customer amid US scrutiny",
+      "url": "https://www.channelnewsasia.com/business/tesla-delivers-first-cybercab-private-customer-amid-us-scrutiny-6734741"
+     },
+     {
+      "title": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
+      "url": "https://www.channelnewsasia.com/business/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-6734716"
+     },
+     {
+      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+      "url": "https://www.channelnewsasia.com/business/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use-6734581"
+     },
+     {
+      "title": "Dollar gains as inflation, growth data back Fed hike bets",
+      "url": "https://www.channelnewsasia.com/business/dollar-gains-inflation-growth-data-back-fed-hike-bets-6733936"
+     }
+    ]
+   }
+  ]
+ },
+ "health": {
+  "ok": 77,
+  "failed": {}
+ },
+ "stats": {
+  "candidates": 253,
+  "sources_ok": 77
+ }
+}
