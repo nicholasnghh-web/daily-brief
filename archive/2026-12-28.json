@@ -1,0 +1,483 @@
+{
+ "mode": "gemini",
+ "cover": {
+  "headline": "BYD Deploys 1,500 kW Flash Charging on Cold Highways",
+  "dek": "High-power EV charging infrastructure continues its aggressive rollout in freezing conditions, setting the pace for heavy-duty deployment.",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMmE1UXRFU2NsLXdicDUzTHA4M0JpN3A4TGMtY2tVTTlEYmlJZk9MUDBtQnlBOUpCd3V5SVRTTC1JWUQ5UWxST0FMZExteE1aT3RnOEtUNjMtRG1yc1BicGFkV0JfYWFvdGd6YV8yZDNnZlFZNFNZeDNXUFpuVUYya21zbkNIMVB5ZWV6ZXQtdmZ6QmpZX1RaYkVxRTV6QQ?oc=5",
+  "source": "Electrek",
+  "section": "ev"
+ },
+ "take": "China's manufacturing machine is dominating hardware conversations, from EV flash chargers to lab-grown diamonds flooding the global market. Keep an eye on how aggressively supply chains are moving while macroeconomic data stays choppy. As always, manage the tech debt before the tooling forces your hand.",
+ "telegram": [
+  {
+   "text": "BYD rolls out 1,500 kW flash charging stations to handle extreme cold on highways.",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMmE1UXRFU2NsLXdicDUzTHA4M0JpN3A4TGMtY2tVTTlEYmlJZk9MUDBtQnlBOUpCd3V5SVRTTC1JWUQ5UWxST0FMZExteE1aT3RnOEtUNjMtRG1yc1BicGFkV0JfYWFvdGd6YV8yZDNnZlFZNFNZeDNXUFpuVUYya21zbkNIMVB5ZWV6ZXQtdmZ6QmpZX1RaYkVxRTV6QQ?oc=5"
+  },
+  {
+   "text": "Lab-grown diamond prices plunge up to 95 percent as Chinese production surges.",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95MkxhRTNfTG4wdW01T0ZnREpyX0ZZQXpDX3hRSEgzVTdscWtvSFBlRGxqYjhxQy1OcklpRWJ1aFZOa2d5NFV5WWhJeTFWOWNCNkJjQ0JNNXdtZVdVODAxWThrWU9BQXJQQTc3ZDYwZER2V1lMY2c?oc=5"
+  },
+  {
+   "text": "Cambodia delays real estate capital gains tax until 2029 to spur property recovery.",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSlE4T2Q4ckNwWkNUdy1EU0FDN0NhdnZBY2JoQjdkVEgwRS1QdktTWDRKOGdLamZOWUZjSFg5VjctUUVETU9BMDB0VmJrbDRoNFRNM0I0ME1YS2cxV2ZJVUc1VDVzem16ZGVUamFpN0VrVHR6TGJXZTNHcTBGNmhrSGNyMDdLelY4S3otdlNnenBGUXVPUmtmY21hS3V3UnM?oc=5"
+  },
+  {
+   "text": "Google restricts Gemini cryptographic capabilities to prevent automated codebreaking abuse.",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPV2trd2R0U21IaWQzMUltOHpUSTFKMk9LdXlKaUVwMlpZNThtNzNFWnQ0Q1Q0aGZHWWxaZ0hQYUo2OTd3T1I3UnBLbXJlY0E1Qm9nSUZial83YjZyV093SVNqN1NiWHE3MW8xXzlxS1ZXY242Y1VFU3dDTEMtTkx3S241WjJpZEI3OV9xcFJnU0xyczhiWXJGRm1YVnlNZk9hVWh3X2xFM1RsNlJOQU84U2Vyc2Zmb3JZZ2JEaEYwc3Y0UF9UQ2UyMDNNWVcwQk5nNnczbDhWTjBDWVNtMDBYdGVmTW9LU0R3V01KMTIwWlJxR0UxY1ZScXFR?oc=5"
+  },
+  {
+   "text": "Maybank Singapore hits a cyber breach with S$227,000 in unauthorised fund transfers.",
+   "url": "https://www.channelnewsasia.com/singapore/maybank-cyber-breach-227000-unauthorised-fund-transfers-6738401"
+  },
+  {
+   "text": "Elias Pettersson lands on the injured reserve list for the Canucks.",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3Uktqc0tDc0V4QXVnN1hzU2xxdGRXNXBCbUIyUmg4aE9peWlaUVBTbFFDVmhxTlpudXgyaXhFUjNqSk41d1RKUjRVUnNydXZ0RzItM0tVWVE2Qjk1QS1JWHJyZ055VUhLczhuMHFrR3pCQklyNkE?oc=5"
+  }
+ ],
+ "singapore": [
+  {
+   "text": "Data breaches involving AI-enabled offensive frameworks hit Singapore, authorities report.",
+   "url": "https://www.channelnewsasia.com/singapore/data-breaches-singapore-involved-ai-enabled-tools-including-aofs-spf-csa-6738081"
+  },
+  {
+   "text": "Maybank Singapore suffered a cyber breach impacting 1,160 customers with S$227,000 in unauthorized transfers.",
+   "url": "https://www.channelnewsasia.com/singapore/maybank-cyber-breach-227000-unauthorised-fund-transfers-6738401"
+  },
+  {
+   "text": "Singaporean woman killed in a multi-motorcycle expressway accident in Johor.",
+   "url": "https://www.channelnewsasia.com/singapore/motorcycle-accident-singaporean-woman-senai-desaru-6738381"
+  },
+  {
+   "text": "Brother-in-law claims the body of the driver killed in the recent CTE-BKE bus accident.",
+   "url": "https://www.channelnewsasia.com/singapore/bus-driver-brother-in-law-body-bke-cte-police-chase-6737561"
+  }
+ ],
+ "canucks": "Even the injuries are stacking up faster than a Canucks third-period collapse.",
+ "markets_line": "S&P 500 7,430.93 (+0.71%), Nasdaq 25,187.15 (+0.63%), Hang Seng 22,697.41 (+0.46%), Brent Crude $87.94 (-2.99%), BTC $49,777, ETH $1,589.71, USD/SGD 1.2993, USD/KHR 4,078.01.",
+ "sections": [
+  {
+   "id": "ev",
+   "title": "Charge+ & EV",
+   "kicker": "Charging",
+   "intro": "EV infrastructure updates and competitor plays across the region.",
+   "stories": [
+    {
+     "id": "e913a32ad6",
+     "headline": "BYD Brings 1,500 kW Flash Charging to China’s Coldest Highways",
+     "summary": "BYD has expanded its charging network footprint with ultra-high-power flash chargers designed to perform reliably in freezing temperatures.",
+     "why": "Direct proof of how fast ultra-fast DC hardware is evolving, impacting grid expectations for networks across markets.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMmE1UXRFU2NsLXdicDUzTHA4M0JpN3A4TGMtY2tVTTlEYmlJZk9MUDBtQnlBOUpCd3V5SVRTTC1JWUQ5UWxST0FMZExteE1aT3RnOEtUNjMtRG1yc1BicGFkV0JfYWFvdGd6YV8yZDNnZlFZNFNZeDNXUFpuVUYya21zbkNIMVB5ZWV6ZXQtdmZ6QmpZX1RaYkVxRTV6QQ?oc=5",
+     "source": "Electrek",
+     "published": "2026-12-27T16:36:00+00:00"
+    },
+    {
+     "id": "123336e0d5",
+     "headline": "MUNNY EV Launches New 240kW Charging Station in Koh Kong",
+     "summary": "Local charging options continue to scale with the launch of a 240kW high-speed cabinet supporting both GB/T and CCS2 standards.",
+     "why": "Shows the steady expansion of high-speed DC architecture in provincial locations outside Phnom Penh.",
+     "deep_dive": "",
+     "url": "https://www.facebook.com/3EEVSolutionsCambodia/posts/pfbid0PGRx9dKdtxnC1q8khw1a6FjiRxu9tArDioPdwDVVpVA2BAj66fbZKuDS1ccM71uPl",
+     "source": "Competitor · 3E EV Solutions Cambodia",
+     "published": "2026-12-27T10:19:00+07:00"
+    },
+    {
+     "id": "2af42291d6",
+     "headline": "Go Green Energy Pushes Wallet Bonus Promotions",
+     "summary": "Local competitor Go Green Energy is running top-up bonus promotions to drive app usage and customer retention across its high-speed stations.",
+     "why": "Good benchmark on local retail acquisition tactics and wallet locking mechanisms in the charging space.",
+     "deep_dive": "",
+     "url": "https://www.facebook.com/gogreenenergyco/posts/pfbid0buELmXbPFsKk4nR8tEiSRoibLgSQaMTssUREzj9JAy4CgZ5h662FGUgUQsJCrd17l",
+     "source": "Competitor · Go Green Energy Co., LTD.",
+     "published": "2026-12-27T18:49:00+07:00"
+    }
+   ]
+  },
+  {
+   "id": "diamonds",
+   "title": "Lab-Grown Diamonds",
+   "kicker": "Diamonds",
+   "intro": "Market data and supply dynamics for lab-grown stones.",
+   "stories": [
+    {
+     "id": "744c2aed81",
+     "headline": "Lab-Grown Diamond Prices Fall Sharply as Chinese Capacity Expands",
+     "summary": "Massive production volume out of China continues to flood global markets, driving down wholesale prices and putting pressure on traditional miners like De Beers.",
+     "why": "Directly impacts wholesale and retail pricing strategy for lab-grown diamond operations.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95MkxhRTNfTG4wdW01T0ZnREpyX0ZZQXpDX3hRSEgzVTdscWtvSFBlRGxqYjhxQy1OcklpRWJ1aFZOa2d5NFV5WWhJeTFWOWNCNkJjQ0JNNXdtZVdVODAxWThrWU9BQXJQQTc3ZDYwZER2V1lMY2c?oc=5",
+     "source": "BigGo Finance",
+     "published": "2026-12-27T15:35:00+00:00"
+    },
+    {
+     "id": "e392dc9899",
+     "headline": "Chinese Lab-Grown Output Reaches 63% of Global Capacity",
+     "summary": "Industry reports highlight that Chinese dominance in production is transforming cultured gems into low-cost commodities.",
+     "why": "Reinforces the supply-side realities governing cost basis and margin management in the lab-grown sector.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBVczVZWTc0cHJPY0p1TE5hYU9hRkFhdllTbVd3c2hXeC1QN2VOSXF4N2N6QlFoNzlSM3dhMTVTMC12VVdwZFY5WjVwTXFPdXJ5cTdyWW5Fa2lJYnpuU0NLMVVrRU0zQjE5MUlfVVpRWFZHU1N1Qmx2ckVxMA?oc=5",
+     "source": "VOCO News",
+     "published": "2026-12-26T21:13:47+00:00"
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "title": "Cambodia & Singapore Business",
+   "kicker": "Markets & Policy",
+   "intro": "Macro moves, regulatory shifts, and regional business updates.",
+   "stories": [
+    {
+     "id": "1794d5bce5",
+     "headline": "Cambodia Delays Capital Gains Tax on Property Sales Until 2029",
+     "summary": "The government has pushed back the implementation of the real estate capital gains tax to support a broader market recovery.",
+     "why": "Removes an immediate tax hurdle for real estate transactions and property investments in Cambodia.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSlE4T2Q4ckNwWkNUdy1EU0FDN0NhdnZBY2JoQjdkVEgwRS1QdktTWDRKOGdLamZOWUZjSFg5VjctUUVETU9BMDB0VmJrbDRoNFRNM0I0ME1YS2cxV2ZJVUc1VDVzem16ZGVUamFpN0VrVHR6TGJXZTNHcTBGNmhrSGNyMDdLelY4S3otdlNnenBGUXVPUmtmY21hS3V3UnM?oc=5",
+     "source": "Khmer Times",
+     "published": "2026-12-27T17:53:04+00:00"
+    },
+    {
+     "id": "58a9defc22",
+     "headline": "Long-Stalled Camko City Investment Project Resolved",
+     "summary": "A landmark agreement has settled the long-disputed Camko City development, clearing the path for future progression.",
+     "why": "A massive legal and structural unblock for a prominent Phnom Penh urban asset.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTlIzWVBDbUVwUF9wZlluTk9hNVBpdGU0SC1pM3lEZUx1NjJ6MG5EY1NDWXV1blEzRGkydFkyMU9IQ1lXcU1XUHB1VHI0cnVfMGdxRFQ2bVdFOEZfZno4M0xUZDlXWkhzc3lMcHYwWlNPOXhHZ3l6Q2hRU0s5QnAxZ3JlSHI0UkNrV2lLVFRfRGxaNFozLUpBUUd3UDlLTkxUSV9VT05NN05tc29jNXAyckIxdw?oc=5",
+     "source": "Construction & Property News",
+     "published": "2026-12-27T00:31:41+00:00"
+    },
+    {
+     "id": "ecc926f38f",
+     "headline": "Cambodia Approves AI Strategy to 2030",
+     "summary": "The government has officially approved a national AI strategy focusing on adapting existing models for local use cases.",
+     "why": "Signals the regulatory direction for AI adoption and tech implementation within the local ecosystem.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBrcEhmUy1IOEQ0alBMUEE5YkE0cHR2WGkxMjVKUTEzbmdRNlBnUTBlb2xrTXF3MW1iNjBXX1NDZk5ydlFlZHo1d18zQW02ZWhRcTJGYlJBU2VOcEFTRF8wWTg3Y1ZQbU42WlctYS1YVXRQQjZNV3kyX3hrdnA?oc=5",
+     "source": "CASRAI",
+     "published": "2026-12-26T12:52:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI",
+   "kicker": "Artificial Intelligence",
+   "intro": "Frontier model updates, cryptographic guardrails, and agentic systems.",
+   "stories": [
+    {
+     "id": "e1a698b117",
+     "headline": "Google Adds Cryptanalysis Safeguards to Gemini Models",
+     "summary": "Google has updated its Gemini models to restrict capabilities that could assist in breaking cryptography, joining Anthropic and OpenAI.",
+     "why": "Shows the hardening line major labs are drawing around dual-use codebreaking and cybersecurity risks.",
+     "deep_dive": "Major frontier models are receiving explicit usage policy updates and fine-tuning guardrails to block offensive cryptanalysis workflows, reflecting mounting state concern over automated vulnerability discovery.",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPV2trd2R0U21IaWQzMUltOHpUSTFKMk9LdXlKaUVwMlpZNThtNzNFWnQ0Q1Q0aGZHWWxaZ0hQYUo2OTd3T1I3UnBLbXJlY0E1Qm9nSUZial83YjZyV093SVNqN1NiWHE3MW8xXzlxS1ZXY242Y1VFU3dDTEMtTkx3S241WjJpZEI3OV9xcFJnU0xyczhiWXJGRm1YVnlNZk9hVWh3X2xFM1RsNlJOQU84U2Vyc2Zmb3JZZ2JEaEYwc3Y0UF9UQ2UyMDNNWVcwQk5nNnczbDhWTjBDWVNtMDBYdGVmTW9LU0R3V01KMTIwWlJxR0UxY1ZScXFR?oc=5",
+     "source": "OfficeChai",
+     "published": "2026-12-27T15:25:44+00:00"
+    },
+    {
+     "id": "4e0bc48047",
+     "headline": "OpenAI Solves Stronger Version of Millennium Prize Problem",
+     "summary": "OpenAI announced that its AI successfully proved a stronger version of the Birch and Swinnerton-Dyer conjecture in just six days.",
+     "why": "A stunning leap in autonomous mathematical reasoning that points toward recursive capability gains.",
+     "deep_dive": "The model generated two novel theoretical frameworks capable of filling extensive texts, leading mathematicians to spot early signs of recursive self-improvement dynamics in agentic research workflows.",
+     "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+     "source": "The Decoder",
+     "published": "2026-12-27T10:45:24+00:00"
+    }
+   ]
+  },
+  {
+   "id": "singapore",
+   "title": "Singapore",
+   "kicker": "🇸🇬 CNA",
+   "intro": "Key developments across Singapore's economy, policy, and security landscape.",
+   "stories": [
+    {
+     "id": "7d3329998d",
+     "headline": "Recent Data Breaches Involve Agentic Offensive Frameworks",
+     "summary": "Singapore police and cybersecurity authorities revealed that recent data breaches utilized advanced AI-enabled offensive tools deployed by overseas threat actors.",
+     "why": "Direct signal on how quickly threat actors are weaponizing agentic frameworks for breaches.",
+     "deep_dive": "",
+     "url": "https://www.channelnewsasia.com/singapore/data-breaches-singapore-involved-ai-enabled-tools-including-aofs-spf-csa-6738081",
+     "source": "CNA Singapore",
+     "published": "2026-12-27T04:48:00+00:00"
+    },
+    {
+     "id": "b0179466ba",
+     "headline": "Maybank Singapore Hit by Cyber Breach Affecting 1,160 Customers",
+     "summary": "A cybersecurity incident resulted in unauthorized fund transfers totaling S$227,000 across a subset of customers.",
+     "why": "Highlights ongoing regional banking cybersecurity vulnerabilities.",
+     "deep_dive": "",
+     "url": "https://www.channelnewsasia.com/singapore/maybank-cyber-breach-227000-unauthorised-fund-transfers-6738401",
+     "source": "CNA Singapore",
+     "published": "2026-12-27T15:17:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "sports",
+   "title": "Sport",
+   "kicker": "Sport",
+   "intro": "Updates from the NHL, European football, and motorsport.",
+   "stories": [
+    {
+     "id": "95bca99877",
+     "headline": "Elias Pettersson Lands on Injured Reserve",
+     "summary": "The Canucks have placed star forward Elias Pettersson on IR, forcing roster adjustments heading into the schedule.",
+     "why": "A painful blow for the Canucks as they try to keep their lineup competitive.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3Uktqc0tDc0V4QXVnN1hzU2xxdGRXNXBCbUIyUmg4aE9peWlaUVBTbFFDVmhxTlpudXgyaXhFUjNqSk41d1RKUjRVUnNydXZ0RzItM0tVWVE2Qjk1QS1JWHJyZ055VUhLczhuMHFrR3pCQklyNkE?oc=5",
+     "source": "Gino Hard",
+     "published": "2026-12-27T21:12:38+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fitness",
+   "title": "Run & Train",
+   "kicker": "Fitness",
+   "intro": "Gear drops, footwear tech, and athletic brand movements.",
+   "stories": [
+    {
+     "id": "e1f8b61f94",
+     "headline": "Nike Ends Kevin Durant Partnership as Jaylen Brown Signs With Anta",
+     "summary": "Major brand shifts continue in basketball footwear as Jaylen Brown deepens his global partnership with Anta.",
+     "why": "Highlights the aggressive global market capture of Chinese athletic brands like Anta against legacy western giants.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB0S3lkcWdYYTE4NjQxdUI2TS05MDdaeU1BQWZ4a2daamNfcUZvX3RaUFpQN2VEYU4xb3ByWTVZSkJvLW5KVC1RdjcxWEd4Mzl5SEN0d3lGYmJDemVwdDVmMmlpelBoWFVKWXpONHM1MzVldHhjYnFjdy13?oc=5",
+     "source": "스타뉴스",
+     "published": "2026-12-26T03:12:20+00:00"
+    }
+   ]
+  },
+  {
+   "id": "offduty",
+   "title": "Off Duty",
+   "kicker": "Films, Games & Travel",
+   "intro": "MCU box office milestones and sci-fi franchise updates.",
+   "stories": [
+    {
+     "id": "6aede6a721",
+     "headline": "Avengers: Doomsday Breaks Into MCU’s Top 5 Box Office",
+     "summary": "The latest Marvel installment has surged into the top tier of franchise box office earnings within its first twelve days despite mixed critic reviews.",
+     "why": "Tracking the ongoing performance of tentpole sci-fi releases.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9vcExLTVJFc2xVZzVDRVlOWmRWX0lfVmpTMTl3bl92WUtHSWZfQ0VvMVk2bDNBVExjajJvUk5uZU5fNlFCV25TYksyTU4zTXRPWVRHeXhhQmpoLUs1SndIOTUxUl90WWNRbF8yaHNuV3JwMGdfUmRkZEcwQmRzdw?oc=5",
+     "source": "ScreenRant",
+     "published": "2026-12-27T18:42:07+00:00"
+    }
+   ]
+  }
+ ],
+ "editor_model": "gemini-2.5-flash",
+ "date": "2026-12-28",
+ "date_label": "Monday 28 December 2026",
+ "edition_name": "The Morning Edition",
+ "tagline": "Nick's daily read: EV, diamonds, business, food, AI, sport",
+ "goatcounter": "",
+ "generated_label": "28 Dec 05:11 +07",
+ "data": {
+  "sports": [],
+  "weather": [
+   {
+    "name": "Phnom Penh",
+    "hi": 28,
+    "lo": 21,
+    "rain": 0,
+    "label": "Cloudy",
+    "icon": "☁️"
+   },
+   {
+    "name": "Singapore",
+    "hi": 27,
+    "lo": 23,
+    "rain": 100,
+    "label": "Showers",
+    "icon": "🌧️"
+   },
+   {
+    "name": "Vancouver",
+    "hi": 8,
+    "lo": 4,
+    "rain": 61,
+    "label": "Drizzle",
+    "icon": "🌦️"
+   }
+  ],
+  "crypto": [
+   {
+    "label": "BTC",
+    "price": 49777,
+    "change": 0.96
+   },
+   {
+    "label": "ETH",
+    "price": 1589.71,
+    "change": 0.83
+   }
+  ],
+  "fx": [
+   {
+    "label": "USD/SGD",
+    "price": 1.299283
+   },
+   {
+    "label": "SGD/USD",
+    "price": 0.7696552637108313
+   },
+   {
+    "label": "USD/KHR",
+    "price": 4078.009693
+   }
+  ],
+  "indices": [
+   {
+    "label": "S&P 500",
+    "price": 7430.93017578125,
+    "change": 0.71
+   },
+   {
+    "label": "Nasdaq",
+    "price": 25187.150390625,
+    "change": 0.63
+   },
+   {
+    "label": "Hang Seng",
+    "price": 22697.41015625,
+    "change": 0.46
+   },
+   {
+    "label": "Brent",
+    "price": 87.94000244140625,
+    "change": -2.99
+   }
+  ],
+  "podcasts": [
+   {
+    "show": "The Journal (WSJ)",
+    "title": "The Year AI Got Out of Control: Part 2, The Defenders",
+    "url": "https://video-api.wsj.com/podcast/rss/wsj/the-journal",
+    "summary": "By the end of 2026, a wave of online outages and cyberattacks made it seem as if the internet itself was coming apart. In the second of two episodes recapping the year of the AI hack, WSJ’s Robert McMillan goes inside the scramble to…",
+    "date": "2026-12-23"
+   },
+   {
+    "show": "Business Daily (BBC)",
+    "title": "2026’s Power Players - Space X lists, Netflix & Paramount and India's Cockroach revolt",
+    "url": "http://www.bbc.co.uk/programmes/w3ct8gmg",
+    "summary": "Anthropic and SpaceX made two of the biggest stock market debuts in history. In India, economic discontent helped turn the Cockroach Party from a social media post into an emerging political movement. The streaming industry also saw major…",
+    "date": "2026-12-23"
+   }
+  ],
+  "headlines": [
+   {
+    "outlet": "Wall Street Journal",
+    "items": [
+     {
+      "title": "Megacap Tech Stocks Are Back on Top. Just Don’t Call Them the Magnificent Seven.",
+      "url": "https://www.wsj.com/articles/megacap-tech-stocks-are-back-on-top-just-dont-call-them-the-magnificent-seven-3b40554e?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "An Affordable Youth Sport Becomes a Gold Rush for Private Equity",
+      "url": "https://www.wsj.com/business/an-affordable-youth-sport-becomes-a-gold-rush-for-private-equity-4637a10b?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "Corporate America Keeps Raising Prices—and Customers Are Paying",
+      "url": "https://www.wsj.com/business/corporate-america-keeps-raising-pricesand-customers-are-paying-e4816587?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "Silicon Valley’s ‘Willy Wonka’ Helps Rescue Tech Founders From AI Despair",
+      "url": "https://www.wsj.com/tech/ai/silicon-valley-burnout-996-mike-wang-559de0af?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "Winds and Rain Throw a Wrench in Holiday Travel",
+      "url": "https://www.wsj.com/business/airlines/holiday-travel-weather-christmas-2026-88fd5adf?mod=pls_whats_news_us_business_f"
+     }
+    ]
+   },
+   {
+    "outlet": "New York Times",
+    "items": [
+     {
+      "title": "Elizabeth Holmes’s Longtime Lawyers Will No Longer Represent Her",
+      "url": "https://www.nytimes.com/2026/12/27/business/elizabeth-holmes-legal-team.html"
+     },
+     {
+      "title": "‘Avengers: Doomsday’ Is Again No. 1 at Box Office Despite Slowing Sales",
+      "url": "https://www.nytimes.com/2026/12/27/business/media/avengers-doomsday-movies-box-office-sales.html"
+     },
+     {
+      "title": "Warm Weather Disrupt Peru’s Potato Harvests, Forcing Restaurants to Ration",
+      "url": "https://www.nytimes.com/2026/12/27/world/americas/el-nino-weather-peru-potatoes.html"
+     },
+     {
+      "title": "Emma Grede Is Not a ‘People Pleaser’",
+      "url": "https://www.nytimes.com/2026/12/27/business/emma-grede-skims-good-american.html"
+     },
+     {
+      "title": "Writers Facing a Shrinking TV Industry Find a New Home: Advertising",
+      "url": "https://www.nytimes.com/2026/12/27/business/media/writers-room-shows-advertising.html"
+     }
+    ]
+   },
+   {
+    "outlet": "CNBC",
+    "items": [
+     {
+      "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
+      "url": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html"
+     },
+     {
+      "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
+      "url": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html"
+     },
+     {
+      "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+      "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html"
+     },
+     {
+      "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+      "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html"
+     },
+     {
+      "title": "Buffett's children remain in control at Berkshire... for now",
+      "url": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html"
+     }
+    ]
+   },
+   {
+    "outlet": "CNA",
+    "items": [
+     {
+      "title": "Google rolls out Gemini safeguards to curb cryptography risks",
+      "url": "https://www.channelnewsasia.com/business/google-rolls-out-gemini-safeguards-curb-cryptography-risks-6738661"
+     },
+     {
+      "title": "Axis Bank says it detected cybersecurity incident but no impact on operations",
+      "url": "https://www.channelnewsasia.com/business/axis-bank-says-it-detected-cybersecurity-incident-no-impact-operations-6738541"
+     },
+     {
+      "title": "Vodafone says it was hit by cyberattack before Christmas",
+      "url": "https://www.channelnewsasia.com/business/vodafone-says-it-was-hit-cyberattack-christmas-6738431"
+     },
+     {
+      "title": "Japan's SMFG plans to buy India's Yes Bank, sources say",
+      "url": "https://www.channelnewsasia.com/business/japans-smfg-plans-buy-indias-yes-bank-sources-say-6738336"
+     },
+     {
+      "title": "AI-powered hack hits over 50 Chinese payment firms: Report",
+      "url": "https://www.channelnewsasia.com/east-asia/ai-hack-50-chinese-payment-firms-6738096"
+     }
+    ]
+   }
+  ]
+ },
+ "health": {
+  "ok": 77,
+  "failed": {}
+ },
+ "stats": {
+  "candidates": 240,
+  "sources_ok": 77
+ }
+}
