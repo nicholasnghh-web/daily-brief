@@ -52,6 +52,45 @@ def test_competitor_posts(now):
     assert "kw: 120" in items[0].summary
 
 
+def test_fix_post_url_puts_the_page_back_on_bare_post_numbers():
+    refs = {"BS EV Charge": "61595546603357", "3E": "3EEVSolutionsCambodia"}
+    pages = {"BS EV Charge": "https://www.facebook.com/profile.php?id=61595546603357",
+             "Gone": "https://www.facebook.com/gonepage"}
+    fix = competitors.fix_post_url
+    assert fix("https://www.facebook.com/122124460815518220", "BS EV Charge", refs, pages) == \
+        "https://www.facebook.com/permalink.php?story_fbid=122124460815518220&id=61595546603357"
+    assert fix("https://www.facebook.com/122139684537427403/", "3E", refs, pages) == \
+        "https://www.facebook.com/3EEVSolutionsCambodia/posts/122139684537427403"
+    # no page known for it: the page itself, else no link
+    assert fix("https://www.facebook.com/1221", "Gone", {}, pages) == "https://www.facebook.com/gonepage/posts/1221"
+    assert fix("https://www.facebook.com/1221", "Nobody", {}, pages) == ""
+    # a person's profile is not the post: link the page
+    assert fix("https://www.facebook.com/people/Jia-Zhang/pfbid0wf4/", "Gone", refs, pages) == \
+        "https://www.facebook.com/gonepage"
+    # full post links stay as they are
+    full = "https://www.facebook.com/3EEVSolutionsCambodia/posts/pfbid02T7sfLJ"
+    assert fix(full, "3E", refs, pages) == full
+
+
+def test_page_refs_prefer_the_page_list(tmp_path, now):
+    rows = [{"page": "CG", "post_url": "https://www.facebook.com/PhnomPenhPost/posts/1"},
+            {"page": "BS", "post_url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0a&id=615"}]
+    refs = competitors.learn_page_refs(rows, {"CG": "https://www.facebook.com/p/CG-EV-Energy-61563854758558/"})
+    assert refs == {"CG": "61563854758558", "BS": "615"}
+
+
+def test_competitor_posts_fix_links_using_pages_json(now, tmp_path):
+    (tmp_path / "competitor_posts.csv").write_text(
+        "logged_at,post_time,page,tags,kw,guns,price,lat,lng,place,maps_link,post_url,text_en,text_original\n"
+        "2026-12-06 10:40,2026-12-06 09:42,BS EV Charge,,,,,,,,,https://www.facebook.com/122124460815518220,"
+        "Big hub for trucks,\n", encoding="utf-8")
+    (tmp_path / "pages.json").write_text(
+        '[{"name": "BS EV Charge", "url": "https://www.facebook.com/profile.php?id=61595546603357"}]')
+    items = competitors.load_competitor_posts(tmp_path / "competitor_posts.csv", now)
+    assert [i.url for i in items] == [
+        "https://www.facebook.com/permalink.php?story_fbid=122124460815518220&id=61595546603357"]
+
+
 def test_competitor_missing_file(now, tmp_path):
     with pytest.raises(FileNotFoundError):
         competitors.load_competitor_posts(tmp_path / "nope.csv", now)

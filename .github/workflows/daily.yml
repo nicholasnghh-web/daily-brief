@@ -89,7 +89,9 @@ jobs:
           repository: nicholasnghh-web/ev-competitor-watch
           token: ${{ secrets.COMPETITOR_REPO_TOKEN }}
           path: competitor
-          sparse-checkout: data/competitor_posts.csv
+          sparse-checkout: |
+            data/competitor_posts.csv
+            data/pages.json
           sparse-checkout-cone-mode: false
 
       # Builds the site but holds the digest back: it goes out from the notify job once the page is live.

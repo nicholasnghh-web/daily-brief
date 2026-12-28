@@ -127,3 +127,13 @@ def test_telegram_singapore_block_sits_between_bullets_and_markets():
     assert block in msg and "no link" not in msg
     assert msg.index("BTC &lt;100k&gt;") < msg.index("Singapore (CNA)") < msg.index("Markets")
     assert "Singapore (CNA)" not in telegram.build_message(edition(), "https://u")  # no section when feed is down
+
+
+def test_story_without_a_link_renders_plain_headline(tmp_path):
+    ed = edition()
+    ed["sections"][0]["stories"][0]["url"] = ""
+    arch = tmp_path / "archive"
+    arch.mkdir()
+    (arch / "2026-12-07.json").write_text(json.dumps(ed))
+    html = render.build_site(arch, tmp_path / "site").read_text()
+    assert "<h3>Stocks rally</h3>" in html and 'href=""' not in html

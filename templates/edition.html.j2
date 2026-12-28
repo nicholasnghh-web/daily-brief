@@ -61,7 +61,7 @@
   <div class="grid">
     {% for st in s.stories %}
     <article class="story{% if loop.first and s.stories|length > 2 %} lead{% endif %}">
-      <h3><a href="{{ st.url }}" target="_blank" rel="noopener">{{ st.headline }}</a></h3>
+      <h3>{% if st.url %}<a href="{{ st.url }}" target="_blank" rel="noopener">{{ st.headline }}</a>{% else %}{{ st.headline }}{% endif %}</h3>
       {% if st.summary %}<p>{{ st.summary }}</p>{% endif %}
       {% if st.why %}<p class="why"><b>Why it matters:</b> {{ st.why }}</p>{% endif %}
       {% if st.deep_dive %}<details><summary>Go deeper</summary><p>{{ st.deep_dive }}</p></details>{% endif %}
