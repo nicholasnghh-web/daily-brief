@@ -64,6 +64,8 @@ def test_fix_post_url_puts_the_page_back_on_bare_post_numbers():
     # no page known for it: the page itself, else no link
     assert fix("https://www.facebook.com/1221", "Gone", {}, pages) == "https://www.facebook.com/gonepage/posts/1221"
     assert fix("https://www.facebook.com/1221", "Nobody", {}, pages) == ""
+    assert fix("Gone|1735000000", "Gone", {}, pages) == "https://www.facebook.com/gonepage"
+    assert fix("", "Nobody", {}, pages) == ""
     # a person's profile is not the post: link the page
     assert fix("https://www.facebook.com/people/Jia-Zhang/pfbid0wf4/", "Gone", refs, pages) == \
         "https://www.facebook.com/gonepage"

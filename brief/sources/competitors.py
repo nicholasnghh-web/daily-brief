@@ -67,6 +67,8 @@ def fix_post_url(url: str, page: str, page_refs: dict[str, str], page_urls: dict
     rather than a post falls back to the page; anything else is kept as it is.
     """
     url = (url or "").strip()
+    if not url.startswith(("http://", "https://")):
+        return page_urls.get(page, "")  # the watch keys link-less posts as "Page|time": link the page
     bare = _BARE_ID.match(url)
     if bare:
         ref = page_refs.get(page) or page_ref_from_url(page_urls.get(page, ""))
