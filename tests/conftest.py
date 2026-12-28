@@ -78,6 +78,8 @@ def fake_http(monkeypatch):
     fake = FakeHTTP()
     monkeypatch.setattr(http, "fetch", fake.fetch)
     monkeypatch.setattr(http, "fetch_json", fake.fetch_json)
+    from brief.sources import world
+    monkeypatch.setattr(world, "link_alive", lambda url: True)   # no real network in tests
     return fake
 
 

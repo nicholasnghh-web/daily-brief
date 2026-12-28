@@ -11,6 +11,7 @@ from __future__ import annotations
 import json
 import logging
 import os
+import re
 
 from brief.models import Item
 
@@ -66,13 +67,17 @@ government moves, economy and business, major incidents, data breaches, housing,
 relations. Skip commentary, CNA Insider features, lifestyle, sport, human-interest profiles and minor court cases.
 - singapore: the same 4 or 5 Singapore stories, each {{text, id}}: text is a one-line summary of at most 20 words \
 that includes the key number if there is one; id = the candidate id from section singapore. Empty if none.
+- world: one entry for every WORLD story given, same ids, none added or dropped: {{id, headline, summary}}. \
+headline: a plain, neutral headline of at most 12 words. summary: exactly two short plain sentences on what \
+happened, using only what the outlets' headlines and blurbs say. No opinion, no "why it matters". Empty list if \
+no WORLD stories were given.
 - canucks: one wry line about the Canucks from the Canucks stories in the candidates (empty if none).
 - markets_line: one line reading the market numbers (empty if no data)."""
 
 SCHEMA = {
     "type": "object",
     "additionalProperties": False,
-    "required": ["cover", "take", "telegram", "singapore", "canucks", "markets_line", "sections"],
+    "required": ["cover", "take", "telegram", "singapore", "world", "canucks", "markets_line", "sections"],
     "properties": {
         "cover": {
             "type": "object", "additionalProperties": False, "required": ["id", "headline", "dek"],
@@ -85,6 +90,10 @@ SCHEMA = {
         "singapore": {"type": "array", "items": {
             "type": "object", "additionalProperties": False, "required": ["text", "id"],
             "properties": {"text": {"type": "string"}, "id": {"type": "string"}}}},
+        "world": {"type": "array", "items": {
+            "type": "object", "additionalProperties": False, "required": ["id", "headline", "summary"],
+            "properties": {"id": {"type": "string"}, "headline": {"type": "string"},
+                           "summary": {"type": "string"}}}},
         "canucks": {"type": "string"},
         "markets_line": {"type": "string"},
         "sections": {
@@ -113,8 +122,17 @@ SCHEMA = {
 }
 
 
-def build_prompt(candidates: dict[str, list[Item]], sections: list[dict], data: dict, date_label: str) -> str:
-    lines = [f"Edition date: {date_label}.", "", "CANDIDATES (id | source | published | headline | blurb):"]
+def build_prompt(candidates: dict[str, list[Item]], sections: list[dict], data: dict, date_label: str,
+                 world: list[dict] | None = None) -> str:
+    lines = [f"Edition date: {date_label}.", ""]
+    if world:
+        lines.append("WORLD STORIES (picked in code: each led by at least 3 major outlets; write the two lines):")
+        for w in world:
+            lines.append(f"\n### {w['id']} ({len(w['outlets'])} outlets)")
+            for it in w["items"][:6]:
+                lines.append(f"- {it['outlet']}: {it['title']}" + (f" | {it['summary'][:200]}" if it.get("summary") else ""))
+        lines.append("")
+    lines.append("CANDIDATES (id | source | published | headline | blurb):")
     for s in sections:
         items = candidates.get(s["id"], [])
         lines.append(f"\n## section id={s['id']} — {s['title']} ({len(items)} candidates)")
@@ -233,7 +251,29 @@ def _gemini_post(post, model: str, prompt: str, api_key: str):
              })
 
 
-def assemble(raw: dict, candidates: dict[str, list[Item]], sections: list[dict]) -> dict:
+def two_sentences(text: str, limit: int = 280) -> str:
+    parts = re.split(r"(?<=[.!?])\s+", (text or "").strip())
+    out = " ".join(parts[:2]).strip()
+    return out if len(out) <= limit else out[:limit].rsplit(" ", 1)[0] + "…"
+
+
+def world_lines(raw: dict | None, world: list[dict] | None) -> list[dict]:
+    """World headlines in the order code ranked them. Links and outlets always come from code; the editor
+    only supplies wording, and a story it skipped keeps the outlet's own headline and blurb."""
+    written = {w.get("id"): w for w in (raw or {}).get("world") or [] if isinstance(w, dict)}
+    out = []
+    for w in world or []:
+        e = written.get(w["id"]) or {}
+        out.append({
+            "headline": (e.get("headline") or "").strip() or w["headline"],
+            "summary": (e.get("summary") or "").strip() or two_sentences(w.get("summary", "")),
+            "url": w["url"], "source": w["source"], "outlets": w["outlets"],
+        })
+    return out
+
+
+def assemble(raw: dict, candidates: dict[str, list[Item]], sections: list[dict],
+             world: list[dict] | None = None) -> dict:
     """Attach URLs/sources to Claude's picks by id, dropping any id that isn't a real candidate."""
     by_id = {it.id: it for items in candidates.values() for it in items}
     out_sections = []
@@ -267,6 +307,7 @@ def assemble(raw: dict, candidates: dict[str, list[Item]], sections: list[dict])
                       "url": by_id[b["id"]].url if b.get("id") in by_id else ""}
                      for b in raw.get("telegram", []) if isinstance(b, dict) and b.get("text", "").strip()][:8],
         "singapore": singapore_lines(raw, candidates),
+        "world": world_lines(raw, world),
         "canucks": raw.get("canucks", ""), "markets_line": raw.get("markets_line", ""),
         "sections": out_sections,
     }
@@ -282,7 +323,8 @@ def singapore_lines(raw: dict, candidates: dict[str, list[Item]]) -> list[dict]:
     return out[:5]
 
 
-def fallback(candidates: dict[str, list[Item]], sections: list[dict], per_section: int = 5) -> dict:
+def fallback(candidates: dict[str, list[Item]], sections: list[dict], per_section: int = 5,
+             world: list[dict] | None = None) -> dict:
     out_sections, bullets = [], []
     for s in sections:
         items = candidates.get(s["id"], [])[:per_section]
@@ -299,25 +341,26 @@ def fallback(candidates: dict[str, list[Item]], sections: list[dict], per_sectio
     cover = {"headline": top.title, "dek": top.summary[:200], "url": top.url, "source": top.source,
              "section": top.section} if top else None
     sg = [{"text": it.title, "url": it.url} for it in candidates.get("singapore", [])[:5]]
-    return {"mode": "fallback", "cover": cover, "take": "", "telegram": bullets[:8], "singapore": sg, "canucks": "",
+    return {"mode": "fallback", "cover": cover, "take": "", "telegram": bullets[:8], "singapore": sg,
+            "world": world_lines(None, world), "canucks": "",
             "markets_line": "", "sections": out_sections}
 
 
 def edit(candidates: dict[str, list[Item]], sections: list[dict], data: dict, date_label: str,
-         health, client=None, gemini_post=None, sleep=None) -> dict:
+         health, client=None, gemini_post=None, sleep=None, world: list[dict] | None = None) -> dict:
     gemini_key = os.environ.get("GEMINI_API_KEY")
     use_claude = client is not None or (not gemini_key and os.environ.get("ANTHROPIC_API_KEY"))
     if not gemini_key and not use_claude:
         health.fail("editor", "no GEMINI_API_KEY set: headline-only edition")
-        return fallback(candidates, sections)
+        return fallback(candidates, sections, world=world)
     try:
-        prompt = build_prompt(candidates, sections, data, date_label)
+        prompt = build_prompt(candidates, sections, data, date_label, world)
         if use_claude:
             raw, provider = call_claude(prompt, client=client), "claude"
         else:
             raw, used = call_gemini_resilient(prompt, gemini_key, post=gemini_post, sleep=sleep)
             provider = "gemini"
-        edition = assemble(raw, candidates, sections)
+        edition = assemble(raw, candidates, sections, world)
         edition["mode"] = provider
         if provider == "gemini":
             edition["editor_model"] = used
@@ -328,4 +371,4 @@ def edit(candidates: dict[str, list[Item]], sections: list[dict], data: dict, da
     except Exception as e:  # noqa: BLE001 - fall back rather than lose the morning
         log.exception("editor failed")
         health.fail("editor", e)
-        return fallback(candidates, sections)
+        return fallback(candidates, sections, world=world)

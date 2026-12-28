@@ -28,6 +28,8 @@ def test_end_to_end_with_editor_and_telegram(fake_http, cfg, now, tmp_path, monk
     monkeypatch.setattr(telegram, "send", lambda text, **k: sent.append(text))
     monkeypatch.setenv("SITE_URL", "https://example.github.io/daily-brief/")
 
+    prompt_seen = []
+
     class Capture(FakeClient):
         """Answers with a valid edition built from whatever candidates the prompt lists."""
         def __init__(self):
@@ -36,7 +38,9 @@ def test_end_to_end_with_editor_and_telegram(fake_http, cfg, now, tmp_path, monk
 
             def stream(**kw):
                 prompt = kw["messages"][0]["content"]
-                first_id = next(l.split(" | ")[0][2:] for l in prompt.splitlines() if l.startswith("- "))
+                prompt_seen.append(prompt)
+                cands = prompt.split("CANDIDATES", 1)[1]
+                first_id = next(l.split(" | ")[0][2:] for l in cands.splitlines() if l.startswith("- "))
                 outer.payload = {"cover": {"id": first_id, "headline": "Cover", "dek": "d"}, "take": "Do X.",
                                  "telegram": ["one", "two"], "canucks": "", "markets_line": "",
                                  "sections": [{"id": "ev", "intro": "", "stories": [
@@ -50,6 +54,10 @@ def test_end_to_end_with_editor_and_telegram(fake_http, cfg, now, tmp_path, monk
     ed = run(cfg, tmp_path, now, send_telegram=True, client=Capture())
     assert ed["mode"] == "claude" and ed["take"] == "Do X."
     assert sent and 'href="https://example.github.io/daily-brief/d/2026-12-07.html"' in sent[0]
+    # every outlet in the test returns the same feed, so its stories count as world headlines
+    assert ed["world"] and all(w["url"] and len(w["outlets"]) >= 3 for w in ed["world"])
+    assert "🌍 <b>World headlines</b>" in sent[0]
+    assert "WORLD STORIES" in prompt_seen[0]
 
 
 def test_dead_sources_dont_stop_the_edition(fake_http, cfg, now, tmp_path):
@@ -177,3 +185,17 @@ def test_warn_sends_short_warning(cfg, monkeypatch):
     monkeypatch.setattr(telegram, "send", lambda text, **k: sent.append(text))
     assert main.main(["--warn", "site <down>"]) == 0
     assert sent == ["⚠️ site &lt;down&gt;"]
+
+
+def test_world_failure_doesnt_stop_the_edition(fake_http, cfg, now, tmp_path, monkeypatch):
+    from brief.sources import world
+    monkeypatch.setattr(world, "collect", lambda *a, **k: (_ for _ in ()).throw(RuntimeError("feeds down")))
+    ed = run(cfg, tmp_path, now, send_telegram=False)
+    assert ed["world"] == [] and ed["sections"] and "world" in ed["health"]["failed"]
+
+
+def test_fallback_edition_still_has_world_lines(fake_http, cfg, now, tmp_path):
+    ed = run(cfg, tmp_path, now, send_telegram=False)          # no editor key: headline-only mode
+    assert ed["mode"] == "fallback" and ed["world"]
+    html = (tmp_path / "site" / "index.html").read_text()
+    assert "World headlines" in html and 'href="#world"' in html

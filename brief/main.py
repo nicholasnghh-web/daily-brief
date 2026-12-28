@@ -24,7 +24,7 @@ from brief import config as config_mod
 from brief import editor, render, score, telegram
 from brief.config import ROOT
 from brief.models import Health, Item
-from brief.sources import competitors, data as data_mod, news
+from brief.sources import competitors, data as data_mod, news, world as world_mod
 
 log = logging.getLogger("brief")
 
@@ -67,6 +67,19 @@ def recent_urls(archive_dir: Path, today: str, days: int = 3) -> set[str]:
     return urls
 
 
+def yesterday_world(archive_dir: Path, today: str) -> list[str]:
+    """Headlines of the last edition's world stories, so they aren't repeated without a new turn."""
+    for p in sorted(archive_dir.glob("*.json"), reverse=True):
+        if p.stem >= today:
+            continue
+        try:
+            ed = json.loads(p.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        return [w.get("headline", "") for w in ed.get("world") or []]
+    return []
+
+
 def run(cfg: dict, *, archive_dir: Path, site_dir: Path, now: datetime | None = None,
         send_telegram: bool = True, competitor_csv: str | None = None, client=None) -> dict:
     now = now or datetime.now(timezone.utc)
@@ -97,7 +110,13 @@ def run(cfg: dict, *, archive_dir: Path, site_dir: Path, now: datetime | None = 
     for k in ("weather", "crypto", "fx", "indices", "podcasts", "headlines"):
         data.setdefault(k, [])
 
-    edition = editor.edit(candidates, cfg["sections"], data, date_label, health, client=client)
+    try:
+        world = world_mod.collect(cfg, health, yesterday=yesterday_world(archive_dir, today))
+    except Exception as e:  # noqa: BLE001 - the rest of the edition still goes out
+        world = []
+        health.fail("world", e)
+    log.info("world headlines: %d stories", len(world))
+    edition = editor.edit(candidates, cfg["sections"], data, date_label, health, client=client, world=world)
     edition.update({
         "date": today, "date_label": date_label,
         "edition_name": ed_cfg.get("name", "The Morning Edition"), "tagline": ed_cfg.get("tagline", ""),

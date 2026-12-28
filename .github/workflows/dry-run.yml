@@ -1,0 +1,46 @@
+name: Dry run
+
+# Builds a full edition into a throwaway folder and keeps the page as a download.
+# Nothing is published, archived or sent to Telegram.
+on:
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  dry:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Build without publishing
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+        run: |
+          mkdir -p "$RUNNER_TEMP/archive"
+          cp archive/*.json "$RUNNER_TEMP/archive/"
+          # the dry edition is dated today; drop today's real one so it builds fresh
+          rm -f "$RUNNER_TEMP/archive/$(TZ=Asia/Phnom_Penh date +%F).json"
+          python -m brief.main --no-telegram --archive "$RUNNER_TEMP/archive" --site "$RUNNER_TEMP/site"
+          d=$(TZ=Asia/Phnom_Penh date +%F)
+          python - "$RUNNER_TEMP/archive/$d.json" <<'PY'
+          import json, sys
+          from brief import telegram
+          ed = json.load(open(sys.argv[1], encoding="utf-8"))
+          print("WORLD", json.dumps(ed.get("world"), ensure_ascii=False, indent=1))
+          print("MODE", ed.get("mode"), ed.get("editor_model"))
+          print("TELEGRAM-PREVIEW\n" + telegram.build_message(ed, "https://example/d/x.html")[:1500])
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dry-run-site
+          path: ${{ runner.temp }}/site
+          retention-days: 3

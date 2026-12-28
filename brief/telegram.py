@@ -27,6 +27,12 @@ def build_message(edition: dict, url: str = "") -> str:
     lines = [f"☀️ <b>{esc(edition['edition_name'])}</b> · {esc(edition['date_label'])}", ""]
     if edition.get("take"):
         lines += [f"🧠 <i>{esc(edition['take'])}</i>", ""]
+    world = [w for w in edition.get("world") or [] if w.get("headline")]
+    if world:
+        lines += ["🌍 <b>World headlines</b>"]
+        lines += [f'• <a href="{html.escape(w["url"])}">{esc(w["headline"])}</a>' if w.get("url")
+                  else f"• {esc(w['headline'])}" for w in world]
+        lines.append("")
     for b in edition.get("telegram", []):
         if isinstance(b, dict):
             text, link = b.get("text", ""), b.get("url", "")

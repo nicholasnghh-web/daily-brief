@@ -43,7 +43,7 @@ ALIASES = {
     "korean": "korea", "seoul": "korea", "pyongyang": "korea", "french": "france", "paris": "france",
     "german": "germany", "berlin": "germany", "syrian": "syria", "lebanese": "lebanon",
     "taiwanese": "taiwan", "taipei": "taiwan", "european": "eu", "europe": "eu", "brussels": "eu",
-    "venezuelan": "venezuela", "mexican": "mexico", "canadian": "canada", "thai": "thailand",
+    "cuban": "cuba", "cubans": "cuba", "havana": "cuba", "venezuelan": "venezuela", "mexican": "mexico", "canadian": "canada", "thai": "thailand",
     "cambodian": "cambodia", "vietnamese": "vietnam", "indonesian": "indonesia", "philippine": "philippines",
     "filipino": "philippines", "pakistani": "pakistan", "afghan": "afghanistan", "turkish": "turkey",
     "saudi": "saudi", "emirati": "uae", "sudanese": "sudan", "nigerian": "nigeria", "egyptian": "egypt",
@@ -156,21 +156,33 @@ def cluster(entries: list[Entry], threshold: float = 0.3) -> list[list[Entry]]:
     return merge(stories, idf)
 
 
-def merge(stories: list[list[Entry]], idf: dict[str, float], threshold: float = 0.28) -> list[list[Entry]]:
+def core(story: list[Entry]) -> set[str]:
+    """Words most of a group's headlines share: what the story is about."""
+    if len(story) == 1:
+        return set(story[0].title_tokens)
+    counts: dict[str, int] = {}
+    for e in story:
+        for t in e.title_tokens:
+            counts[t] = counts.get(t, 0) + 1
+    need = max(2, (len(story) + 1) // 2)
+    return {t for t, c in counts.items() if c >= need}
+
+
+def merge(stories: list[list[Entry]], idf: dict[str, float], threshold: float = 0.5) -> list[list[Entry]]:
     """Join groups that are the same story told from two angles (an outlet can carry it twice,
-    e.g. a main report and an explainer, which first pass keeps apart)."""
+    e.g. a main report and an explainer, which the first pass keeps apart). Groups are compared by
+    their core words, not every word, so one busy name (say, Trump) can't chain separate stories."""
     w = lambda s: sum(idf.get(t, 1.0) for t in s)   # noqa: E731
     stories = [list(s) for s in stories]
     changed = True
     while changed:
         changed = False
+        cores = [core(s) for s in stories]
         for i in range(len(stories)):
             for j in range(i + 1, len(stories)):
-                a = set().union(*(e.title_tokens for e in stories[i]))
-                b = set().union(*(e.title_tokens for e in stories[j]))
-                shared = a & b
-                denom = min(w(a), w(b))
-                if len(shared) >= 3 and denom and w(shared) / denom >= threshold:
+                shared = cores[i] & cores[j]
+                denom = min(w(cores[i]), w(cores[j]))
+                if len(shared) >= 2 and denom and w(shared) / denom >= threshold:
                     stories[i] += stories.pop(j)
                     changed = True
                     break
@@ -203,7 +215,12 @@ def pick_link(story: list[Entry], prefer: list[str], check=None) -> Entry | None
     """The article to link: a real article from the preferred outlet order, never a redirect link,
     and (when a checker is given) one that actually opens."""
     order = {name: i for i, name in enumerate(prefer)}
-    for e in sorted((e for e in story if e.link_ok), key=lambda e: (order.get(e.outlet, len(order)), e.rank)):
+    # A straight news report beats an explainer, a photo gallery or a live page.
+    soft = lambda t: bool(re.match(r"(why|how|what|who|photos?|watch|live|replay|analysis|opinion)\b", t, re.I)  # noqa: E731
+                          or t.rstrip().endswith("?")
+                          or re.search(r"\b(what (we|to) know|takeaways?|explained|in pictures|reacts?)\b", t, re.I))
+    for e in sorted((e for e in story if e.link_ok),
+                    key=lambda e: (soft(e.title), e.rank > 3, order.get(e.outlet, len(order)), e.rank)):
         if check is None or check(e.url):
             return e
         log.warning("world: %s link didn't open, trying the next outlet: %s", e.outlet, e.url)

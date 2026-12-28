@@ -256,3 +256,20 @@ def test_singapore_fallback_and_missing_feed(candidates, now):
                                     source="CNA Singapore", published=now, score=3)]
     ed = editor.edit(candidates, SG_SECTIONS, {}, "Mon", Health())
     assert ed["singapore"] == [{"text": "MRT disruption", "url": "https://cna/sg/mrt"}]
+
+
+def test_world_lines_take_wording_from_editor_and_links_from_code():
+    from brief import editor
+    world = [{"id": "w1", "headline": "Cuba calls UN meeting", "summary": "One. Two. Three.", "url": "https://cna/1",
+              "source": "CNA", "outlets": ["CNA", "BBC", "AP"]},
+             {"id": "w2", "headline": "Putin admits missile", "summary": "S.", "url": "https://bbc/2",
+              "source": "BBC", "outlets": ["BBC", "DW", "Sky News"]}]
+    raw = {"world": [{"id": "w1", "headline": "US strikes on Cuba draw UN emergency meeting",
+                      "summary": "The US hit targets in Cuba. The UN will meet.", "url": "https://evil"},
+                     {"id": "w9", "headline": "Made up", "summary": "Nope."}]}
+    out = editor.world_lines(raw, world)
+    assert [w["headline"] for w in out] == ["US strikes on Cuba draw UN emergency meeting", "Putin admits missile"]
+    assert [w["url"] for w in out] == ["https://cna/1", "https://bbc/2"]       # never the editor's
+    assert out[1]["summary"] == "S."
+    assert editor.world_lines(None, world)[0]["summary"] == "One. Two."         # fallback: two sentences
+    assert editor.world_lines(raw, []) == []

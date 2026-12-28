@@ -137,3 +137,11 @@ def test_story_without_a_link_renders_plain_headline(tmp_path):
     (arch / "2026-12-07.json").write_text(json.dumps(ed))
     html = render.build_site(arch, tmp_path / "site").read_text()
     assert "<h3>Stocks rally</h3>" in html and 'href=""' not in html
+
+
+def test_telegram_world_block_comes_first():
+    ed = edition(world=[{"headline": "US strikes on Cuba <UN>", "summary": "x", "url": "https://cna/1?a=1&b=2",
+                         "source": "CNA", "outlets": ["CNA", "BBC", "AP"]}])
+    msg = telegram.build_message(ed, "https://u")
+    assert '🌍 <b>World headlines</b>\n• <a href="https://cna/1?a=1&amp;b=2">US strikes on Cuba &lt;UN&gt;</a>' in msg
+    assert msg.index("World headlines") < msg.index("EV imports up 40%")

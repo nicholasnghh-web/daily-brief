@@ -12,8 +12,25 @@
 </header>
 
 <nav class="sections">
+  {% if ed.world %}<a href="#world">World</a>{% endif %}
   {% for s in ed.sections %}<a href="#{{ s.id }}">{{ s.title }}</a>{% endfor %}
 </nav>
+
+{% if ed.world %}
+<section class="world" id="world">
+  <div class="sec-head"><span class="kicker">World</span><h2>World headlines</h2></div>
+  <p class="intro">What the big outlets all lead with this morning.</p>
+  <ol class="world-list">
+    {% for w in ed.world %}
+    <li>
+      <h3><a href="{{ w.url }}" target="_blank" rel="noopener">{{ w.headline }}</a></h3>
+      {% if w.summary %}<p>{{ w.summary }}</p>{% endif %}
+      <div class="src">{{ w.source }} · leading at {{ w.outlets|length }} outlets</div>
+    </li>
+    {% endfor %}
+  </ol>
+</section>
+{% endif %}
 
 {% if ed.data.weather %}
 <div class="weather">
