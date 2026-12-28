@@ -74,6 +74,8 @@ class Entry:
 
 def _norm(word: str) -> str:
     w = word.lower().strip(".'’\"-")
+    if re.fullmatch(r"(?:[a-z]\.){2,}[a-z]?", w + "."):
+        w = w.replace(".", "")          # U.S. -> us, U.K. -> uk
     w = re.sub(r"['’]s$", "", w)
     w = ALIASES.get(w, w)
     if len(w) > 4 and w.endswith("s") and not w.endswith("ss"):
@@ -137,7 +139,7 @@ def cluster(entries: list[Entry], threshold: float = 0.3) -> list[list[Entry]]:
             df[t] = df.get(t, 0) + 1
     idf = {t: math.log(1 + n / c) for t, c in df.items()}
     stories: list[list[Entry]] = []
-    for e in sorted(entries, key=lambda x: x.rank):
+    for e in sorted(entries, key=lambda x: x.rank):  # top stories seed the groups
         best, best_sim = None, 0.0
         for s in stories:
             if any(m.outlet == e.outlet for m in s):
@@ -151,21 +153,70 @@ def cluster(entries: list[Entry], threshold: float = 0.3) -> list[list[Entry]]:
             best.append(e)
         else:
             stories.append([e])
+    return merge(stories, idf)
+
+
+def merge(stories: list[list[Entry]], idf: dict[str, float], threshold: float = 0.28) -> list[list[Entry]]:
+    """Join groups that are the same story told from two angles (an outlet can carry it twice,
+    e.g. a main report and an explainer, which first pass keeps apart)."""
+    w = lambda s: sum(idf.get(t, 1.0) for t in s)   # noqa: E731
+    stories = [list(s) for s in stories]
+    changed = True
+    while changed:
+        changed = False
+        for i in range(len(stories)):
+            for j in range(i + 1, len(stories)):
+                a = set().union(*(e.title_tokens for e in stories[i]))
+                b = set().union(*(e.title_tokens for e in stories[j]))
+                shared = a & b
+                denom = min(w(a), w(b))
+                if len(shared) >= 3 and denom and w(shared) / denom >= threshold:
+                    stories[i] += stories.pop(j)
+                    changed = True
+                    break
+            if changed:
+                break
     return stories
 
 
-def pick_link(story: list[Entry], prefer: list[str]) -> Entry | None:
-    """The article to link: a real article from the preferred outlet order, never a redirect link."""
-    linkable = [e for e in story if e.link_ok]
-    if not linkable:
-        return None
+def clean_url(url: str) -> str:
+    """Drop tracking bits (utm_*, at_*) so the link is the plain article address."""
+    base, _, query = url.partition("?")
+    keep = [kv for kv in query.split("&") if kv and not re.match(r"(utm_|at_|cmpid|ftag|smid)", kv)]
+    return base + ("?" + "&".join(keep) if keep else "")
+
+
+def link_alive(url: str) -> bool:
+    """True if the article answers (any status below 400). Paywalls still answer, which is fine."""
+    import requests
+
+    try:
+        r = requests.get(url, timeout=15, allow_redirects=True, stream=True,
+                         headers={"User-Agent": "Mozilla/5.0 (MorningEdition link check)"})
+        r.close()
+        return r.status_code < 400
+    except requests.RequestException:
+        return False
+
+
+def pick_link(story: list[Entry], prefer: list[str], check=None) -> Entry | None:
+    """The article to link: a real article from the preferred outlet order, never a redirect link,
+    and (when a checker is given) one that actually opens."""
     order = {name: i for i, name in enumerate(prefer)}
-    return min(linkable, key=lambda e: (order.get(e.outlet, len(order)), e.rank))
+    for e in sorted((e for e in story if e.link_ok), key=lambda e: (order.get(e.outlet, len(order)), e.rank)):
+        if check is None or check(e.url):
+            return e
+        log.warning("world: %s link didn't open, trying the next outlet: %s", e.outlet, e.url)
+    return None
+
+
+def tidy_headline(title: str) -> str:
+    return re.sub(r"^(live( updates)?|watch|breaking)\s*[:|-]\s*", "", title, flags=re.I).strip()
 
 
 def find_stories(by_outlet: dict[str, list[Entry]], *, min_outlets: int = 3, max_stories: int = 5,
                  prefer: list[str] | None = None, yesterday: list[str] | None = None,
-                 threshold: float = 0.3) -> list[dict]:
+                 threshold: float = 0.3, check=None) -> list[dict]:
     """Stories that at least `min_outlets` outlets carry near the top, most widely carried first."""
     entries = []
     for items in by_outlet.values():
@@ -180,9 +231,6 @@ def find_stories(by_outlet: dict[str, list[Entry]], *, min_outlets: int = 3, max
         outlets = {e.outlet for e in story}
         if len(outlets) < min_outlets:
             continue
-        lead = pick_link(story, prefer)
-        if not lead:
-            continue
         text = " ".join(e.title for e in story)
         if SOFT_WORDS.search(text) and len(outlets) < max(min_outlets + 2, len(by_outlet) * 2 // 3):
             continue                # celebrity/sport: only if it's truly everywhere
@@ -191,25 +239,26 @@ def find_stories(by_outlet: dict[str, list[Entry]], *, min_outlets: int = 3, max
             # Same headline words as yesterday's story: only keep it if the outlets moved it to the top.
             if min(e.rank for e in story) > 0:
                 continue
+        lead = pick_link(story, prefer, check)
+        if not lead:
+            continue
         found.append({
             "id": f"w{len(found) + 1}",
-            "headline": lead.title, "summary": lead.summary or next((e.summary for e in story if e.summary), ""),
-            "url": lead.url, "source": lead.outlet,
+            "headline": tidy_headline(lead.title), "summary": lead.summary or next((e.summary for e in story if e.summary), ""),
+            "url": clean_url(lead.url), "source": lead.outlet,
             "outlets": sorted(outlets), "best_rank": min(e.rank for e in story),
             "items": [{"outlet": e.outlet, "title": e.title, "summary": e.summary[:240], "rank": e.rank}
                       for e in sorted(story, key=lambda x: x.rank)],
         })
     found.sort(key=lambda s: (-len(s["outlets"]), s["best_rank"]))
+    found = found[:max_stories]
     for i, s in enumerate(found, 1):
         s["id"] = f"w{i}"
-    return found[:max_stories]
+    return found
 
 
-def collect(cfg: dict, health, yesterday: list[str] | None = None, workers: int = 8) -> list[dict]:
+def fetch_all(cfg: dict, health, workers: int = 8) -> dict[str, list[Entry]]:
     wc = cfg.get("world") or {}
-    feeds = wc.get("outlets") or []
-    if not feeds:
-        return []
     top_n = int(wc.get("top_n", 10))
 
     def run(feed):
@@ -220,19 +269,28 @@ def collect(cfg: dict, health, yesterday: list[str] | None = None, workers: int 
 
     by_outlet: dict[str, list[Entry]] = {}
     with ThreadPoolExecutor(max_workers=workers) as pool:
-        for feed, items, err in pool.map(run, feeds):
+        for feed, items, err in pool.map(run, wc.get("outlets") or []):
             if err is None:
                 health.success(f"world:{feed['name']}")
                 by_outlet[feed["name"]] = items
             else:
                 health.fail(f"world:{feed['name']}", err)
+    return by_outlet
+
+
+def collect(cfg: dict, health, yesterday: list[str] | None = None, workers: int = 8) -> list[dict]:
+    wc = cfg.get("world") or {}
+    feeds = wc.get("outlets") or []
+    if not feeds:
+        return []
+    by_outlet = fetch_all(cfg, health, workers)
     min_outlets = int(wc.get("min_outlets", 3))
     if len(by_outlet) < min_outlets:
         health.fail("world", f"only {len(by_outlet)} outlets reachable")
         return []
     return find_stories(by_outlet, min_outlets=min_outlets, max_stories=int(wc.get("max_stories", 5)),
                         prefer=[f["name"] for f in feeds], yesterday=yesterday,
-                        threshold=float(wc.get("threshold", 0.3)))
+                        threshold=float(wc.get("threshold", 0.3)), check=link_alive)
 
 
 if __name__ == "__main__":  # dry run: python -m brief.sources.world
@@ -243,5 +301,13 @@ if __name__ == "__main__":  # dry run: python -m brief.sources.world
 
     logging.basicConfig(level=logging.INFO)
     h = Health()
-    stories = collect(config.load(), h)
-    print(json.dumps({"stories": stories, "health": h.to_dict()}, indent=1, ensure_ascii=False))
+    cfg = config.load()
+    raw = fetch_all(cfg, h)
+    print("RAW " + json.dumps({o: [[e.title, e.summary, e.url, e.rank, e.link_ok] for e in v] for o, v in raw.items()},
+                              ensure_ascii=False))
+    stories = collect(cfg, h)
+    for s in stories:
+        print(f"{s['id']}  {len(s['outlets'])} outlets  {s['headline']}  [{s['source']}] {s['url']}")
+        for it in s["items"]:
+            print(f"      #{it['rank'] + 1} {it['outlet']}: {it['title']}")
+    print(json.dumps(h.to_dict()))
