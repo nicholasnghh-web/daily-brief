@@ -61,7 +61,8 @@ substance. Empty string otherwise.
 - take: Claude's take, 2 to 3 sentences: what to pay attention to or act on today, across everything.
 - telegram: 6 to 8 punchy bullets, each {{text, id}}: text max ~20 words with no leading bullet character, id = \
 the candidate id of the story it's about (so it can be linked). Cover the best of \
-the edition across sections, most important first.
+the edition across sections, most important first. Skip the WORLD stories here: they get their own \
+block above the bullets.
 - Singapore (section id=singapore): pick exactly 4 or 5 main stories if there are enough: policy and \
 government moves, economy and business, major incidents, data breaches, housing, transport, regional \
 relations. Skip commentary, CNA Insider features, lifestyle, sport, human-interest profiles and minor court cases.

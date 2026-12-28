@@ -8,6 +8,7 @@ and sends a short digest to Telegram.
 05:11 Phnom Penh  GitHub Actions starts (lands ~05:30–06:30 depending on GitHub's queue)
   collect   RSS + Google News searches + Hacker News + competitor FB posts (optional)
   rank      keyword/recency/source scoring, dedupe, drop anything published in the last 3 editions
+  world     14 outlets' top stories → stories at least 3 of them lead with (matched in code, up to 5)
   data      weather, BTC/ETH, FX, S&P/Nasdaq/Hang Seng/Brent, podcasts, F1/EPL/UCL/NBA/NHL, Canucks
   edit      one Gemini call (free tier) → cover story, the take, 3–6 stories per section, Telegram bullets
   publish   archive/YYYY-MM-DD.json → static site → GitHub Pages (own job, retried once)
@@ -16,6 +17,15 @@ and sends a short digest to Telegram.
             the backup run publishes the archived edition and sends the digest.
 1st of month  monthly tune-up report to Telegram
 ```
+
+## World headlines
+
+The `world:` block in `config/interests.yaml` lists the outlets (BBC, Al Jazeera, CNA, NPR, Guardian, DW,
+France 24, Sky News, NYT, WSJ, Bloomberg, CNBC, plus Reuters and AP via Google News). Code takes each
+outlet's first 10 items, groups the same story across outlets and keeps it if at least 3 outlets carry
+it. The editor only writes the headline and two lines; the link is always a real article from one of the
+outlets (free ones first), checked to open. **Actions → World headlines check** prints today's picks
+without publishing; **Actions → Dry run** builds a whole edition without publishing or sending.
 
 ## Sections
 
