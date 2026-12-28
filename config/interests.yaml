@@ -32,6 +32,32 @@ gnews:
   locale: "hl=en-SG&gl=SG&ceid=SG:en"
   window: "when:2d"
 
+# World headlines: what several big outlets all lead with this morning. Code reads each outlet's top
+# stories (first top_n items), groups the same story across outlets, and keeps it only if at least
+# min_outlets outlets carry it. Links always come from the first outlet in this list that has the
+# story (free-to-read outlets first); Reuters and AP have no public feeds, so they come via Google
+# News and count as outlets but are never linked.
+world:
+  min_outlets: 3
+  max_stories: 5
+  top_n: 10
+  threshold: 0.3
+  outlets:
+    - {name: "BBC", url: "https://feeds.bbci.co.uk/news/world/rss.xml"}
+    - {name: "Al Jazeera", url: "https://www.aljazeera.com/xml/rss/all.xml"}
+    - {name: "CNA", url: "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6311"}
+    - {name: "NPR", url: "https://feeds.npr.org/1004/rss.xml"}
+    - {name: "The Guardian", url: "https://www.theguardian.com/world/rss"}
+    - {name: "DW", url: "https://rss.dw.com/rdf/rss-en-top"}
+    - {name: "France 24", url: "https://www.france24.com/en/rss"}
+    - {name: "Sky News", url: "https://feeds.skynews.com/feeds/rss/world.xml"}
+    - {name: "New York Times", url: "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"}
+    - {name: "Wall Street Journal", url: "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"}
+    - {name: "Bloomberg", url: "https://feeds.bloomberg.com/politics/news.rss"}
+    - {name: "CNBC", url: "https://www.cnbc.com/id/100727362/device/rss/rss.html"}
+    - {name: "Reuters", url: "https://news.google.com/rss/search?q=site:reuters.com/world+when:1d&hl=en-US&gl=US&ceid=US:en"}
+    - {name: "AP", url: "https://news.google.com/rss/search?q=site:apnews.com+when:1d&hl=en-US&gl=US&ceid=US:en"}
+
 sections:
   - id: ev
     title: "Charge+ & EV"
