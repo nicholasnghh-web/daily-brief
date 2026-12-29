@@ -1,0 +1,695 @@
+{
+ "mode": "gemini",
+ "cover": {
+  "headline": "BYD Denza Z hits Chinese market after setting Nürburgring production EV lap record",
+  "dek": "The high-performance Denza Z arrives in China starting at 539,900 yuan ($80,580), undercutting its initial pre-sales price by a substantial margin.",
+  "url": "https://cnevpost.com/2026/12/29/byd-denza-z-hits-chinese-market/?ref=rss",
+  "source": "CnEVPost",
+  "section": "ev"
+ },
+ "take": "Markets are wobbling after the US strikes in Havana, with cruise and travel stocks taking a direct hit while Wall Street edges down on rising yields. In tech, Google is dealing with a messy Gemini code theft over Christmas just as Anthropic walks back its sneaky device-tracking queries. Keep an eye on regional supply chain shifts and aggressive EV scaling as BYD and others push deeper into performance and commercial segments.",
+ "telegram": [
+  {
+   "text": "Google confirms hackers stole code from two Gemini 4 AI models over the Christmas holidays.",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcGVkNzJXWUUxTHVwSzZRRlVRWW9ZWG01Ry1CX3A3dnNYaWVaUHI5aUlocUMzNE9TZVFqMExFSExPa2lPb0JzMXNDdVRGZVpqc0U2SXNsTHN6X3RDSmVYSUVQZ2RuM0RYcGI1QkhRWUdtWjc2ZGZYTV9ma3VKWExfemhnRQ?oc=5"
+  },
+  {
+   "text": "Anthropic is deleting data collected by a hidden device-verification module after user backlash.",
+   "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/"
+  },
+  {
+   "text": "BYD's Denza Z hits the Chinese market starting at 539,900 yuan after setting a Nürburgring lap record.",
+   "url": "https://cnevpost.com/2026/12/29/byd-denza-z-hits-chinese-market/?ref=rss"
+  },
+  {
+   "text": "Singapore Pools reports a cybersecurity breach compromising the personal data of roughly 494,000 users.",
+   "url": "https://www.channelnewsasia.com/singapore/singapore-pools-cybersecurity-data-leak-6741356"
+  },
+  {
+   "text": "Microsoft tests show AI coding agents work better and cheaper when operating without a designated boss.",
+   "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/"
+  },
+  {
+   "text": "Endowus notifies customers that their personal and account data was accessed in a third-party security breach.",
+   "url": "https://www.channelnewsasia.com/singapore/endowus-data-breach-personal-information-funds-6740586"
+  }
+ ],
+ "singapore": [
+  {
+   "text": "Singapore Pools reports about 494,000 users' data compromised in a recent cybersecurity incident.",
+   "url": "https://www.channelnewsasia.com/singapore/singapore-pools-cybersecurity-data-leak-6741356"
+  },
+  {
+   "text": "Endowus customer data including email addresses, names, and broker account numbers downloaded without authorisation.",
+   "url": "https://www.channelnewsasia.com/singapore/endowus-data-breach-personal-information-funds-6740586"
+  },
+  {
+   "text": "Second Minister for Finance Jeffrey Siow to deliver Budget 2027 on February 12.",
+   "url": "https://www.channelnewsasia.com/singapore/budget-2027-feb-12-mof-jeffrey-siow-6740496"
+  },
+  {
+   "text": "Action for AIDS Singapore receives a ransom demand over an alleged data breach.",
+   "url": "https://www.channelnewsasia.com/singapore/action-aids-singapore-receives-ransom-demand-over-alleged-data-breach-6741216"
+  },
+  {
+   "text": "Three people taken to hospital after part of a false ceiling falls at Golden Village Suntec City.",
+   "url": "https://www.channelnewsasia.com/singapore/golden-village-suntec-city-false-ceiling-collapsed-hospital-6740381"
+  }
+ ],
+ "world": [
+  {
+   "headline": "US Defends Strikes on Cuba at Emergency UN Meeting",
+   "summary": "The United States defended its recent military strikes on a Havana shipyard during an emergency UN meeting, facing fierce international condemnation from nations including China and Russia. UN Secretary General António Guterres and dozens of countries denounced the action as a violation of international law.",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo",
+   "source": "BBC",
+   "outlets": [
+    "AP",
+    "Al Jazeera",
+    "BBC",
+    "Bloomberg",
+    "CNA",
+    "CNBC",
+    "France 24",
+    "NPR",
+    "New York Times",
+    "Reuters",
+    "The Guardian",
+    "Wall Street Journal"
+   ]
+  }
+ ],
+ "canucks": "The Canucks keep finding new ways to test fan resilience, dropping another one to the Kings while trade rumors swirl around the roster.",
+ "markets_line": "S&P 500 7,393.39 (-0.34%), Nasdaq 24,936.33 (-0.61%), Hang Seng 22,383.55 (-1.38%), Brent $86.92 (-3.58%), BTC $48,068 (-1.27%), ETH $1,538.02 (-1.29%), USD/SGD 1.3011.",
+ "sections": [
+  {
+   "id": "ev",
+   "title": "Charge+ & EV",
+   "kicker": "Charging",
+   "intro": "BYD keeps accelerating its charging and vehicle footprint globally, while local competitors in Cambodia push holiday promotions and station maps.",
+   "stories": [
+    {
+     "id": "5a19b4e250",
+     "headline": "BYD Denza Z hits Chinese market after setting Nürburgring production EV lap record",
+     "summary": "The high-performance Denza Z starts at 539,900 yuan ($80,580) in China, coming in significantly lower than the pre-sales price announced in July. The rollout follows its recent record-setting lap run at the Nürburgring.",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://cnevpost.com/2026/12/29/byd-denza-z-hits-chinese-market/?ref=rss",
+     "source": "CnEVPost",
+     "published": "2026-12-29T13:51:40+00:00"
+    },
+    {
+     "id": "447d61a13c",
+     "headline": "BYD's Megawatt EV Charging Network Is Expanding At Breakneck Speed",
+     "summary": "BYD is rapidly scaling out its high-power megawatt charging infrastructure to support heavy-duty electric commercial vehicles. The rollout addresses high-capacity charging demands for trucks and commercial fleets.",
+     "why": "Relevant to the broader scaling dynamics of heavy EV charging infrastructure across Asian markets.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9IakVXMG9rX3BRT1dtWHNaTGx3VDBVMnBxbWpiVjB3SUp2dEhLMUxVMnotS3FwMjJkeXJfRXhHU2dON045eWxOTlRnTzBKS1k4czZ4ZmhGX184aEVjRXNoX19pQXZpTlFwUW5Cei1tYlRTQQ?oc=5",
+     "source": "InsideEVs",
+     "published": "2026-12-29T20:31:00+00:00"
+    },
+    {
+     "id": "88b2a4ff3f",
+     "headline": "BYD introduces Flash Charging to its electric trucks",
+     "summary": "BYD has integrated Flash Charging technology into its electric truck lineup to slash downtime for commercial operators. The system enables ultra-fast turnaround times for commercial logistics fleets.",
+     "why": "Commercial EV adoption heavily depends on minimizing charging friction for heavy vehicles.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQN1l4MTdUOXJ4RmNLajJydGU3a1FDeTRuUkNQcFdubHV3SHpLV1hfdnlkT1FoOVRjeTN6ejRwRXEybTBnZEIwQmlzTUZmUVJFODlZZ2pkTURQSFFDRmk1SWxnZ1Zuclh4LWMxUHpENHFEZGRIdjhJSUFzakYwZlFHN3VSdHBGd2hYeG9PQ2I5XzBWdHR1?oc=5",
+     "source": "electrive.com",
+     "published": "2026-12-29T10:00:00+00:00"
+    },
+    {
+     "id": "06b9f07790",
+     "headline": "Leapmotor reportedly in talks with CATL on battery swap for premium models",
+     "summary": "Leapmotor is in active discussions with CATL to integrate battery-swapping capabilities into its upcoming premium vehicle lineup. The move aims to give Leapmotor a stronger competitive edge in the fast-moving Chinese EV market.",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTzVHSHNvNTJETzQ4WG42Y1lZM2NvS0R3U1FKM3VKQnpPSGs0bVkzTzNrQU1rR3dvTmJKU1VGMFNFRk0wRWoxMWZUOU1tc3hFOGVBNG5HdFN6Y3Z2SjJ2YjhhOERwQVNDeVIya1FjeXhCc0otS3RCTnM5dTUyUkUtYnprbmtiVzZH?oc=5",
+     "source": "CnEVPost",
+     "published": "2026-12-29T01:30:00+00:00"
+    },
+    {
+     "id": "96f5697ea4",
+     "headline": "Unify Charge Cambodia promotes map navigation features for holiday travel",
+     "summary": "Local charging operator Unify Charge is highlighting its map-based station finder and real-time charger availability checker for drivers traveling during the holiday season. The campaign focuses on removing range anxiety across domestic routes.",
+     "why": "Direct local competitor activity in the Cambodian EV charging ecosystem.",
+     "deep_dive": "",
+     "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02nh1De4c34W3yDGkhzw8LdM7nDNiCqRfMbsDwPhLsCZ15CUdr4ihDLmhmqC9G24KUl&id=61579727556787",
+     "source": "Competitor · Unify Charge Cambodia",
+     "published": "2026-12-29T09:00:00+07:00"
+    }
+   ]
+  },
+  {
+   "id": "diamonds",
+   "title": "Lab-Grown Diamonds",
+   "kicker": "Diamonds",
+   "intro": "Chinese production dominance and sliding global pricing continue to squeeze natural diamond incumbents.",
+   "stories": [
+    {
+     "id": "47ac011a2d",
+     "headline": "China's lab-grown diamond boom pressures global industry as Beijing controls roughly 63% of output",
+     "summary": "China now controls approximately 63% of global lab-grown diamond production, driving down international retail and wholesale prices. The sheer volume and speed of manufacturing continue to undercut natural diamond markets worldwide.",
+     "why": "Directly impacts the macro pricing environment and supply economics for lab-grown diamond wholesale and retail operations.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTlllZG5vZ3AtOWtHekUxd0YyNm1FSXY2ODE2Njdldklwb3d6ZzJ1ZnQtNTBVeTFxYzNtd2JXdUxYWklNV1gwUDl4bWU4cnNyT2NVNFRIX1c4UGxQcW9uYTlxVmZWX3N5SUlzbXJ6RkJVRHVkTkFWRVh3QnNqbzJrRkFURGwxdDNfS3p6X3JYTFN5cG8xakJSX3NZSExmWkxfYzhscER6dm5YckxLZkk4VklqazJUYlZNaXUxMGJkZ3NkUQ?oc=5",
+     "source": "Dimsum Daily",
+     "published": "2026-12-28T14:13:59+00:00"
+    },
+    {
+     "id": "48482ed53e",
+     "headline": "China's Lab-Grown Diamonds Undercut Natural Stones by 90%",
+     "summary": "Aggressive scaling and production efficiencies in Chinese manufacturing facilities have pushed lab-grown diamond prices down to a fraction of traditional mined stones. The drastic price gap is forcing legacy diamond sellers to rethink their retail strategies.",
+     "why": "Highlights the intense pricing pressure facing anyone selling stones in the current retail market.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUWwzenlWYkU5c1ppTDJaZTNRdXNCVGYyaTltOTM4TmMweEo4QVo3YkpxbHl5WGdUb25wc3lMdl8xX1BhR2QzT2VyV1d2TVktRWp2LTVvU3dSWmRpMno0UkdUZkUwN3hUR1ZHalVSQXdIeGhWSFFpbFBLS0FvM05BY281VTlPeDA3WkVLai1PZWgybnpZbFE3VDVJbFZKdw?oc=5",
+     "source": "Seoul Economic Daily",
+     "published": "2026-12-28T02:37:30+00:00"
+    },
+    {
+     "id": "2f3d2dc9a8",
+     "headline": "Lab-grown diamond maker Anjali LabTech makes sparkling debut, shares jump 58%",
+     "summary": "Indian lab-grown diamond producer Anjali LabTech made a stellar debut on public markets, with shares surging over 50% on listing day. The strong investor appetite underscores the booming market interest in lab-created stones despite falling global prices.",
+     "why": "Shows public market sentiment remains exceptionally bullish on the commercial growth of lab-grown diamond producers.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNencyZmZuTUFjQmRSWmU4ZlNjaDNDYlZGYjN2WGhFMm1yS1FPUC1sbHZvRDhnX0ppcy1vSjkzMkdjTHdDU3RzMlFoMFJVcERQYjhzUFhwTmxUdEZXQ0V2LUNzSkppem5kTHRGY2Q2alhIS2NtX0RlOEE1ejB4Y3JFVWxQSFdub2xxNjRuaWlwV3otUko4d3FUZi1JSndfVzhzZC1GTWZncGRNVzlpNkQxZUxnMkFyU2kxVlRHYktuM2PSAc4BQVVfeXFMUGlvVHRuMkxJOTk2V3dPZGthMjZHbUxLcmRxaFlobVpyUXdFRHhEY0xCcF94OGtkNDUzVlhqdWxPbUd1M0hpUmF4YmVMSUFFeGF3N3JHOXNodG9vTElJQzQzOWRpMXBMd1FDVGdxN1pHdzFmUlNhN3FpRTJGdG9FWWNFeGxVTm1YRDFXaUJVeHkxN2lmaWhpd18tOGYxd2lnaExWNlZNM0xqU2pJMjNRaFBuNHN3azdJVzducUNjTmZxRHNDUzRiNFVHWW5YNkE?oc=5",
+     "source": "Fortune India",
+     "published": "2026-12-28T07:50:43+00:00"
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "title": "Cambodia & Singapore Business",
+   "kicker": "Markets & Policy",
+   "intro": "Bilateral trade agreements, SME support calls, and regional investment flows across Cambodia and Singapore.",
+   "stories": [
+    {
+     "id": "ad9c5987a8",
+     "headline": "Budget 2027: SCCCI calls for foreign worker levy concessions, dedicated AI grant for SMEs",
+     "summary": "The Singapore Chinese Chamber of Commerce and Industry has submitted five key proposals for Budget 2027, requesting foreign worker levy concessions and a dedicated AI adoption grant for local SMEs. The recommendations aim to help smaller businesses weather rising costs and integrate advanced technologies.",
+     "why": "Direct insight into upcoming Singapore business policy and SME tech funding incentives.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNnlOX3pmbi1jTUZXZm8tOTNVUW5HM2Q0Z0xiOXF1UjhjbUtTc0R4RWhuUWFwVm5mSHJrSG1HXzdHblB2SDRTOW5KaFhITHEyQ0NvUmc0ejhEWk5fcUhaZUNWSUY1WEJFR1RhODhUeGRqR3UtRHNWVGpCUE5CVGY5RXBlNHhidFpqSUhWVEg3YzI0VTY2alFFb1ZCVjBrcDh0OVljV1h1Q1UtTlpZYVJSVGJud1RfZUJoem5DNnZoWElCLWZ4WTR1SzluSUU0UE1XXzV3?oc=5",
+     "source": "The Business Times",
+     "published": "2026-12-29T07:16:00+00:00"
+    },
+    {
+     "id": "2fa048da9b",
+     "headline": "Cambodia and Singapore explore business and investment ties",
+     "summary": "Officials from Cambodia and Singapore have held discussions to further strengthen bilateral economic cooperation and cross-border investment opportunities. The talks focus on expanding collaboration in trade, technology, and private enterprise.",
+     "why": "Relevant to cross-border advisory work and business setups bridging Singapore and Cambodia.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPY01ZeVhkcTNwaDhHNDNrYTFkaWZBRml3SjQxVDltVTlYbEUyR2ZXbnNXRTN1S3F0RjhsOHNRMUxCX2VIc1paT0Ffejc3X0VkdDZKVlJXNFh6dElhRXpyOEw5Mzh2d210MXZULW9MUzdEMGszN1B1U21KSm1seWVOMFVyMnRsaUJMZGNsR2xWbkNtUVVqVV9vTUI0Z2pQcnpG?oc=5",
+     "source": "Khmer Times",
+     "published": "2026-12-29T06:08:26+00:00"
+    },
+    {
+     "id": "de17040545",
+     "headline": "Cambodia Puts $10 Million Behind SMEs, but Businesses Need Much More",
+     "summary": "While the Cambodian government has allocated $10 million in financial backing for local small and medium enterprises, industry leaders note that capital demands vastly exceed the current package. Businesses continue to push for expanded financing channels and structural support.",
+     "why": "Useful context on the financing climate for local SMEs and advisory clients in Cambodia.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUWZPWE5zZEdCVTg0b1l4OGxRYk9nV00zSGo1S3hpVWdNNjNjNFpFbjRfb1g2NUpMdHRDU1EwSFBkajZhRnRoV2U3OC03ZUhMcE15MzhRRDkyRmV2NlE5SlhmM1dxeVYzcUgwT1dGMlpmVXNyeDQ2eC0xekdVenhBc2lpWUxIOFdqN29xVThOSUtmZHJvV0RIcHhsS2R6Ri1J?oc=5",
+     "source": "Cambodianess",
+     "published": "2026-12-29T10:25:31+00:00"
+    },
+    {
+     "id": "b039463e1d",
+     "headline": "Cambodia’s Mandatory Company Secretary Requirement from 2027",
+     "summary": "New regulatory changes coming into effect in Cambodia establish mandatory company secretary requirements for corporate entities starting in 2027. Firms must align their internal governance structures to comply with the updated compliance framework.",
+     "why": "Directly impacts corporate setup, compliance advisory, and administrative services for foreign and local businesses.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYzFTUDNNWUtqdko1TDdWYzJaR3BIRFRDVVpnT0NFMzJCRGZHWk9fdWlCNXp2WGFZX0VKa1VtbVVuX29jSG90MGMzNnpGakQ3Vkdhdkg0VEY5Q0t0Z2t4dHhUa2hCVUxNbGVzWEtLWkI2Z1NVSWd1SmN6ZVRTaTA5SEZ3SktMZWZiQVpLQVR1d3VvLUdNVmU0SDZqTQ?oc=5",
+     "source": "ASEAN Briefing",
+     "published": "2026-12-29T03:28:41+00:00"
+    }
+   ]
+  },
+  {
+   "id": "food",
+   "title": "Food & F&B",
+   "kicker": "Food",
+   "intro": "Global foodtech trends and regional F&B shifts heading into 2027.",
+   "stories": [
+    {
+     "id": "5582787119",
+     "headline": "From fibermaxxing to fermentation fire sales: Foodtech’s wild year and 10 trends to watch in 2027",
+     "summary": "Industry analysts recap a volatile year in food technology marked by shifts in alternative proteins, precision fermentation, and consumer nutrition demands. The outlook for 2027 highlights commercial survival and scaling strategies for surviving startups.",
+     "why": "Broad macro view of food tech and supply chain trends.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZlk1T21nOXNqMzVJUnRyV0hKZF9ISVdka3ZjTmZVd2VpNFI1Mm9DT1hvM2dTT0d3Z2ppek5aWm50WGlsV1pYZXdUSjBJaDBCUHRHemtYN0Z0UTM5SGxDQXdCSnRqUVJ6TGhxTGdwaHA0RDJJeGxVWmtOWlRYLTliOGtxNkRLV2psbnhJZVhEZ2hvaklSV2Ytb0h3RDdrendXMDNDaDdR?oc=5",
+     "source": "AgFunderNews",
+     "published": "2026-12-28T01:14:47+00:00"
+    },
+    {
+     "id": "1501c4b286",
+     "headline": "Carlsberg and Sapporo partner to expand beer operations in Southeast Asia and Hong Kong",
+     "summary": "Carlsberg and Sapporo have entered a strategic partnership to expand their combined brewing and distribution footprint across Southeast Asian markets and Hong Kong. The alliance aims to optimize supply chains and capture market share in key urban centers.",
+     "why": "Major distribution and beverage logistics consolidation in the region.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMWx4YXlpa0V1TkhlbjFXUnA2SnBBdzhwLU5wMmFfYjhTbldjdzdEa3Y2RE5HREYxOVpXWDJQZ2trbHlsWmRrUXdnV0puWk9Gd2lIWW1mNlRMby0zdGhlb0hnOVVVaXBiWlZQUkxjMlhtemwzZDlRNkpzUjU0ZnRWY29HODFHQzZtNGNqRXBKTUtNbk9IOHRzZGcyVFk1UGdCQnRMUnExdmJmeEdac2dKTUtwNFozSXVJNmFHTDloZDBpSEVBd1piR05vamvSAdoBQVVfeXFMTXFGcEs5UEJ1M0k3MWMybHIyVU9CS3A1SmppdlZQU0k1eU9qS3RkUUdzNEJVWV9WdXd1bVlTTkREVmt2RGtfYVVJTHNEaDI5MUVETkE2LTNPSTRBX1NfVmZrNFhQVWRNUS1RdjBmTDFOYkVWdUg5MzlMMVVoTmJKVjJkUkdocndGQXI4S1Ytbzh0M2lhNDFHTEhsbS1HblpidkZRbFE5RVdnbS1oSklXdkg1QmtsT3ZSWGplYm5lQUVrWENlVFgwdm5vdGV3SGowSkZrZ1BpNmxLRFE?oc=5",
+     "source": "FoodTechBiz",
+     "published": "2026-12-29T04:10:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI",
+   "kicker": "Artificial Intelligence",
+   "intro": "Google suffers a Christmas model code breach, Anthropic cleans up its tracking mess, and multi-agent coding workflows get cheaper.",
+   "stories": [
+    {
+     "id": "55507bceb9",
+     "headline": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+     "summary": "Google confirmed that attackers infiltrated its systems over Christmas and stole source code belonging to two Gemini 4 models. The company stated that user data remained untouched, though the security breach exposes sensitive intellectual property.",
+     "why": "Massive enterprise security incident involving foundational AI model code from a major player.",
+     "deep_dive": "The intrusion targeted specific internal code repositories for Gemini 4 variants over the holidays. While model weights may or may not have been compromised, the theft of core architecture and implementation code highlights vulnerabilities in major AI lab supply chains.",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcGVkNzJXWUUxTHVwSzZRRlVRWW9ZWG01Ry1CX3A3dnNYaWVaUHI5aUlocUMzNE9TZVFqMExFSExPa2lPb0JzMXNDdVRGZVpqc0U2SXNsTHN6X3RDSmVYSUVQZ2RuM0RYcGI1QkhRWUdtWjc2ZGZYTV9ma3VKWExfemhnRQ?oc=5",
+     "source": "The Hacker News",
+     "published": "2026-12-29T16:11:00+00:00"
+    },
+    {
+     "id": "9986548295",
+     "headline": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+     "summary": "Following heavy user backlash over a hidden verification module named 'Umber Finch,' Anthropic is deleting all data collected without explicit consent. The code ran system queries and tracked input activity on under 10% of personal desktop accounts.",
+     "why": "Critical privacy stumble for an AI provider whose enterprise trust relies heavily on data security.",
+     "deep_dive": "The 'Umber Finch' module executed dozens of system checks and monitored peripheral activity under the guise of fraud prevention. Deploying telemetry code without transparent user opt-in triggered immediate developer pushback, forcing a complete data purge and public apology.",
+     "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+     "source": "The Decoder",
+     "published": "2026-12-29T14:02:07+00:00"
+    },
+    {
+     "id": "4cbadad64a",
+     "headline": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
+     "summary": "Microsoft researchers demonstrated that autonomous coding agents perform better and cost less when operating without a hierarchical manager. Using a flexible peer-recruitment framework called SMAT, agents passed 73 percent of tests at a significantly lower cost.",
+     "why": "Directly actionable architectural insight for building efficient, multi-agent automated workflows.",
+     "deep_dive": "Traditional hierarchical AI agent structures often introduce latency and unnecessary token overhead. The SMAT approach lets any worker agent dynamically pull in peers upon spotting a gap, boosting benchmark pass rates while slashing operational compute costs by over 40 percent.",
+     "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
+     "source": "The Decoder",
+     "published": "2026-12-29T10:16:13+00:00"
+    },
+    {
+     "id": "ba1488b8e8",
+     "headline": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+     "summary": "A compact open-source model named Marlin-4B has generated intense discussion on Hacker News for punching well above its weight class. Running at 115 tokens per second with a 2.6 GB footprint, it outperforms much larger models on standard benchmarks.",
+     "why": "Exceptional open-source development for running fast, lightweight local models efficiently.",
+     "deep_dive": "Marlin-4B demonstrates how hyper-optimized smaller architectures can outperform bloated models on consumer hardware. Achieving high throughput while maintaining competitive benchmark performance makes it ideal for local inference deployments.",
+     "url": "https://github.com/simeronAI/marlin",
+     "source": "Hacker News",
+     "published": "2026-12-29T15:45:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "singapore",
+   "title": "Singapore",
+   "kicker": "🇸🇬 CNA",
+   "intro": "Cybersecurity incidents hit Singapore Pools and Endowus, while Budget 2027 preparations take center stage.",
+   "stories": [
+    {
+     "id": "ca7dcffab3",
+     "headline": "About 494,000 Singapore Pools users’ data compromised in cybersecurity incident",
+     "summary": "Singapore Pools suffered a major cybersecurity incident resulting in the unauthorized access of personal data for approximately 494,000 users. Compromised fields include names, ID numbers, residential addresses, dates of birth, and nationalities.",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://www.channelnewsasia.com/singapore/singapore-pools-cybersecurity-data-leak-6741356",
+     "source": "CNA Singapore",
+     "published": "2026-12-29T12:08:56+00:00"
+    },
+    {
+     "id": "b7bc5627b1",
+     "headline": "Endowus customer data downloaded without authorisation in third-party security breach",
+     "summary": "Digital wealth platform Endowus notified affected customers that their personal information was accessed without authorization via a third-party security breach. Exposed details include email addresses, names, and broker account numbers.",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://www.channelnewsasia.com/singapore/endowus-data-breach-personal-information-funds-6740586",
+     "source": "CNA Singapore",
+     "published": "2026-12-29T03:05:00+00:00"
+    },
+    {
+     "id": "ba1091c42d",
+     "headline": "All eyes on Jeffrey Siow as Budget 2027 puts his growing political stature in spotlight: Analysts",
+     "summary": "Political analysts note that assigning Second Minister for Finance Jeffrey Siow to deliver Budget 2027 highlights the Prime Minister's strong confidence in his rising leadership. Delivering the national budget is one of the most prominent responsibilities in the Cabinet.",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://www.channelnewsasia.com/singapore/jeffrey-siow-budget-2027-growing-political-stature-spotlight-6741551",
+     "source": "CNA Singapore",
+     "published": "2026-12-29T22:00:00+00:00"
+    },
+    {
+     "id": "682503c36e",
+     "headline": "Action for Singapore Singapore receives ransom demand over alleged data breach",
+     "summary": "Action for AIDS Singapore has received a ransom demand following an alleged data breach impacting its systems. The organization stated it is treating the threat with utmost seriousness and verifying the claims.",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://www.channelnewsasia.com/singapore/action-aids-singapore-receives-ransom-demand-over-alleged-data-breach-6741216",
+     "source": "CNA Singapore",
+     "published": "2026-12-29T11:07:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "title": "Business & Markets",
+   "kicker": "Money",
+   "intro": "Wall Street slips as Treasury yields climb and investors weigh geopolitical tensions against tech stocks.",
+   "stories": [
+    {
+     "id": "ffef7669d0",
+     "headline": "U.S. Stocks Slip as Treasury Yields Climb",
+     "summary": "U.S. indices pulled back as rising borrowing costs pressured equity markets, offsetting strong artificial intelligence stock performance in Asia. Trading volumes remained relatively thin between the Christmas and New Year holidays.",
+     "why": "Tracking broad US market performance and macro cost-of-capital trends.",
+     "deep_dive": "",
+     "url": "https://www.wsj.com/finance/stocks/nasdaq-futures-follow-asia-europe-higher-72318904?mod=rss_markets_main",
+     "source": "WSJ Markets",
+     "published": "2026-12-29T19:21:00+00:00"
+    },
+    {
+     "id": "5b4eace68c",
+     "headline": "Chip Bill Selling Pressure Eases, Cuba Conflict Downplayed as Asian Stocks Rally Broadly; Taiwan Shares Jump 904 Points",
+     "summary": "Asian equity markets staged a broad rally as panic over US semiconductor legislation eased and markets brushed off immediate escalation from the Cuba strikes. Taiwan shares led the regional rebound with a massive single-day surge.",
+     "why": "Direct read on Asian stock performance and regional investor sentiment.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBfX0pmVWthREdkemZRam5odzRWTkI2VWI3LUtiYnk0ZGY0aDF6SV81cFJRRk9ocjhBZG85RHM3TmRFZDZsZm5MUER4TDNIZVNncXNWaUhWMEFOTlFKbmh2bVdRLWZ3WkRBbXh1UThBZnZhd3Bkd0E?oc=5",
+     "source": "BigGo Finance",
+     "published": "2026-12-29T14:55:00+00:00"
+    },
+    {
+     "id": "a3de9237c9",
+     "headline": "Cruise, Airline Stocks Fall After U.S. Strike Against Cuba",
+     "summary": "U.S. cruise lines and airline operators saw share prices drop in early trading following the military strike against a shipyard in Havana. Investors quickly priced in potential travel disruptions and geopolitical uncertainty in the region.",
+     "why": "Direct market consequence of the Havana strikes on travel sector equities.",
+     "deep_dive": "",
+     "url": "https://www.wsj.com/business/airlines/cruise-airline-stocks-fall-after-u-s-strike-against-cuba-c20b11ef?mod=pls_whats_news_us_business_f",
+     "source": "WSJ Business",
+     "published": "2026-12-28T16:19:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "sports",
+   "title": "Sport",
+   "kicker": "Sport",
+   "intro": "NHL roster shuffling, World Juniors tracking, and F1 team boss ballots.",
+   "stories": [
+    {
+     "id": "0cda61cc5b",
+     "headline": "NHLTR: Maple Leafs & Canucks Discussed Morgan Rielly Trade",
+     "summary": "Trade rumors point to discussions between the Toronto Maple Leafs and Vancouver Canucks regarding defenseman Morgan Rielly. The talks highlight potential major roster adjustments as Vancouver evaluates its lineup strategy.",
+     "why": "Relevant to Canucks roster management and trade movement.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOTFscFdvLWtFVktGazdRLU0yMFh1aWFNQTc3SDlLdVlOdkNfOHpEZ3dnSG5CZmlhVHRSanNHdDBzeDlJdU9KTzB6QllIOURZZEV3dTFhUi1Ka0tYTGtXamFzQV9pc0lVbDRxcjY0bnhYR0VaUDAyYTBiZmJyU2VmZXgzaHM?oc=5",
+     "source": "NHL Trade Rumors",
+     "published": "2026-12-29T14:35:00+00:00"
+    },
+    {
+     "id": "b0d700900b",
+     "headline": "Doughty lifts Kings past Canucks 3-2 in NHL comeback",
+     "summary": "Drew Doughty led the Los Angeles Kings to a narrow 3-2 comeback victory over the Vancouver Canucks. The loss underscores ongoing struggles for Vancouver to close out tight games at the midpoint of the season.",
+     "why": "Game result for the Canucks.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPd1pzV2M1aUtUT3hGX0s5bGVNVVh2MDJ2dWlBZHV2MjY4R0tBdWNwQjVZb0ViakJlSFFmbk4xRlluS2ZMVVJmaXFJem8tU0hUS3RUVEZ6RjQ1YTVMQjl4X3p2alRSbFBPRE9jWTlmTndBaGFVaUM4VFEtZi14dDI5Yy1CM014bFoxSndhMTBvZVRDaEFkaWR0dWRxR3A?oc=5",
+     "source": "Sofascore",
+     "published": "2026-12-29T19:45:05+00:00"
+    },
+    {
+     "id": "0767078331",
+     "headline": "F1 Today: Verstappen beats champion Antonelli in team bosses’ vote as Ferrari finishes Hamilton’s new car",
+     "summary": "Max Verstappen came out on top in the annual Formula 1 team principals' voting poll ahead of Kimi Antonelli, while Ferrari finalized construction on Lewis Hamilton's new car. Teams are finalizing preparations and management assessments ahead of the upcoming season.",
+     "why": "Off-duty F1 team politics and driver updates.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNVVkxX3REN09CLWpEa2ljaHE5QlNtLU8zc1BWYlF1c2F3dWVnby16RUNIaHdvdHFyazIzcnBxLWpnb3JUTWowNW1FdzFnWW5GbVZ4QjNPVUoxdGJUTmNKM2p5X3hrNE5jc2Jjd1NrbDBLN2s2NzFUZXFwQTAyUXgyc0c5MVhGQUE5RGxnd201WDBxSjVuX09HOTFjRDl5OU13UkhVdWNDYmpqdG1lTFZZZTgwb2Z6cEc5M19KaTZCU0dCUy1oQWNXTHRXVGdzQ194c3N6cUI4bDdIS1BzRjZHekNqQk15M1oyT0E?oc=5",
+     "source": "Grande Prêmio",
+     "published": "2026-12-29T22:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fitness",
+   "title": "Run & Train",
+   "kicker": "Fitness",
+   "intro": "Year-end running shoe roundups and technical gear trends for 2026.",
+   "stories": [
+    {
+     "id": "75a7e8d9d4",
+     "headline": "2026 TRAIL Running Shoes of the Year: Reviewers' Survey Results and Awards",
+     "summary": "Reviewers have compiled their comprehensive year-end survey results for the top trail running shoes of 2026 based on thousands of cumulative kilometers. The awards highlight durability, grip performance, and midsole foam innovations across major brands.",
+     "why": "Good overview of top-tier technical trail footwear performance.",
+     "deep_dive": "",
+     "url": "https://www.roadtrailrun.com/2026/12/2026-trail-running-shoes-of-year.html",
+     "source": "Road Trail Run",
+     "published": "2026-12-25T14:48:43+00:00"
+    },
+    {
+     "id": "0cefdeeabd",
+     "headline": "2026 Was the Year of the Running Shoe Collaboration — Here Were the 11 Best",
+     "summary": "Industry roundups look back at 2026 as a landmark year for running shoe collaborations bridging performance tech and streetwear design. Brands pushed creative boundaries by pairing elite marathon foams with unique designer aesthetics.",
+     "why": "Tracks aesthetic and design trends across running footwear.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdF84Q1p6M0xORXktVnE1WkVFY25ieHpUR2lRb0dvOFlhdzNMNGpfc1NSXzlGTzJjUmRZQXMtXzFMX1NzeWlHRFdURW9NV2wzYjEwVjBGd0UtMS00eEx4YUtKY1ItS3dDQlhjbFNpZnd3YWl1T3cyejlrcXhVVVNoT1VPd2FqUlFfcGRCU3BkU0laU2JpbWNR?oc=5",
+     "source": "WWD",
+     "published": "2026-12-29T14:43:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "offduty",
+   "title": "Off Duty",
+   "kicker": "Films, Games & Travel",
+   "intro": "Box office dominance and new scene releases for Marvel's cinematic universe.",
+   "stories": [
+    {
+     "id": "d78ed7270e",
+     "headline": "It’s Official: Marvel’s Avengers: Doomsday Dominates the UK Christmas Box Office!",
+     "summary": "Marvel Studios' Avengers: Doomsday claimed the top spot at the UK box office over the Christmas holiday period. The film's strong commercial pull continues to drive high theater attendance and intense fan engagement.",
+     "why": "Major box office milestone for current Marvel releases.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYnFDMUdBcGJQY1B4QzFCaDNMZVk4WDBlbHVnd1RzMGFNTHY5OHNlSDgzenFqZXdOeFJMZlN1ZHFuSDNWQ2xlMDdITFZjQ1BVdGg1ZHgzY2JXc1p6RG9LeFVGRThZejEwZVliUEMyblRVUmFuV2N4bEpYOVBha3RCcVFJUk9tamE4bzcyd3R0aXg0eFNFU2l5V2pySXREMThsLW9VN0p6U0xYZTZhQUczcjdTN29Ea0NKdEt6bNIBwgFBVV95cUxPWW5yYlpUcUswbVdBYm1ydnZfS0FVRERDME0wam9HXzc0RnA0TnBfMkQ5WVp6eVhwdWdua1FfcHBqTkh0cXlGOEg3UWpQMDhHbDhTempJRjczdFA5NFY4MDIxV3Y0UWZhclVtakZRMnFodGZMLTJiUF9JZUxtM0ZJc0ZDNlkyeGxDN2w1Wmp5WUFoeEs2RVdHdE8yYi1oVjdRbGdMZzg0UEFRMU9COE1BRkhnMzhiVXRKTzhERENZa2hoZw?oc=5",
+     "source": "Future of the Force",
+     "published": "2026-12-29T18:43:20+00:00"
+    },
+    {
+     "id": "c4c7a013bd",
+     "headline": "Marvel Releases Avengers: Doomsday's Best Scene Online to Remind Fans The Film Has Heart",
+     "summary": "Marvel has officially published a standout emotional sequence from Avengers: Doomsday online to generate further social media traction. The studio is leaning into character moments to sustain theatrical momentum.",
+     "why": "MCU marketing and fan culture updates.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTE5hTXNMMDBDZWdMUUhlUlBHZXV6ajltTWR1c3dvdXlyeldkQTNwbmFyeWhtZUdMSG5yZmFOVEYzako3WURWNTdhYW5zcUNkbUx5a2FnWGFyN0RBOElJZWNWLWIwTjAtb3QtTTBhMEp3QVRSSEVySW0zamNYeFZtdzNENkpsdVlKNGExQzBTaFlMZUJScGMzcU1VWmxrYmlodEZKNTdIMV9mTzhwTDRfazhyU3pRaFNxSkZlWWVR?oc=5",
+     "source": "ComicBook.com",
+     "published": "2026-12-29T21:51:59+00:00"
+    }
+   ]
+  }
+ ],
+ "editor_model": "gemini-2.5-flash",
+ "date": "2026-12-30",
+ "date_label": "Wednesday 30 December 2026",
+ "edition_name": "The Morning Edition",
+ "tagline": "Nick's daily read: EV, diamonds, business, food, AI, sport",
+ "goatcounter": "",
+ "generated_label": "30 Dec 05:11 +07",
+ "data": {
+  "sports": [],
+  "weather": [
+   {
+    "name": "Phnom Penh",
+    "hi": 31,
+    "lo": 22,
+    "rain": 0,
+    "label": "Cloudy",
+    "icon": "☁️"
+   },
+   {
+    "name": "Singapore",
+    "hi": 29,
+    "lo": 24,
+    "rain": 100,
+    "label": "Thunderstorms",
+    "icon": "⛈️"
+   },
+   {
+    "name": "Vancouver",
+    "hi": 9,
+    "lo": 6,
+    "rain": 79,
+    "label": "Drizzle",
+    "icon": "🌦️"
+   }
+  ],
+  "crypto": [
+   {
+    "label": "BTC",
+    "price": 48068,
+    "change": -1.27
+   },
+   {
+    "label": "ETH",
+    "price": 1538.02,
+    "change": -1.29
+   }
+  ],
+  "fx": [
+   {
+    "label": "USD/SGD",
+    "price": 1.301134
+   },
+   {
+    "label": "SGD/USD",
+    "price": 0.7685603481270953
+   },
+   {
+    "label": "USD/KHR",
+    "price": 4080.002204
+   }
+  ],
+  "indices": [
+   {
+    "label": "S&P 500",
+    "price": 7393.39990234375,
+    "change": -0.34
+   },
+   {
+    "label": "Nasdaq",
+    "price": 24936.33203125,
+    "change": -0.61
+   },
+   {
+    "label": "Hang Seng",
+    "price": 22383.55078125,
+    "change": -1.38
+   },
+   {
+    "label": "Brent",
+    "price": 86.91999816894531,
+    "change": -3.58
+   }
+  ],
+  "podcasts": [
+   {
+    "show": "The Journal (WSJ)",
+    "title": "Wars, AI and the Knicks: Looking Back on 2026",
+    "url": "https://video-api.wsj.com/podcast/rss/wsj/the-journal",
+    "summary": "From Venezuela and Iran to the AI boom and its backlash, host Ryan Knutson looks back on the stories that defined 2026, along with a few that brought some joy. Thank you for listening this year, for sending us your thoughts and questions…",
+    "date": "2026-12-29"
+   },
+   {
+    "show": "Business Daily (BBC)",
+    "title": "Founders: How I learnt about money",
+    "url": "http://www.bbc.co.uk/programmes/w3ct98t3",
+    "summary": "Leanna Byrne and Bisi Adebayo look back on some of our best interviews from Business Daily: Founders and find out how they learnt about money Among the business people giving us their experiences are John Catsimatidis, the businessman…",
+    "date": "2026-12-29"
+   }
+  ],
+  "headlines": [
+   {
+    "outlet": "Wall Street Journal",
+    "items": [
+     {
+      "title": "Cheap Swiss Watches Are Having a Moment. Don’t Bet It Will Last.",
+      "url": "https://www.wsj.com/business/retail/cheap-swiss-watches-are-having-a-moment-dont-bet-it-will-last-6ef7330f?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "This Year’s Biggest News Stories, From Artificial Intelligence to the Iran War to America’s 250th, as Told by WSJ",
+      "url": "https://www.wsj.com/business/biggest-news-stories-2026-artificial-intelligence-iran-war-ee625352?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "Starbucks Is Trying to Fix Its Afternoon Problem",
+      "url": "https://www.wsj.com/business/hospitality/starbucks-is-trying-to-fix-its-afternoon-problem-59fd2afc?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "How Chinese Carmakers Are Avoiding Europe’s Tariffs: Building EVs in Spain",
+      "url": "https://www.wsj.com/business/autos/how-chinese-carmakers-are-avoiding-europes-tariffs-building-evs-in-spain-78dc4537?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "Singapore Charges Megaspeed Over Transfer of Servers With Nvidia AI Chips",
+      "url": "https://www.wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84?mod=pls_whats_news_us_business_f"
+     }
+    ]
+   },
+   {
+    "outlet": "New York Times",
+    "items": [
+     {
+      "title": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
+      "url": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html"
+     },
+     {
+      "title": "Rally or Roller Coaster? What Could Make or Break Markets in 2027.",
+      "url": "https://www.nytimes.com/2026/12/29/business/dealbook/wall-street-markets-in-2027.html"
+     },
+     {
+      "title": "How We’ll Eat in 2027: Liquid Meals, Smaller Portions, Smiling Waiters",
+      "url": "https://www.nytimes.com/2026/12/29/dining/how-well-eat-in-2027-liquid-meals-smaller-portions-smiling-waiters.html"
+     },
+     {
+      "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+      "url": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html"
+     },
+     {
+      "title": "Lutnick’s Department Was Used to Move TikTok Funds to Trump’s Projects",
+      "url": "https://www.nytimes.com/2026/12/28/us/politics/tiktok-settlement-payment.html"
+     }
+    ]
+   },
+   {
+    "outlet": "CNBC",
+    "items": [
+     {
+      "title": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
+      "url": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html"
+     },
+     {
+      "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+      "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+     },
+     {
+      "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+      "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html"
+     },
+     {
+      "title": "Starbucks to test new food items in 2027 as turnaround gains steam",
+      "url": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html"
+     },
+     {
+      "title": "Amazon shares are doing something unusual",
+      "url": "https://www.cnbc.com/2026/12/29/amazon-shares-are-doing-something-unusual.html"
+     }
+    ]
+   },
+   {
+    "outlet": "CNA",
+    "items": [
+     {
+      "title": "US judge blocks Kalshi, Coinbase stock perpetuals",
+      "url": "https://www.channelnewsasia.com/business/us-judge-blocks-kalshi-coinbase-stock-perpetuals-6741961"
+     },
+     {
+      "title": "Slovak government office hit by cyberattack, basic services unaffected",
+      "url": "https://www.channelnewsasia.com/business/slovak-government-office-hit-cyberattack-basic-services-unaffected-6741936"
+     },
+     {
+      "title": "US House panel sets February hearing with leading AI executives",
+      "url": "https://www.channelnewsasia.com/business/us-house-panel-sets-february-hearing-leading-ai-executives-6741771"
+     },
+     {
+      "title": "India not ready to regulate cryptocurrencies, lawmakers' panel says",
+      "url": "https://www.channelnewsasia.com/business/india-not-ready-regulate-cryptocurrencies-lawmakers-panel-says-6741646"
+     },
+     {
+      "title": "Auto parts maker Marelli closer to exiting bankruptcy as US court approves restructuring",
+      "url": "https://www.channelnewsasia.com/business/auto-parts-maker-marelli-closer-exiting-bankruptcy-us-court-approves-restructuring-6741656"
+     }
+    ]
+   }
+  ]
+ },
+ "health": {
+  "ok": 91,
+  "failed": {}
+ },
+ "stats": {
+  "candidates": 252,
+  "sources_ok": 91
+ }
+}
