@@ -1,0 +1,745 @@
+{
+ "mode": "gemini",
+ "cover": {
+  "headline": "Hackers Steal Google Gemini Code",
+  "dek": "Google confirms intruders accessed testing environments and made off with source code for Gemini 4 models.",
+  "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPMzlWaUF4NlphS3JKWnczalRkV3A3X1pKVEpZOG5mQVIzbGVwNTdEaHh6U3hoUGhMLWFPTndRdl9EQjRLZThNVC1xRXRPMEZOUzlRS3B1anhwZ2xkZ0QtUVZMaHJ2UndxckFVMTl1ZHhnTXNRUjkwaU41UjFtUlM0NmJwQm5fTVdOUFBsUHFMWktOWk1XeTdGdWpjT1pVdlEyV29uUXdTN1VZTjNtRjBUNm1ZTVRVd0xHTzMtQ2hSWWRxSlJLYXlxbGdveVNQTEhwazJESldUWHJhZnZBOGFEc0w5eXNpUUpMdHk0OVVaQWl1OTF5VGJ6Z1FGM0J4UEZ0Mi1LaTgzUGtmNXBGVVVBRGVHYkFUQTAzck13MlRMcWYwSlhOZ0pyZlotdGlZU2MwbF84UFQtTkpfeHNLZDlueXpET0N6QVBjakE?oc=5",
+  "source": "Tom's Hardware",
+  "section": "ai"
+ },
+ "take": "The Google Gemini code breach and the Fed signaling further rate hikes show that security and cash preservation are paramount heading into 2027. Keep lean operations tight, watch your cybersecurity posture closely across all tech stacks, and ignore the retail noise. Focus on executing in your core markets while the macro environment sorts itself out.",
+ "telegram": [
+  {
+   "text": "Google filed an SEC warning after hackers stole code for the Gemini 4 Hydrogen and Carbon models.",
+   "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPMzlWaUF4NlphS3JKWnczalRkV3A3X1pKVEpZOG5mQVIzbGVwNTdEaHh6U3hoUGhMLWFPTndRdl9EQjRLZThNVC1xRXRPMEZOUzlRS3B1anhwZ2xkZ0QtUVZMaHJ2UndxckFVMTl1ZHhnTXNRUjkwaU41UjFtUlM0NmJwQm5fTVdOUFBsUHFMWktOWk1XeTdGdWpjT1pVdlEyV29uUXdTN1VZTjNtRjBUNm1ZTVRVd0xHTzMtQ2hSWWRxSlJLYXlxbGdveVNQTEhwazJESldUWHJhZnZBOGFEc0w5eXNpUUpMdHk0OVVaQWl1OTF5VGJ6Z1FGM0J4UEZ0Mi1LaTgzUGtmNXBGVVVBRGVHYkFUQTAzck13MlRMcWYwSlhOZ0pyZlotdGlZU2MwbF84UFQtTkpfeHNLZDlueXpET0N6QVBjakE?oc=5"
+  },
+  {
+   "text": "Singapore condos rush to install EV chargers ahead of the looming LTA grant deadline.",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPV3hXak1zMEJQS0NjR2ktemllOVFNS0FMd2U4VzN4b0hROXRnX1FJTnlsb0k5TDFOMVNhWldsSUltTVhJRFFOT2tVSFhCdk5IVnpkWkY5Q1otUXR5VUZZOXBMeUJyM19yRG1NY21LS0ZjV3V1cWFjejRPRF8tcVBSbkQ0SFFMMmR6TVUwM0JTeVJNby1XbkFhVlBQR3ZITXFGNEk5ZHQ5blF1TUhINW9HanJjYVpjZXh2REktazh0Qk8tbVItcEpPVzdaQQ?oc=5"
+  },
+  {
+   "text": "The World Bank downgraded Cambodia's 2026 growth forecast to 3.5%, urging lower business costs.",
+   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNcXozdEttTHExRl9nX1hTOXdtS1Z0M0pPLWJwazUwZmp1VFVTWjc1bVAtMjRZaHByUTBDS0h2YVBTc0dsY212NWxLRWQ2RUJmM1U3R0RYYmd1dnZZcDJjMVZmYnJFX0ZMWFFzTGFFU0VfMlU1TXM1TVB2YkFmWERZYjRmdUh0TVk3TGxvNkp2aDV1NEhFRm1IV3N0SHBzNXR0VnBDdG16dDY5Um9UcTNxdHlOT0tub0VzSVlxa2poREw5bndwem1nMUlFVzFVZENIc1FDQ3RCRV9qUjFHX2pmZl84OGdHa2VDZ2t6Nmp2QUp3eDNyTEUwbGNRbzNRQklaWmdNbDI2VlRPdVJEX2pDZEx4ZU1rTjNzOTI4?oc=5"
+  },
+  {
+   "text": "NBA champion Jaylen Brown signed a multi-year partnership with Chinese sportswear giant ANTA.",
+   "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxNeGxDdEx6TnduNmhZb2tGWW5WN0VHSmJ1dEh3V040aEV4SXRTMnNreDVGUWZIc0dfSmwyR01COVJmYVRfVXFfbFkza3ZCc2dIMVVnMTRhUmFYOFNTOWd3RlVSZ3M4bXpnNlQ0ZExkanpDLW13b192WWtNMlJYLV83OU5iQi1PbkJZZjd1a0tIYm1rNHdjUWMtTGxOZVBtc3U2QWJvNGFFQWRxVjlwQ3lGeUpzVDQ0RF81bGxPLURia1l3Q3pwWmp2RzhqX0hwSEZBRmNKUkp6bVZzQWZtZDlPbGJDQjAtUzhlYTRHaVVGZGViWEw3ajR2cFpWdWdDTVI5bVdFdXlnVmVyQllzNXZHVEdFQzVVNC1idlR3M21DYy1LTUVPd0NHRklJTk0tZWJjNTM3eDhBNEkyNmxCdzBzaXU1WjRibXdsTmRhMmtEUEZLWUFnMDZlcVJ6TW5lYkpiWjhZeXhPa2pLelc2ajF3QV9wMmVtRlFRdmVhS1lHNmxOd9IBhwNBVV95cUxOZ2pDZExXbGhfU2taM1dGQ2N4cW9SazZTelhzbGxpWWVybi1fUlVMRG5Ob0tVM0tTZU1tV0ItR0tibEM4ZTVLNXhVTEdKTllNNFpYc0RLU25PUngyNDBNOUFrNVFBdmNVZ0FLc3YzWVBoRF92Yk9IMGh3UFZVcWdBRHVadE9QZWR3bFhLTWI3UUJrLUZTcFVLWkhqelVTdXNIMFUtQTFLMk9odWNmb04zZWlFemVjdjNVeGxLQkFLVlFJQkNCSjB3MW5ZUDRjZHVkaGM0anZPMFFoNTVJUkY2U3lmMzl5a2tnYWxvZ3kwYlhxdExaR0h1MERrQmdTS2hoQjBLbElQT3lMY25hbTlzMTZiTkJJcjhheG1UQjFObF9sYUFFZGFtOVRMb21BVWliUXMwaEg5SHFkOW42Z0NfRFRlMGRub0FJN29MRHdIbHA1NnpOR0V2RWVYV2xBdGJvY01sandDME5EcWNyYmRXVjdZOW4zZjFMOVlrNEJLWkh6YzZsMlVN?oc=5"
+  },
+  {
+   "text": "US stocks extended losses after Federal Reserve minutes pointed toward more rate hikes in the new year.",
+   "url": "https://www.wsj.com/finance/investing/u-s-stocks-extend-losses-as-hopes-of-year-end-rally-fade-b7d1531b?mod=rss_markets_main"
+  },
+  {
+   "text": "Marvel is reportedly building an official MCU Canon Map database to track massive continuity before Secret Wars.",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5GZnF0dVV5T3FFSlVIN2dvS2pVcF9BczQtSmFFUFJpZ1hCZkV0a1luZlNvN3RJUTBPa09VT09BMDFSbWFyZzlGV1lkdzBUVEpOUzZEbUV1MFZ6aFZ2MmtVVzE5UHZ4eXg0X2FxTGVFMA?oc=5"
+  }
+ ],
+ "singapore": [
+  {
+   "text": "Over 1 million HDB households will receive double U-Save and S&CC rebates in January.",
+   "url": "https://www.channelnewsasia.com/singapore/hdb-utilities-u-save-electricity-gas-rebates-january-6742441"
+  },
+  {
+   "text": "NHG Health data breach expanded to include Healthier SG information of 246,000 people.",
+   "url": "https://www.channelnewsasia.com/singapore/nhg-health-cybersecurity-incident-data-breach-6742701"
+  },
+  {
+   "text": "Weaknesses in Maybank Singapore's authentication process allowed unauthorized transactions.",
+   "url": "https://www.channelnewsasia.com/singapore/maybank-cyberattack-weaknesses-authentication-process-csa-mas-6743336"
+  },
+  {
+   "text": "Two SPF e-services were hit by a cybersecurity incident exposing personal data of over 200 people.",
+   "url": "https://www.channelnewsasia.com/singapore/spf-e-services-cybersecurity-incident-personal-information-6743491"
+  },
+  {
+   "text": "About half of Singapore condominiums now have EV chargers as the LTA grant deadline looms.",
+   "url": "https://www.channelnewsasia.com/singapore/condominiums-electric-vehicles-cars-evs-chargers-installation-lta-grant-subsidies-6742931"
+  }
+ ],
+ "world": [
+  {
+   "headline": "US Strikes Cuba Amid Regional Tensions",
+   "summary": "The US launched airstrikes against a naval shipyard in Havana that officials claimed produced attack drones. International criticism followed, while regional leaders and Washington defended the pressure on Cuba's economy.",
+   "url": "https://www.channelnewsasia.com/world/cuba-vows-never-kneel-us-in-wake-airstrike-6743576",
+   "source": "CNA",
+   "outlets": [
+    "AP",
+    "Al Jazeera",
+    "Bloomberg",
+    "CNA",
+    "France 24",
+    "NPR",
+    "New York Times",
+    "Wall Street Journal"
+   ]
+  },
+  {
+   "headline": "Russia and Ukraine Exchange Prisoners and Enact Short Truce",
+   "summary": "Russia and Ukraine exchanged 350 prisoners of war each ahead of a temporary 48-hour New Year ceasefire. The brief truce came amidst heavy missile strikes targeting critical infrastructure across multiple Ukrainian regions.",
+   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
+   "source": "BBC",
+   "outlets": [
+    "AP",
+    "BBC",
+    "CNA",
+    "DW",
+    "New York Times",
+    "Reuters",
+    "Sky News"
+   ]
+  },
+  {
+   "headline": "Trump Pressures Cuba and Defends Strikes",
+   "summary": "President Trump vowed to drive communism from the hemisphere during a meeting with Latin American allies following the strikes on Havana. Lawmakers and experts have questioned the administration's claims regarding an imminent drone threat.",
+   "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko",
+   "source": "BBC",
+   "outlets": [
+    "BBC",
+    "Bloomberg",
+    "CNBC",
+    "France 24",
+    "NPR",
+    "The Guardian"
+   ]
+  },
+  {
+   "headline": "Israel Strikes Northern Lebanon",
+   "summary": "The Israeli military reported striking a Hezbollah weapons shipment inside a civilian vehicle in northern Lebanon. The rare strike in Tripoli drew sharp local condemnation amid ongoing regional escalations.",
+   "url": "https://www.channelnewsasia.com/world/israeli-military-says-it-struck-weapons-shipment-in-lebanon-intended-hezbollah-6743496",
+   "source": "CNA",
+   "outlets": [
+    "Al Jazeera",
+    "CNA",
+    "DW",
+    "Reuters"
+   ]
+  },
+  {
+   "headline": "Kremlin Signals Potential January Peace Talks",
+   "summary": "The Kremlin announced that the US is working on a new round of Russia-Ukraine peace talks potentially scheduled for January in Abu Dhabi. Vladimir Putin reportedly told Donald Trump he desires a comprehensive settlement rather than a simple pause.",
+   "url": "https://www.channelnewsasia.com/world/us-working-new-round-russia-ukraine-peace-talks-in-january-kremlin-says-6743546",
+   "source": "CNA",
+   "outlets": [
+    "Al Jazeera",
+    "Bloomberg",
+    "CNA",
+    "Reuters"
+   ]
+  }
+ ],
+ "canucks": "The Canucks are sliding faster than a rookie on fresh ice, wrapping up 2026 with a dismal 8-31-2 record just in time for another heartbreak.",
+ "markets_line": "BTC $49,053 (+2.02%) | ETH $1,572.84 (+2.25%) | USD/SGD 1.300448 | USD/KHR 4,081.47",
+ "sections": [
+  {
+   "id": "ev",
+   "title": "Charge+ & EV",
+   "kicker": "Charging",
+   "intro": "Regional EV network scaling, new competitor moves, and charging tech updates.",
+   "stories": [
+    {
+     "id": "68ecfb20cf",
+     "headline": "Singapore Condos Race for EV Chargers",
+     "summary": "Singapore condominiums and private apartments are rushing to install EV chargers as the Land Transport Authority grant deadline approaches. Roughly half of private estates now feature chargers, up from a third last year.",
+     "why": "Direct read on regional EV infrastructure momentum and timing pressures in a key market.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPV3hXak1zMEJQS0NjR2ktemllOVFNS0FMd2U4VzN4b0hROXRnX1FJTnlsb0k5TDFOMVNhWldsSUltTVhJRFFOT2tVSFhCdk5IVnpkWkY5Q1otUXR5VUZZOXBMeUJyM19yRG1NY21LS0ZjV3V1cWFjejRPRF8tcVBSbkQ0SFFMMmR6TVUwM0JTeVJNby1XbkFhVlBQR3ZITXFGNEk5ZHQ5blF1TUhINW9HanJjYVpjZXh2REktazh0Qk8tbVItcEpPVzdaQQ?oc=5",
+     "source": "CNA",
+     "published": "2026-12-30T10:14:33+00:00"
+    },
+    {
+     "id": "4053c87c81",
+     "headline": "SM Charging Station Pushes New Year Trips",
+     "summary": "Phnom Penh competitor SM EV Station is actively marketing its high-power 240kW, 4-gun location on the 60-meter road for holiday travelers checking battery ranges.",
+     "why": "Know your local Phnom Penh competitors and how they pitch fast-charging hubs during peak holiday travel.",
+     "deep_dive": "",
+     "url": "https://www.facebook.com/smchargingcambodia/posts/pfbid0HDKcjkmWi4ZtcxxDrm3pUEibTMfUAXM2MbGf1iNTxaBE9fVQQ7qeNBGvB1DXuq4hl",
+     "source": "Competitor · SM Charging Station",
+     "published": "2026-12-30T10:41:00+07:00"
+    },
+    {
+     "id": "51a44adbc9",
+     "headline": "BS EV Charge Promotes 60-Meter Hub",
+     "summary": "BS EV Charge is leaning into holiday traffic on the 60-meter road toward the new airport with coffee discounts and free water alongside its heavy vehicle charging capacity.",
+     "why": "Another snapshot of local competitor positioning along the key southern Phnom Penh corridor.",
+     "deep_dive": "",
+     "url": "https://www.facebook.com/permalink.php?story_fbid=122124854637518220&id=61595546603357",
+     "source": "Competitor · BS EV Charge",
+     "published": "2026-12-29T12:46:00+07:00"
+    },
+    {
+     "id": "d150086f7f",
+     "headline": "BYD Claims 12-Minute Charge in Sub-Zero Temps",
+     "summary": "BYD demonstrated a new EV battery charging to 97 percent in just 12 minutes after being frozen down to negative 22 degrees.",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcWNwWUxlRmc1SlJnOXhmX3hQT3FnZW9vdU1CMjItOHN6bUtLelRrMWpyb1lUMkxybXVuSTREWDhfMU9ZMV9wVkEySHNVTWJLOHUtSFd6TTgzbzlhUkJrWk5sd2kxVTlPLUxVd3BqRzh1WEI1Sy1hUkhmMldoeFJmVQ?oc=5",
+     "source": "InsideEVs",
+     "published": "2026-12-30T12:38:43+00:00"
+    },
+    {
+     "id": "1d9f5d9557",
+     "headline": "Leapmotor Eyes CATL Battery Swaps",
+     "summary": "Leapmotor is reportedly in discussions with CATL to integrate battery swap tech for premium models to lower upfront purchase prices in 2027.",
+     "why": "Battery swapping infrastructure and upfront cost mitigation remain key macro trends across Asian EV markets.",
+     "deep_dive": "",
+     "url": "https://cnevpost.com/2026/12/29/leapmotor-talks-catl-battery-swap-premium-models/?ref=rss",
+     "source": "CnEVPost",
+     "published": "2026-12-29T01:30:43+00:00"
+    }
+   ]
+  },
+  {
+   "id": "diamonds",
+   "title": "Lab-Grown Diamonds",
+   "kicker": "Diamonds",
+   "intro": "Market shifts, pricing crashes, and quantum tech applications for lab-grown stones.",
+   "stories": [
+    {
+     "id": "c8b5ed26b1",
+     "headline": "Lab-Grown Diamonds Disrupt Luxury Market",
+     "summary": "Market commentators point out that lab-grown stones are chemically identical to mined diamonds while cheaper Chinese-produced gems continue to disrupt legacy pricing structures.",
+     "why": "Core market validation for the lab-grown business model against legacy natural diamond structures.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeEFHbks1Y2k1T1BFSDg2YzdoREFVX0xWUWJkVHE2T3R0NVc1M3h3ZkNZRTNiSUdJQWdRYnNJdzQ4T3JKckMxUTJvTTdXRlFMWFRKU01wZ2t2TnBXVVl6d0tKbWhXX1p6OFhXVDBfX3ZBODlQSDM5X2lDYkRuRTBIMXBveGgxSzZ5Q0E?oc=5",
+     "source": "Fashion Times UK",
+     "published": "2026-12-30T16:03:48+00:00"
+    },
+    {
+     "id": "38c5f674ab",
+     "headline": "IIT Madras Turns Lab-Grown Diamonds into Quantum Sensors",
+     "summary": "Researchers at IIT Madras are utilizing structural flaws in lab-grown diamonds to develop potential quantum sensors and advanced electronic materials.",
+     "why": "Highlights alternative high-value industrial applications for lab-grown diamond material technology.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQODBQUWxfcHNxdHdnZWhFQzliQXB4eHlPaDVOX1l1NHJ6bjc3aENrSHA0Y2tWWVNYTlB5dkFMZW5lS2I5Mmh4Z3ctcmVIcHJrMndmejM0bS10d1Jvbnl3T1Q5UVRGbE5UQTVKUGZUMFFSWFJUNDcyRTNLUjdmdTNIRURqMVJNZUNqSHVlYXEtT2pEZ0ZHQTdxX3R4MGNMdktRdVZuRE9RRmpmZG05eXhJb2lUOExYMFZWYy1mUktJVWJEcDVmeXZaY1JKNkJ2SEdQdTI1UmRHT1PSAd4BQVVfeXFMT3RGbldqUlBiVnBkaDFUQjNfOTZSUmN4SE9SbGRMb1pZc2t5NDF1UzhRdlV5TFlPYkE1aUdkalFOZUQ5ZTBQYWU3cHRJZjJ5M0xpNS1McDdaVFNwUmtibDFqQ1paMGRvSE1qczFUWHFnaE1wV3BCc0xuTWZUTkJXbkVMTkNGYTZybmI3SE1ETTUtbFNNTFZycEtSWm9ZT0p2NFRscjMycnJ6ZjBrUFJFTXg0VGt3aWtLMll0MUhHcUJXaXBuZHZ6eWMzSnlrTjg4NzBQLWJiRXhtcVFzM2xB?oc=5",
+     "source": "The Times of India",
+     "published": "2026-12-30T17:37:00+00:00"
+    },
+    {
+     "id": "a7c1e29d52",
+     "headline": "De Beers Reports Heavy EBITDA Loss as Prices Fall",
+     "summary": "Natural diamond prices remain down roughly 70 percent from historical highs as De Beers reports a steep underlying EBITDA loss amid the shift toward lab-grown alternatives.",
+     "why": "Clear macro data on the ongoing collapse of natural diamond margins and consumer preference shifts.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQXo2TElGZEQ3M3BjaHlqeFRiRk9qRFcxNHRQUTl1Z2pSRGp6SG9mUVpjUDVGbWVvbUxwUVl6OUZzVTFjc2FDWlpyeW56LTEtYzNVSFNQZGwwTk0xMG5EcWJlNjIxLW5aMG52dDNNR01YOGJqRG9DWWNPQVhmblNNX1hvVVd2N01Ra2xmQlJLOVRVaTVTaVVfbzlaR0JwaXM1akZ3OTN0VHpaU2NyZmJBY1NuODB3b1pCRkNrQ3FnU1dhMzRhTVlXVkRqQXdNLWVidzYwdXRreXY3S0lNbVVwWGE1WQ?oc=5",
+     "source": "Google News",
+     "published": "2026-12-29T19:04:03+00:00"
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "title": "Cambodia & Singapore Business",
+   "kicker": "Markets & Policy",
+   "intro": "Cambodia economic outlook, tax developments, and regional trade updates.",
+   "stories": [
+    {
+     "id": "dd047b1d33",
+     "headline": "World Bank Cuts Cambodia Growth Forecast",
+     "summary": "The World Bank downgraded Cambodia's 2026 economic growth forecast to 3.5 percent, urging the country to lift productivity, cut business costs, and strengthen local suppliers.",
+     "why": "Essential macro context for advising foreign SMEs entering Cambodia or local firms expanding outward.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNcXozdEttTHExRl9nX1hTOXdtS1Z0M0pPLWJwazUwZmp1VFVTWjc1bVAtMjRZaHByUTBDS0h2YVBTc0dsY212NWxLRWQ2RUJmM1U3R0RYYmd1dnZZcDJjMVZmYnJFX0ZMWFFzTGFFU0VfMlU1TXM1TVB2YkFmWERZYjRmdUh0TVk3TGxvNkp2aDV1NEhFRm1IV3N0SHBzNXR0VnBDdG16dDY5Um9UcTNxdHlOT0tub0VzSVlxa2poREw5bndwem1nMUlFVzFVZENIc1FDQ3RCRV9qUjFHX2pmZl84OGdHa2VDZ2t6Nmp2QUp3eDNyTEUwbGNRbzNRQklaWmdNbDI2VlRPdVJEX2pDZEx4ZU1rTjNzOTI4?oc=5",
+     "source": "Cambodia Investment Review",
+     "published": "2026-12-30T19:39:40+00:00"
+    },
+    {
+     "id": "12f2efaed1",
+     "headline": "Cambodia Delays Capital Gains Tax to 2029",
+     "summary": "The Cambodian government has officially delayed the implementation of its 20 percent real estate capital gains tax until 2029.",
+     "why": "Direct relief for property and investment sentiment in the local market.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOHlfYVB4RmxUSUVoSXV1bDZ5Q0VHUXljYjJ4QWI0VjA5WUo4S3ZVM3diMG96bWdSY0Z5Sko1Z1ZHOUNPaGJwYlk4V1dSVDZjOEZwd1hhM2FCSFdtanVOXzREN1hQcXBvazE4aElSeHp4LWRkb0luZEpyY0FNcVZiQTFrdjU4Tmc0UHFUQ0h5R1dkVEU?oc=5",
+     "source": "Kiripost",
+     "published": "2026-12-30T01:40:57+00:00"
+    },
+    {
+     "id": "238c86be1d",
+     "headline": "GDCE Grants Fast-Track Customs for Trusted Traders",
+     "summary": "The General Department of Customs and Excise is rolling out fast-track customs clearance and tax deferrals for accredited trusted traders.",
+     "why": "Operational efficiency boost for supply chain and distribution businesses operating in Cambodia.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcnp5cXZINUx5bU5RQTJQM2xCYTd0SmptNHY5azBZbk9mUlNnOG5sdzFic1pvdzdqR1RoSFpoeFhyX1hsR1lWcFprTFN0VHhuM1ZFenYyelY4b0xHWUVhVUplcUgwdGZpbURXeFp1V3lOVE5kek5mQUxkZnFkUURxdjhfZ3ozQ2lNMTl1TXBtbkFZMXVYUFZxaDE5S2VKZ3FUdWNxQUY0UUpXc1UxUE4xZ3prMA?oc=5",
+     "source": "Khmer Times",
+     "published": "2026-12-30T17:22:57+00:00"
+    },
+    {
+     "id": "5e176c931d",
+     "headline": "Cambodia-China Bilateral Trade Crosses $20 Billion",
+     "summary": "Bilateral trade between Cambodia and China surpassed $20 billion in the first eleven months of 2026, driven by infrastructure and manufacturing ties.",
+     "why": "Macro trade volume indicator for cross-border operations.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaFZHMUszeDZsYmExYkVQNEJUMjg0ZjdsZDNsM3lpbE13bFN0WHNEd1pNc0VDYUxuc3M4OGk2U3pNSS1OODBMZjN3NEFTRWZVX0lZdU9qUzJXRHZHTUxTNHpHNGdOal9TVlBKMzFHZ3RaZXBBOFBwMEFERXpXckhFT2VfOTU1NUpBNzM4aGF1Y0QwSlQxR2d5RDd4MURaNmR3WXhkN3dqUkdwdzh2Qk0ya2lMVQ?oc=5",
+     "source": "Construction & Property News",
+     "published": "2026-12-29T00:45:38+00:00"
+    }
+   ]
+  },
+  {
+   "id": "food",
+   "title": "Food & F&B",
+   "kicker": "Food",
+   "intro": "Global consumer shifts, supply trends, and food tech adjustments.",
+   "stories": [
+    {
+     "id": "42d9e259f2",
+     "headline": "Douyin Orders for Asian Restaurants Surge",
+     "summary": "Orders for Japanese and Korean restaurants on China's Douyin platform rose 115 percent in December.",
+     "why": "Consumer spending patterns and digital marketing traction across the Chinese market.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRi1GcXcxU2tfTnZMTWxxMkduZmFkeWhyS3ZSVi0yamNjeVkyek9peTZibGI4eU11dWh4dm91bEVnVXRVYTVUa0FhUUdJQktPbGhlN3BRWXZ1RHM5Y0NlNlIzM1RuaURGQ2lhNzJwckZKal9MaE9BN2JtdTVKSnlzVnQ3eHVQaW03dlJLY2EyWjJwcXN2SFliMWlVdWxNOVlrUGxVTnFyOTRwMnZRaC1TSkE5M3Z3MW9lOUE4VGE3ejkwbC14QVHSAcsBQVVfeXFMTTFFaG5GNVFnaTc5VFZUZFhxM0lLTGtJdVpENVRyN0ZVVWxnck5aaGowbGEwcW1Eb2IyU3dFOFRORWZFYmpaSWFLSFRwRnc5MXNrMEpSR2F2TGhLN1MydTZNRVZsSHAtQWVza1FnSDloSDJnblhLaVhMeExkQUppRjBWUXNXQ2lVN0d0OGFldmt6bjJzdjNOQ0t0eGpsNVFGaE0zbHNYemVmUHowSjdOUDZabFdlT0wtaXpLZTZtUEFpRUJ3Vm82M1VPTmc?oc=5",
+     "source": "Vinetur",
+     "published": "2026-12-30T19:06:18+00:00"
+    },
+    {
+     "id": "f6f9063ec8",
+     "headline": "Foodtech Pivots Toward Margins and Health",
+     "summary": "Investment capital in foodtech is shifting away from system reinvention toward companies focusing on margin improvement and human health.",
+     "why": "Broader investor sentiment shift toward operational profitability over hype in food supply chains.",
+     "deep_dive": "",
+     "url": "https://agfundernews.com/self-gras-glp-1s-fermenters-on-the-cheap-and-growing-pains-foodtechs-wild-year",
+     "source": "AgFunderNews",
+     "published": "2026-12-28T01:09:24+00:00"
+    },
+    {
+     "id": "9af46dc588",
+     "headline": "Korean Restaurants Face Margin Pressures",
+     "summary": "Despite the global surge in K-food popularity, Korean dining establishments are closing in high numbers due to mounting operational costs.",
+     "why": "A stark reminder of margin compression risks in food service retail despite top-line demand.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQUV6QWZZT1o0ZFM3Ui1GU2tVUnM2OGlta0dKRzBxRGJPSDAtV1dsbGIwTkVhaGxBTXk1RnVUd2hjM0tBWjN1cDBQbEhqX0duVmpxWGk2cXVfLWQyYloxeWxSWlRhTkZZOG5JSVREQkF3eHkycmZUWDBNRXZSQjhwV1BCYlVqUnF2bnFLTXFhQW5qT1VlOFp5WUktcF9IMlVFcDFMa1pQend1RWRlZHR1LXFTdDJqYmh0QWctN2RCOA?oc=5",
+     "source": "Kursiv Media",
+     "published": "2026-12-30T20:02:23+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI",
+   "kicker": "Artificial Intelligence",
+   "intro": "Major model code breaches, agent security, and developer ecosystem movements.",
+   "stories": [
+    {
+     "id": "c41505fbe5",
+     "headline": "Hackers Steal Google Gemini Model Code",
+     "summary": "Google filed an SEC Form 8K warning of a material cybersecurity incident after hackers stole source code for Gemini 4 Hydrogen and Carbon models during a Christmas cyberattack.",
+     "why": "Massive enterprise security breach involving top-tier foundational AI model codebases.",
+     "deep_dive": "An attacker exploited employee credential vulnerabilities to compromise a Google testing environment on December 24 and 25, lifting code from two advanced Gemini 4 variants. While Google reports no model tampering or user data exposure, the incident underscores the extreme value and target profile of core model codebases.",
+     "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPMzlWaUF4NlphS3JKWnczalRkV3A3X1pKVEpZOG5mQVIzbGVwNTdEaHh6U3hoUGhMLWFPTndRdl9EQjRLZThNVC1xRXRPMEZOUzlRS3B1anhwZ2xkZ0QtUVZMaHJ2UndxckFVMTl1ZHhnTXNRUjkwaU41UjFtUlM0NmJwQm5fTVdOUFBsUHFMWktOWk1XeTdGdWpjT1pVdlEyV29uUXdTN1VZTjNtRjBUNm1ZTVRVd0xHTzMtQ2hSWWRxSlJLYXlxbGdveVNQTEhwazJESldUWHJhZnZBOGFEc0w5eXNpUUpMdHk0OVVaQWl1OTF5VGJ6Z1FGM0J4UEZ0Mi1LaTgzUGtmNXBGVVVBRGVHYkFUQTAzck13MlRMcWYwSlhOZ0pyZlotdGlZU2MwbF84UFQtTkpfeHNLZDlueXpET0N6QVBjakE?oc=5",
+     "source": "Tom's Hardware",
+     "published": "2026-12-30T11:00:00+00:00"
+    },
+    {
+     "id": "5461d7f055",
+     "headline": "SpaceX Secretly Used Anthropic to Train Grok",
+     "summary": "Reports indicate SpaceX secretly used Anthropic's models to train Grok for over a year before being cut off and resorting to personal accounts.",
+     "why": "Fascinating look at proprietary frontier model distillation tactics across competing AI labs.",
+     "deep_dive": "",
+     "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+     "source": "The Decoder",
+     "published": "2026-12-30T17:35:15+00:00"
+    },
+    {
+     "id": "932ab6afe6",
+     "headline": "ByteDance Launches SeedWorld 4D Model",
+     "summary": "ByteDance has released SeedWorld, a programmable world model capable of generating interactive 4D worlds complete with physics, long-term memory, and sound controlled via multimodal inputs.",
+     "why": "Cutting-edge advancement in simulation and world-modeling architectures out of China.",
+     "deep_dive": "SeedWorld generates fully interactive 4D environments with native physics engines and persistence, allowing users to direct agents and objects via voice or text. Such programmable simulation environments point toward advanced training grounds for autonomous systems.",
+     "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
+     "source": "The Decoder",
+     "published": "2026-12-30T14:46:24+00:00"
+    },
+    {
+     "id": "3ec2e46401",
+     "headline": "South Korea Issues Guidelines to Hang Up on AI Agents",
+     "summary": "South Korea issued emergency guidelines permitting government employees to hang up on automated AI calling agents as adoption surges rapidly.",
+     "why": "Early regulatory and operational friction points as conversational voice AI agents hit public infrastructure at scale.",
+     "deep_dive": "",
+     "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+     "source": "The Decoder",
+     "published": "2026-12-30T16:38:56+00:00"
+    }
+   ]
+  },
+  {
+   "id": "singapore",
+   "title": "Singapore",
+   "kicker": "🇸🇬 CNA",
+   "intro": "Policy updates, data security incidents, and economic indicators.",
+   "stories": [
+    {
+     "id": "8439b1bd61",
+     "headline": "NHG Health Data Breach Exposes 246,000 Healthier SG Records",
+     "summary": "Further investigations into the NHG Health cyber incident revealed that Healthier SG screening information for 246,000 individuals was accessed alongside broader customer CRM records.",
+     "why": " Major local data breach involving sensitive health infrastructure records.",
+     "deep_dive": "",
+     "url": "https://www.channelnewsasia.com/singapore/nhg-health-cybersecurity-incident-data-breach-6742701",
+     "source": "CNA Singapore",
+     "published": "2026-12-30T09:00:00+00:00"
+    },
+    {
+     "id": "12baa75e21",
+     "headline": "Maybank Singapore Hit by Authentication Flaws",
+     "summary": "Authorities confirmed that authentication weaknesses in Maybank Singapore's systems enabled an unauthorized cyberattacker to execute fraudulent transactions.",
+     "why": "Critical banking cybersecurity failure highlighting authentication vulnerabilities in regional financial institutions.",
+     "deep_dive": "",
+     "url": "https://www.channelnewsasia.com/singapore/maybank-cyberattack-weaknesses-authentication-process-csa-mas-6743336",
+     "source": "CNA Singapore",
+     "published": "2026-12-30T15:25:00+00:00"
+    },
+    {
+     "id": "b32e69265e",
+     "headline": "SPF E-Services Hit by Cybersecurity Incident",
+     "summary": "Two Singapore Police Force electronic services experienced a security breach, compromising personal details of over 200 people.",
+     "why": "Continued spotlight on public sector and critical digital service threat vectors.",
+     "deep_dive": "",
+     "url": "https://www.channelnewsasia.com/singapore/spf-e-services-cybersecurity-incident-personal-information-6743491",
+     "source": "CNA Singapore",
+     "published": "2026-12-30T15:57:00+00:00"
+    },
+    {
+     "id": "a52b4cdff4",
+     "headline": "NTUC Health Profiles Exposed in Security Breach",
+     "summary": "Personal information including NRIC numbers and phone numbers for roughly 4,000 NTUC Health profiles was potentially exposed in a separate cyber incident.",
+     "why": "Another data privacy breach compounding local corporate security concerns.",
+     "deep_dive": "",
+     "url": "https://www.channelnewsasia.com/singapore/ntuc-health-nursing-homes-data-breach-cybersecurity-6742681",
+     "source": "CNA Singapore",
+     "published": "2026-12-30T07:54:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "title": "Business & Markets",
+   "kicker": "Money",
+   "intro": "US and Asian stock market movements, Fed minutes, and economic headwinds.",
+   "stories": [
+    {
+     "id": "5cdc83649f",
+     "headline": "US Stocks Slide on Federal Reserve Rate Hike Signals",
+     "summary": "Wall Street equities fell sharply as minutes from the Federal Reserve's December meeting confirmed policymakers' concerns that inflation progress has stalled, pointing to further rate hikes.",
+     "why": "Direct read on US monetary policy direction and broad equity market sentiment.",
+     "deep_dive": "",
+     "url": "https://www.wsj.com/finance/investing/u-s-stocks-extend-losses-as-hopes-of-year-end-rally-fade-b7d1531b?mod=rss_markets_main",
+     "source": "WSJ Markets",
+     "published": "2026-12-30T22:01:00+00:00"
+    },
+    {
+     "id": "a75c547247",
+     "headline": "Asian Stocks Mixed Ahead of Fed Guidance",
+     "summary": "Asian markets traded mixed in holiday-thinned sessions as regional investors awaited definitive US central bank minutes.",
+     "why": "Regional capital market barometer affecting Asian equities and currency stability.",
+     "deep_dive": "",
+     "url": "https://www.wsj.com/finance/stocks/asian-stocks-mixed-amid-light-trading-ahead-of-fed-minutes-9a8e16c3?mod=rss_markets_main",
+     "source": "WSJ Markets",
+     "published": "2026-12-30T06:09:00+00:00"
+    },
+    {
+     "id": "1cbbdb35df",
+     "headline": "Asian Indices Split Ahead of Chip Curbs",
+     "summary": "Asian tech stocks experienced mixed momentum with regional bourses splitting as traders weighed impending semiconductor export restrictions.",
+     "why": "Direct tech sector and supply chain exposure across Asian markets.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNc3BFYUJ1LTFCb0w0elhfSVlHMzlWRFNoTUxQNDdFVFlLNERkMl9YakVRLTkyYnMzWUNQZ0htMXBudnA0SEYxdnRuRUV6UGdpU2huVlJxblhydGZGZkMxSGl0NEpLLWtLbEVCa1p2eHF6a0ItUUMxWGIwZHE1QkI3Y01LODlEUm41SkVXVW03N2k5bXdCZkdScU1VVGJzS3hoSm5ZOGlqMGphVVFTbHpVSGVpaks4YzQ0SUktdU8zLWV5cFk?oc=5",
+     "source": "JournalArta",
+     "published": "2026-12-30T07:43:53+00:00"
+    }
+   ]
+  },
+  {
+   "id": "sports",
+   "title": "Sport",
+   "kicker": "Sport",
+   "intro": "NHL matchups, club updates, and hockey notes.",
+   "stories": [
+    {
+     "id": "12fb0d237a",
+     "headline": "Canucks Host Kraken to Close Out 2026",
+     "summary": "The Vancouver Canucks face the Seattle Kraken at home in their final game of 2026 looking to snap a brutal stretch of form.",
+     "why": "Game day for the long-suffering Vancouver Canucks.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4yUmJGMjIyQUVydkdaZFBrdnFOTlVvSXdnUEZNVUxOLTNzdDRwZFhSWDhGeVdyQ0pjYUlKVW5pOUw5cHZWU2VYSW1kM2NTQ01UeEhmM0VZbUtmR2pDeU5jS2dDYVF1UkJ4TnNTSHRDdnJKdGdLMVF3eW9lLWdwdw?oc=5",
+     "source": "Covers.com",
+     "published": "2026-12-30T17:45:00+00:00"
+    },
+    {
+     "id": "3886f3787b",
+     "headline": "Canucks Prospects Shine at World Juniors",
+     "summary": "Top Vancouver prospects are turning heads and dominating the ice for Team Canada at the World Junior Championships.",
+     "why": "A rare bright spot for the franchise's long-term talent pipeline.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQX2t6UHB5UnBRcFR0bzRvWDRqREtQc2dyakFnWjMwTFZ2eW4tbC1RMDAyZ2Jqdm11aUhFQUxyNWRMOW1rT3loMjhQMks5ak1kdGN2UEpmd2EwY3pKeGNqbExtWEdEbmozRldYUkdYY2ItMmxwbXpYMDJqaWFyNW1VeHdGd29RU3M0Z0UyekFiX0hmRUhOUDZmZDZ2OWU?oc=5",
+     "source": "Daily Hive",
+     "published": "2026-12-30T18:16:00+00:00"
+    },
+    {
+     "id": "ada5313987",
+     "headline": "Premier League Contenders and Kit Rivalries",
+     "summary": "Analysis of surprise Premier League Champions League contenders highlights the evolving competitive landscape heading into the new year.",
+     "why": "General top-flight European football tracking.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQVdOaVlXVHB4eDBDcDF5RGR6Y2w3VHdCVE0tcUNnYXlYajNKamhLVm8tNENWMkxBTVBrUnFkVE1WNkRVQVFXbWN3bElvaWY2WU1tdHFteTJJM1luX096alVjTnpTeUV4SjZndVFDenlPa1RzUFlRem1ESzVlU1Zab0hKSEtqelo0TkNCY193?oc=5",
+     "source": "The New York Times",
+     "published": "2026-12-30T12:08:14+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fitness",
+   "title": "Run & Train",
+   "kicker": "Fitness",
+   "intro": "Endurance gear releases, footwear brand movements, and training tech.",
+   "stories": [
+    {
+     "id": "94a98c05e4",
+     "headline": "Jaylen Brown Signs Multi-Year Deal with ANTA",
+     "summary": "NBA champion Jaylen Brown has inked a multi-year partnership with Chinese sportswear giant ANTA to expand its global footprint.",
+     "why": "Major endorsement move by a leading Chinese athletic brand competing globally.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxNeGxDdEx6TnduNmhZb2tGWW5WN0VHSmJ1dEh3V040aEV4SXRTMnNreDVGUWZIc0dfSmwyR01COVJmYVRfVXFfbFkza3ZCc2dIMVVnMTRhUmFYOFNTOWd3RlVSZ3M4bXpnNlQ0ZExkanpDLW13b192WWtNMlJYLV83OU5iQi1PbkJZZjd1a0tIYm1rNHdjUWMtTGxOZVBtc3U2QWJvNGFFQWRxVjlwQ3lGeUpzVDQ0RF81bGxPLURia1l3Q3pwWmp2RzhqX0hwSEZBRmNKUkp6bVZzQWZtZDlPbGJDQjAtUzhlYTRHaVVGZGViWEw3ajR2cFpWdWdDTVI5bVdFdXlnVmVyQllzNXZHVEdFQzVVNC1idlR3M21DYy1LTUVPd0NHRklJTk0tZWJjNTM3eDhBNEkyNmxCdzBzaXU1WjRibXdsTmRhMmtEUEZLWUFnMDZlcVJ6TW5lYkpiWjhZeXhPa2pLelc2ajF3QV9wMmVtRlFRdmVhS1lHNmxOd9IBhwNBVV95cUxOZ2pDZExXbGhfU2taM1dGQ2N4cW9SazZTelhzbGxpWWVybi1fUlVMRG5Ob0tVM0tTZU1tV0ItR0tibEM4ZTVLNXhVTEdKTllNNFpYc0RLU25PUngyNDBNOUFrNVFBdmNVZ0FLc3YzWVBoRF92Yk9IMGh3UFZVcWdBRHVadE9QZWR3bFhLTWI3UUJrLUZTcFVLWkhqelVTdXNIMFUtQTFLMk9odWNmb04zZWlFemVjdjNVeGxLQkFLVlFJQkNCSjB3MW5ZUDRjZHVkaGM0anZPMFFoNTVJUkY2U3lmMzl5a2tnYWxvZ3kwYlhxdExaR0h1MERrQmdTS2hoQjBLbElQT3lMY25hbTlzMTZiTkJJcjhheG1UQjFObF9sYUFFZGFtOVRMb21BVWliUXMwaEg5SHFkOW42Z0NfRFRlMGRub0FJN29MRHdIbHA1NnpOR0V2RWVYV2xBdGJvY01sandDME5EcWNyYmRXVjdZOW4zZjFMOVlrNEJLWkh6YzZsMlVN?oc=5",
+     "source": "The Times of India",
+     "published": "2026-12-30T16:30:00+00:00"
+    },
+    {
+     "id": "ffd0a3e616",
+     "headline": "Nike Unveils Apex Carbon-Plated Marathon Shoe",
+     "summary": "Nike announced the Apex, a new zero-drop, carbon-plated marathon racing shoe priced at 350 euros.",
+     "why": "New benchmark release in elite carbon-plated marathon footwear.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOTJkbks2b19mc1dLeGlLYWZUQTBpeTk2N2UxRDFYLVRySXZnYVBWU0RLLXdHZVRFU1hWN2syVE1xSzNzbkRwV1o2ajdPWTlLenpnTTB4V2FHQWh0MUhiZnpmb3ZqelZESlVHNng5S1RKOFpHR010X21GMnpxQllPbjhRZTFyZTktX2VuQzRkRQ?oc=5",
+     "source": "https://trailrunningspain.com/",
+     "published": "2026-12-29T16:16:35+00:00"
+    },
+    {
+     "id": "b88aca93a0",
+     "headline": "Mizuno Hyperwarp Pure 2 Reviewed",
+     "summary": "Gear reviewers highlight the Mizuno Hyperwarp Pure 2 as a standout option for unfiltered, high-performance running feel.",
+     "why": "Updates on high-end running shoe options and performance tech.",
+     "deep_dive": "",
+     "url": "https://believeintherun.com/shoe-reviews/mizuno-hyperwarp-pure-2-review/",
+     "source": "Believe in the Run",
+     "published": "2026-12-30T13:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "offduty",
+   "title": "Off Duty",
+   "kicker": "Films, Games & Travel",
+   "intro": "Marvel cinematic universe continuity updates and major sci-fi franchise moves.",
+   "stories": [
+    {
+     "id": "806dedc41e",
+     "headline": "Marvel Developing Official MCU Canon Map",
+     "summary": "Marvel Studios is officially building a comprehensive canon map database to help screenwriters navigate massive continuity ahead of the Avengers: Secret Wars reboot.",
+     "why": "Fascinating behind-the-scenes look at managing complex narrative databases and continuity systems at scale.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5GZnF0dVV5T3FFSlVIN2dvS2pVcF9BczQtSmFFUFJpZ1hCZkV0a1luZlNvN3RJUTBPa09VT09BMDFSbWFyZzlGV1lkdzBUVEpOUzZEbUV1MFZ6aFZ2MmtVVzE5UHZ4eXg0X2FxTGVFMA?oc=5",
+     "source": "MovieWeb",
+     "published": "2026-12-30T20:57:08+00:00"
+    },
+    {
+     "id": "9bcdf9989f",
+     "headline": "Marvel Introduces 4DX 'Doom Mode' for Doomsday",
+     "summary": "Marvel is leaning hard into theatrical experiences with a specialized 4DX Doom Mode format for Avengers: Doomsday screenings.",
+     "why": "Pop culture and franchise entertainment tracking.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBneE9maWdyTDFGSzRDMTYwcFVBYnBVNDFKMGRTQS1PTFBhUFYzTkxfWW90THFEWko1WHBFWnZEU2tFVUdPclMxM19PZUJPV0sxZXR0Z0pYdE9McEhoSDltNTBOV0doNHFrYmgtMS1iMnc4VlRHRUxUdw?oc=5",
+     "source": "FandomWire",
+     "published": "2026-12-30T20:42:59+00:00"
+    }
+   ]
+  }
+ ],
+ "editor_model": "gemini-2.5-flash",
+ "date": "2026-12-31",
+ "date_label": "Thursday 31 December 2026",
+ "edition_name": "The Morning Edition",
+ "tagline": "Nick's daily read: EV, diamonds, business, food, AI, sport",
+ "goatcounter": "",
+ "generated_label": "31 Dec 05:11 +07",
+ "data": {
+  "sports": [],
+  "weather": [
+   {
+    "name": "Phnom Penh",
+    "hi": 32,
+    "lo": 23,
+    "rain": 0,
+    "label": "Cloudy",
+    "icon": "☁️"
+   },
+   {
+    "name": "Singapore",
+    "hi": 29,
+    "lo": 24,
+    "rain": 100,
+    "label": "Thunderstorms",
+    "icon": "⛈️"
+   },
+   {
+    "name": "Vancouver",
+    "hi": 9,
+    "lo": 4,
+    "rain": 73,
+    "label": "Rain",
+    "icon": "🌧️"
+   }
+  ],
+  "crypto": [
+   {
+    "label": "BTC",
+    "price": 49053,
+    "change": 2.02
+   },
+   {
+    "label": "ETH",
+    "price": 1572.84,
+    "change": 2.25
+   }
+  ],
+  "fx": [
+   {
+    "label": "USD/SGD",
+    "price": 1.300448
+   },
+   {
+    "label": "SGD/USD",
+    "price": 0.7689657717955658
+   },
+   {
+    "label": "USD/KHR",
+    "price": 4081.471183
+   }
+  ],
+  "indices": [],
+  "podcasts": [
+   {
+    "show": "The Journal (WSJ)",
+    "title": "Wars, AI and the Knicks: Looking Back on 2026",
+    "url": "https://video-api.wsj.com/podcast/rss/wsj/the-journal",
+    "summary": "From Venezuela and Iran to the AI boom and its backlash, host Ryan Knutson looks back on the stories that defined 2026, along with a few that brought some joy. Thank you for listening this year, for sending us your thoughts and questions…",
+    "date": "2026-12-29"
+   },
+   {
+    "show": "Business Daily (BBC)",
+    "title": "Founders: How I learnt about money",
+    "url": "http://www.bbc.co.uk/programmes/w3ct98t3",
+    "summary": "Leanna Byrne and Bisi Adebayo look back on some of our best interviews from Business Daily: Founders and find out how they learnt about money Among the business people giving us their experiences are John Catsimatidis, the businessman…",
+    "date": "2026-12-29"
+   }
+  ],
+  "headlines": [
+   {
+    "outlet": "Wall Street Journal",
+    "items": [
+     {
+      "title": "The Man Trying to Fix Gucci Says Its Biggest Customers Are ‘Crazy’",
+      "url": "https://www.wsj.com/business/retail/the-man-trying-to-fix-gucci-says-its-biggest-customers-are-crazy-4e48b66d?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "Snap to Pay Up to $500 Million to Settle Teen-Addiction Suits",
+      "url": "https://www.wsj.com/tech/snap-to-pay-up-to-500-million-to-settle-teen-addiction-suits-254c9c16?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "Australian Startup Eudaemon Seeks $12 Million to Enter $15 Billion Condom Market",
+      "url": "https://www.wsj.com/pro/venture-capital/australian-startup-eudaemon-seeks-12-million-to-enter-15-billion-condom-market-ab1a907c?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "Why Putin, Trump and Zelensky Are All Trying to Win Elon Musk’s Favor",
+      "url": "https://www.wsj.com/articles/why-putin-trump-and-zelensky-are-all-trying-to-win-elon-musks-favor-7b9995ea?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "America’s Car Dealers Have Finally Run Into a Negotiator They Can’t Wear Down",
+      "url": "https://www.wsj.com/business/retail/americas-car-dealers-have-finally-run-into-a-negotiator-they-cant-wear-down-172b8bab?mod=pls_whats_news_us_business_f"
+     }
+    ]
+   },
+   {
+    "outlet": "New York Times",
+    "items": [
+     {
+      "title": "Hyundai and Kia to Pay $80 Million Settlement Over Fire-Prone Engines",
+      "url": "https://www.nytimes.com/2026/12/30/automobiles/kia-hyundai-settlement-engine-fire-risk.html"
+     },
+     {
+      "title": "Fed Officials Said Progress on Taming Inflation Had ‘Stalled’",
+      "url": "https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html"
+     },
+     {
+      "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+     },
+     {
+      "title": "Snap Will Pay $350 Million and Change Snapchat App Over Social Media Addiction Claims",
+      "url": "https://www.nytimes.com/2026/12/30/technology/snapchat-child-safety-claims-penalties.html"
+     },
+     {
+      "title": "The Fed, A.I. and Other Big Questions for 2027",
+      "url": "https://www.nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html"
+     }
+    ]
+   },
+   {
+    "outlet": "CNBC",
+    "items": [
+     {
+      "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+      "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
+     },
+     {
+      "title": "Restaurant bankruptcies hit record high in 2026",
+      "url": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html"
+     },
+     {
+      "title": "Google says the Gemini hack was material. It hasn’t said why",
+      "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html"
+     },
+     {
+      "title": "Prediction market traders are split on rate outlook for 2027",
+      "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html"
+     },
+     {
+      "title": "How Trump is wielding Venezuela's oil to push for regime change in Cuba",
+      "url": "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html"
+     }
+    ]
+   },
+   {
+    "outlet": "CNA",
+    "items": [
+     {
+      "title": "After weeks of speculation, NSA identifies vulnerable cryptographic algorithms",
+      "url": "https://www.channelnewsasia.com/business/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-6743811"
+     },
+     {
+      "title": "Kering CEO apologises after describing top Gucci customers as ‘cows to be milked’",
+      "url": "https://www.channelnewsasia.com/luxury/obsessions/gucci-kering-ceo-luca-de-meo-apology-6743781"
+     },
+     {
+      "title": "Domyn leads Italy's bid to host EU AI gigafactory",
+      "url": "https://www.channelnewsasia.com/business/domyn-leads-italys-bid-host-eu-ai-gigafactory-6743711"
+     },
+     {
+      "title": "Spain's football federation says it suffered a cyberattack",
+      "url": "https://www.channelnewsasia.com/business/spains-football-federation-says-it-suffered-cyberattack-6743701"
+     },
+     {
+      "title": "Exclusive-Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
+      "url": "https://www.channelnewsasia.com/business/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-source-says-6743631"
+     }
+    ]
+   }
+  ]
+ },
+ "health": {
+  "ok": 90,
+  "failed": {
+   "data:indices": "indices BZ=F: not enough data"
+  }
+ },
+ "stats": {
+  "candidates": 253,
+  "sources_ok": 90
+ }
+}
