@@ -181,7 +181,7 @@ sections:
     keywords:
       high: ["stocks", "wall street", "s&p", "nasdaq", "dow", "nyse", "earnings", "fed", "federal reserve", "economy",
              "hang seng", "china stocks", "merger", "acquisition", "ipo", "tariff", "interest rate",
-             "bitcoin", "btc", "ethereum", "crypto", "biggest movers", "top gainers", "shares jump", "shares fall"]
+             "bitcoin", "btc", "ethereum", " eth ", "crypto", "biggest movers", "top gainers", "shares jump", "shares fall"]
       normal: ["oil", "inflation", "dollar", "yuan", "bond", "jobs", "gdp", "alibaba", "tencent", "nvidia", "apple",
                "tesla", "microsoft", "amazon", "bank", "deal", "layoffs", "singapore", "asia", "etf", "stablecoin"]
     sources:
@@ -193,7 +193,7 @@ sections:
       - {type: rss, name: "Business Times SG", url: "https://www.businesstimes.com.sg/rss/companies-markets", weight: 1.2}
       - {type: gnews, q: "stock market today Dow S&P 500 Nasdaq", weight: 1.4}
       - {type: gnews, q: "stocks biggest movers shares", weight: 1.3}
-      - {type: gnews, q: "Bitcoin OR Ethereum price market", weight: 1.4}
+      - {type: gnews, q: "Bitcoin OR Ethereum OR ETH price market", weight: 1.4}
       - {type: gnews, q: "China stocks OR Hang Seng today", weight: 1.2}
       - {type: gnews, q: "Asia markets economy", weight: 1.0}
 
@@ -219,7 +219,7 @@ sections:
     max_age_hours: 120
     max_candidates: 20
     keywords:
-      high: ["running shoe", "running shoes", "super shoe", "li-ning", "li ning", "anta", "xtep", "361", "qiaodan", "bmai",
+      high: ["running shoe", "running shoes", "super shoe", "li-ning", "li ning", "anta", "xtep", "361", "qiaodan", "bmai", "xiaonian",
              "nike", "adidas", "asics", "strength training", "marathon"]
       normal: ["review", "launch", "carbon plate", "foam", "hoka", "on running", "saucony", "puma", "gear", "half marathon", "gym"]
     sources:
@@ -228,6 +228,7 @@ sections:
       - {type: gnews, q: "Anta running shoes", weight: 1.8}
       - {type: gnews, q: "Xtep running shoes", weight: 1.8}
       - {type: gnews, q: "\"361 Degrees\" running shoes", weight: 1.8}
+      - {type: gnews, q: "Xiaonian running shoes", weight: 1.8}
       - {type: gnews, q: "Nike OR Adidas OR Asics running shoe", weight: 1.4}
       - {type: gnews, q: "Chinese running brand shoes", weight: 1.5}
       - {type: gnews, q: "strength training research runners", weight: 1.1}
