@@ -110,6 +110,7 @@ sections:
       - {type: gnews, q: "Singapore companies expand Cambodia OR Southeast Asia", weight: 1.3}
       - {type: rss, name: "CNA Business", url: "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6936", weight: 1.0}
       - {type: rss, name: "Straits Times Business", url: "https://www.straitstimes.com/news/business/rss.xml", weight: 1.0}
+      - {type: rss, name: "Cambodia Investment Review", url: "https://cambodiainvestmentreview.com/feed/", weight: 1.3}
 
   - id: food
     title: "Food & F&B"
@@ -126,26 +127,35 @@ sections:
       - {type: gnews, q: "new food product launch trend", weight: 1.0}
       - {type: gnews, q: "Cambodia food OR restaurant industry", weight: 1.3}
       - {type: rss, name: "Green Queen", url: "https://www.greenqueen.com.hk/feed/", weight: 1.1}
-      - {type: rss, name: "AgFunderNews", url: "https://agfundernews.com/feed", weight: 1.0}
-      - {type: rss, name: "Food Dive", url: "https://www.fooddive.com/feeds/news/", weight: 0.9}
+      - {type: rss, name: "FoodNavigator-Asia", url: "https://www.foodnavigator-asia.com/arc/outboundfeeds/rss/", weight: 1.1}
 
   - id: ai
     title: "AI"
-    kicker: "Artificial Intelligence"
-    max_age_hours: 36
-    max_candidates: 35
+    kicker: "Models & Tools"
+    max_age_hours: 30
+    max_candidates: 20
     keywords:
-      high: ["claude", "anthropic", "openai", "gpt", "gemini", "llm", "agent", "agents", "model", "launch", "release", "open-source", "funding"]
-      normal: ["nvidia", "deepseek", "qwen", "mistral", "llama", "automation", "startup", "raises", "valuation", "chip", "inference", "copilot", "robot"]
+      high: ["claude", "anthropic", "openai", "gpt", "gemini", "llm", "agent", "agents", "model", "launch", "release", "open-source"]
+      normal: ["deepseek", "qwen", "mistral", "llama", "automation", "inference", "copilot", "robot", "benchmark", "coding"]
     sources:
       - {type: hn, min_points: 80, weight: 1.2}
       - {type: rss, name: "Simon Willison", url: "https://simonwillison.net/atom/everything/", weight: 1.3}
-      - {type: rss, name: "The Decoder", url: "https://the-decoder.com/feed/", weight: 1.2}
-      - {type: rss, name: "TechCrunch AI", url: "https://techcrunch.com/category/artificial-intelligence/feed/", weight: 1.1}
-      - {type: rss, name: "OpenAI", url: "https://openai.com/news/rss.xml", weight: 1.2}
-      - {type: rss, name: "Google AI", url: "https://blog.google/technology/ai/rss/", weight: 1.0}
-      - {type: gnews, q: "AI startup funding round", weight: 1.0}
+      - {type: rss, name: "The Decoder", url: "https://the-decoder.com/feed/", weight: 1.1}
       - {type: gnews, q: "Anthropic OR OpenAI OR Google Gemini new model", weight: 1.2}
+
+  - id: ai_business
+    title: "AI Business"
+    kicker: "Deals & Asia"
+    max_age_hours: 48
+    max_candidates: 15
+    keywords:
+      high: ["funding", "raises", "valuation", "acquisition", "ipo", "southeast asia", "singapore", "cambodia", "asean"]
+      normal: ["nvidia", "chip", "data centre", "data center", "startup", "investment", "revenue", "enterprise", "china", "indonesia", "vietnam", "malaysia", "thailand"]
+    sources:
+      - {type: rss, name: "TechCrunch AI", url: "https://techcrunch.com/category/artificial-intelligence/feed/", weight: 1.1}
+      - {type: rss, name: "e27", url: "https://e27.co/feed/", weight: 1.1}
+      - {type: gnews, q: "AI startup funding round", weight: 1.0}
+      - {type: gnews, q: "AI Southeast Asia OR Singapore investment", weight: 1.3}
 
   - id: singapore
     title: "Singapore"
@@ -169,19 +179,21 @@ sections:
     max_age_hours: 30
     max_candidates: 30
     keywords:
-      high: ["stocks", "wall street", "s&p", "nasdaq", "dow", "earnings", "fed", "federal reserve", "economy",
-             "hang seng", "china stocks", "merger", "acquisition", "ipo", "tariff", "interest rate"]
+      high: ["stocks", "wall street", "s&p", "nasdaq", "dow", "nyse", "earnings", "fed", "federal reserve", "economy",
+             "hang seng", "china stocks", "merger", "acquisition", "ipo", "tariff", "interest rate",
+             "bitcoin", "btc", "ethereum", "crypto", "biggest movers", "top gainers", "shares jump", "shares fall"]
       normal: ["oil", "inflation", "dollar", "yuan", "bond", "jobs", "gdp", "alibaba", "tencent", "nvidia", "apple",
-               "tesla", "bank", "deal", "layoffs", "singapore", "asia", "bitcoin", "ethereum"]
+               "tesla", "microsoft", "amazon", "bank", "deal", "layoffs", "singapore", "asia", "etf", "stablecoin"]
     sources:
       - {type: rss, name: "WSJ Business", url: "https://feeds.content.dowjones.io/public/rss/WSJcomUSBusiness", weight: 1.4}
       - {type: rss, name: "WSJ Markets", url: "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain", weight: 1.4}
       - {type: rss, name: "NYT Business", url: "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml", weight: 1.3}
-      - {type: rss, name: "CNBC Business", url: "https://www.cnbc.com/id/10001147/device/rss/rss.html", weight: 1.3}
       - {type: rss, name: "CNBC Markets", url: "https://www.cnbc.com/id/20910258/device/rss/rss.html", weight: 1.3}
       - {type: rss, name: "CNA Business", url: "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6936", weight: 1.3}
-      - {type: gnews, q: "site:wsj.com business OR markets", weight: 1.2}
-      - {type: gnews, q: "Wall Street stocks today", weight: 1.1}
+      - {type: rss, name: "Business Times SG", url: "https://www.businesstimes.com.sg/rss/companies-markets", weight: 1.2}
+      - {type: gnews, q: "stock market today Dow S&P 500 Nasdaq", weight: 1.4}
+      - {type: gnews, q: "stocks biggest movers shares", weight: 1.3}
+      - {type: gnews, q: "Bitcoin OR Ethereum price market", weight: 1.4}
       - {type: gnews, q: "China stocks OR Hang Seng today", weight: 1.2}
       - {type: gnews, q: "Asia markets economy", weight: 1.0}
 
@@ -207,11 +219,16 @@ sections:
     max_age_hours: 120
     max_candidates: 20
     keywords:
-      high: ["running shoe", "running shoes", "super shoe", "li-ning", "li ning", "anta", "xtep", "361", "qiaodan", "bmai", "strength training", "marathon"]
-      normal: ["review", "launch", "carbon plate", "foam", "nike", "adidas", "asics", "hoka", "on running", "saucony", "puma", "gear", "half marathon", "gym"]
+      high: ["running shoe", "running shoes", "super shoe", "li-ning", "li ning", "anta", "xtep", "361", "qiaodan", "bmai",
+             "nike", "adidas", "asics", "strength training", "marathon"]
+      normal: ["review", "launch", "carbon plate", "foam", "hoka", "on running", "saucony", "puma", "gear", "half marathon", "gym"]
     sources:
       - {type: gnews, q: "new running shoes launch", weight: 1.3}
-      - {type: gnews, q: "Li-Ning OR Anta OR Xtep OR 361 running shoe", weight: 1.8}
+      - {type: gnews, q: "Li-Ning running shoes", weight: 1.8}
+      - {type: gnews, q: "Anta running shoes", weight: 1.8}
+      - {type: gnews, q: "Xtep running shoes", weight: 1.8}
+      - {type: gnews, q: "\"361 Degrees\" running shoes", weight: 1.8}
+      - {type: gnews, q: "Nike OR Adidas OR Asics running shoe", weight: 1.4}
       - {type: gnews, q: "Chinese running brand shoes", weight: 1.5}
       - {type: gnews, q: "strength training research runners", weight: 1.1}
       - {type: rss, name: "Believe in the Run", url: "https://believeintherun.com/feed/", weight: 1.2}
@@ -230,7 +247,6 @@ sections:
       - {type: gnews, q: "sci-fi movie OR series", weight: 1.2}
       - {type: gnews, q: "video game news biggest", weight: 0.9}
       - {type: gnews, q: "adventure travel running race destination", weight: 1.0}
-      - {type: rss, name: "/Film", url: "https://www.slashfilm.com/feed/", weight: 0.9}
 
 # Hard data panels (rendered directly; no editor needed).
 data:
