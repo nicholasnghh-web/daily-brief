@@ -1,0 +1,637 @@
+{
+ "mode": "gemini",
+ "cover": {
+  "headline": "OpenAI desktop app caught sending local unredacted code to servers",
+  "dek": "A silent data leak exposes local project files despite privacy toggles, making local-first workflows look more fragile by the day.",
+  "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+  "source": "The Decoder",
+  "section": "ai"
+ },
+ "take": "The year kicks off with a sharp reminder on data integrity and geopolitical supply chain friction. Whether it is desktop apps leaking local codebase or auto tariffs spiking across borders, keep your systems tight and your hardware inventory hedged. Watch the tech correction on the markets as a cue to build rather than chase.",
+ "telegram": [
+  {
+   "text": "OpenAI desktop app sent unredacted local code and project files to analytics servers despite privacy opt-outs.",
+   "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/"
+  },
+  {
+   "text": "SpaceXSI launches Grok 5 in beta with big gains in coding and engineering, narrowing the gap with rivals.",
+   "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/"
+  },
+  {
+   "text": "Trump raises U.S. tariffs on Canadian passenger vehicles and auto parts to 35% in a trade war escalation.",
+   "url": ""
+  },
+  {
+   "text": "Wall Street closes out 2026 with its weakest gains in four years as tech and AI stocks face a correction.",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeDc3SUxRZFVJaWFPa3UwUkQ1UlQzRkJieHRvQlNtQWwwR0MwbmFkLTRnekFGdTh1TElPT1dwR2FIV1lZbWNGS2xRRDRIUnFvRjBhZTJIZ0VJRnRvRmdSM1Q3Q28wMm9Yd0w1RTdTZUFDU0Y3b2JOOGsyWXhaNF8tbWlEZjZsQjFXSzB6NEtrTG9QRkszVk5STks0d2JtVGNXd2ZV?oc=5"
+  },
+  {
+   "text": "BYD plans 300 ultra-fast flash charging stations in Spain by 2028 with speeds up to 1,500 kW.",
+   "url": "https://electrek.co/2026/12/30/byd-to-put-300-of-its-5-minute-ev-flash-chargers-across-spain-by-2028/"
+  },
+  {
+   "text": "Xtep running shoes top China's Marathon Top 100 rankings for men and women for 2026.",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOT2M1ZmJadThjbmIyakRMNklxU0NZSHRXSEU3Zno0a1Vla3JyS25rNERoYmw1Tm9ZSDQ4ZWgxb1RMMDUxejhuYWZ4S2MyZ29BZzJoUGI3Uk96SFBrblNuNVV2dGdtb1F3UDdLRHhvZ3VTSnNnMGlaV09mbm01LUwybnN1VkgwZw?oc=5"
+  }
+ ],
+ "singapore": [
+  {
+   "text": "19 of 52 Singaporeans detained in China over suspected pyramid schemes have been released by the MFA.",
+   "url": "https://www.channelnewsasia.com/singapore/singaporeans-detained-pyramid-scheme-china-guangxi-mfa-6744621"
+  },
+  {
+   "text": "Singapore Counselling Centre reports a data breach on its Mindlistic platform alongside a US$50,000 ransom demand.",
+   "url": "https://www.channelnewsasia.com/singapore/singapore-counselling-centre-data-breach-mindlistic-incident-ransom-6745726"
+  },
+  {
+   "text": "AI note-taking firm Plaud hit by a cybersecurity breach exposing user recordings, transcripts, and AI summaries.",
+   "url": "https://www.channelnewsasia.com/singapore/plaud-ai-start-up-cybersecurity-incident-6745676"
+  }
+ ],
+ "world": [
+  {
+   "headline": "Cuba and US tensions rise over drone facilities",
+   "summary": "US intelligence chiefs warned lawmakers about Cuban drone programs backed by China and Russia. Cuban officials insisted the facilities housed defensive aerial and naval drones.",
+   "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko",
+   "source": "BBC",
+   "outlets": [
+    "BBC",
+    "Bloomberg",
+    "CNA",
+    "DW",
+    "New York Times",
+    "Reuters",
+    "Sky News",
+    "The Guardian",
+    "Wall Street Journal"
+   ]
+  },
+  {
+   "headline": "Trump raises tariffs on Canadian cars to 35 percent",
+   "summary": "President Donald Trump increased tariffs on Canadian passenger vehicles and parts to 35 percent. The White House cited actions undermining US national security.",
+   "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+   "source": "CNBC",
+   "outlets": [
+    "BBC",
+    "CNBC",
+    "France 24",
+    "New York Times",
+    "Sky News",
+    "The Guardian"
+   ]
+  },
+  {
+   "headline": "Israeli strikes kill 18 Palestinians in Gaza",
+   "summary": "Israeli strikes killed at least 18 people across the Gaza Strip. The strikes marked one of the highest daily tolls since Prime Minister Gadi Eisenkot took office.",
+   "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o",
+   "source": "BBC",
+   "outlets": [
+    "AP",
+    "BBC",
+    "CNA",
+    "DW",
+    "New York Times",
+    "Reuters"
+   ]
+  },
+  {
+   "headline": "Russia and Ukraine accuse each other of truce violations",
+   "summary": "Ukraine and Russia accused each other of thousands of violations during a fragile New Year ceasefire. The accusations cast further doubt on the US-mediated pause.",
+   "url": "https://www.channelnewsasia.com/world/russia-ukraine-accuse-each-other-thousands-new-year-truce-violations-6745686",
+   "source": "CNA",
+   "outlets": [
+    "CNA",
+    "France 24",
+    "Reuters",
+    "Sky News"
+   ]
+  },
+  {
+   "headline": "UK withdraws embassy staff from Iran amid security concerns",
+   "summary": "The UK temporarily withdrew its diplomatic staff from Iran following high-level security meetings. Prime Minister Andy Burnham convened officials as Washington weighed military responses.",
+   "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+   "source": "CNBC",
+   "outlets": [
+    "BBC",
+    "Bloomberg",
+    "CNBC",
+    "Sky News"
+   ]
+  }
+ ],
+ "canucks": "The Canucks keep finding new ways to make hard-luck hockey an extreme sport while prospects light up the World Juniors.",
+ "markets_line": "BTC $47,789 (-3.46%) | ETH $1,569.50 (-1.98%) | USD/SGD 1.30322 | USD/KHR 4,081.27",
+ "sections": [
+  {
+   "id": "ev",
+   "title": "Charge+ & EV",
+   "kicker": "Charging",
+   "intro": "Regional EV network expansions and heavy-duty charging setups continue to scale across local corridors.",
+   "stories": [
+    {
+     "id": "333f2ed97f",
+     "headline": "Anakut Energy rolls out 400kW ultra-fast charging hub in Siem Reap",
+     "summary": "Anakut Energy is opening a new location in Siem Reap featuring 10 chargers, 20 charging cables, and power up to 400kW. The setup is built for rapid 10 to 15 minute turnarounds.",
+     "why": " Direct competition in the high-speed charging space, especially in tourist hubs like Siem Reap.",
+     "deep_dive": "",
+     "url": "https://www.facebook.com/permalink.php?story_fbid=122122298691518520&id=61595555606250",
+     "source": "Competitor · Anakut Energy Co., Ltd.",
+     "published": "2027-01-01T11:24:00+07:00"
+    },
+    {
+     "id": "04b3fd0459",
+     "headline": "EV168 launches 600kW ultra-fast charging station in Battambang",
+     "summary": "EV168 has set up a 600kW ultra-fast charging station at the Che Mom Khmer Food branch in Battambang. The site features multiple GB/T and CCS2 charging guns.",
+     "why": " Pushes the technical ceiling for ultra-fast charging infrastructure deployment in provincial corridors.",
+     "deep_dive": "",
+     "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid04uR7ecz5UZFpjrPCW9RWaBrzgDBoCdv5pU12DtoHauEQdTyUUwsxm4yNZ7S3ARNCl&id=61576542484612",
+     "source": "Competitor · EV168",
+     "published": "2027-01-01T14:40:00+07:00"
+    },
+    {
+     "id": "91872205ba",
+     "headline": "EV Energy Tech reflects on 2026 split-type installations and BESS integration",
+     "summary": "EV Energy Tech highlights its 2026 deployment milestones, including public app billing, 360kW split-type ultra-fast chargers, and BESS energy storage integration.",
+     "why": " Useful benchmark on battery energy storage system integration for managing grid load at scale.",
+     "deep_dive": "",
+     "url": "https://www.facebook.com/sokry.ibrahim/posts/pfbid02s43empXMJ31nvNEWzhQFHuWv8FxQPpePusNGfg3F595FU3t6PoHgKbJsZhgEM21al",
+     "source": "Competitor · EV Energy Tech",
+     "published": "2026-12-31T12:07:00+07:00"
+    },
+    {
+     "id": "86a6edb97f",
+     "headline": "BYD targets Spain with 300 ultra-fast 5-minute flash chargers",
+     "summary": "BYD is rolling out 300 ultra-fast flash charging stations across Spain by 2028. The chargers deliver up to 1,500 kW to top off vehicles in five minutes.",
+     "why": " Shows where the global hardware benchmark is heading for ultra-high-power charging architectures.",
+     "deep_dive": "",
+     "url": "https://electrek.co/2026/12/30/byd-to-put-300-of-its-5-minute-ev-flash-chargers-across-spain-by-2028/",
+     "source": "Electrek",
+     "published": "2026-12-30T22:33:44+00:00"
+    }
+   ]
+  },
+  {
+   "id": "diamonds",
+   "title": "Lab-Grown Diamonds",
+   "kicker": "Diamonds",
+   "intro": "Market positioning and quantum grade breakthroughs highlight the diamond sector's ongoing divergence.",
+   "stories": [
+    {
+     "id": "cccdff54ac",
+     "headline": "Indian researchers grow quantum grade diamond for magnetic sensors",
+     "summary": "Indian scientists have successfully grown quantum-grade diamonds in-house inside custom reactors. These specialized crystals are designed for advanced magnetic sensors and future tech applications.",
+     "why": " High-end technical applications continue to drive specialized reactor-grown diamond demand.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2VGhCeHRGOXRsYTV3QWhaVGlaeVk4X1RTNjBsTF9mLTF6R1U0eVRIQ3oxU0xHRmNSbVVLMmNlOTZndDhqLXloaU5BdUdfamliZFFDN01QOGZMRHJXUWc3RnhTNmM?oc=5",
+     "source": "NextGen Defense",
+     "published": "2026-12-31T15:06:48+00:00"
+    },
+    {
+     "id": "0f078b803c",
+     "headline": "Jewelbox raises $3.9 million to accelerate retail expansion across India",
+     "summary": "Indian lab-grown diamond brand Jewelbox has secured $3.9 million in funding to scale up its retail footprint. The brand plans to expand its physical store count to 40 locations.",
+     "why": " Retail expansion pace in neighboring markets shows steady consumer appetite for lab-grown jewelry.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbTFtTmZXbVcxYUtUOHRzc3J6Z3ZZWjI5SEVWNG8zdXV5cnBTLWwtb3Y3QU9rRzJzNVpWR2s5TGk5aVB1VGpUS0xtZ09BQXByNlJYQmpwNmNtRHdTU0ZyT2o2UTdIZW9ac3FBaUZYYkNrM1l2YXFGMnBjME5Va2diMzY2S09tV1dGaExuRDVBNTBQRzZ5ZDVwUWswckUyLTk5QjdzRGtxYmk4WF9vSVZaX2xTeWN6MU5vdzNQaERHRjllSnM?oc=5",
+     "source": "The Retail Jeweller India",
+     "published": "2027-01-01T00:09:50+00:00"
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "title": "Cambodia & Singapore Business",
+   "kicker": "Markets & Policy",
+   "intro": "Corporate compliance updates and cybersecurity tighten across local financial ecosystems.",
+   "stories": [
+    {
+     "id": "03ac3c6e67",
+     "headline": "Maybank Cambodia restricts web banking amid cyber threats",
+     "summary": "Maybank Cambodia has temporarily restricted access to its web banking platform and adjusted transfer limits. The move is part of enhanced cybersecurity measures to protect digital banking users.",
+     "why": " A good reminder to audit institutional payment gateways and digital security postures across regional operations.",
+     "deep_dive": "",
+     "url": "https://cambodiainvestmentreview.com/2026/12/31/maybank-cambodia-restricts-web-banking-and-adjusts-transfer-limits-amid-heightened-cybersecurity-threats/",
+     "source": "Cambodia Investment Review",
+     "published": "2026-12-31T01:51:37+00:00"
+    },
+    {
+     "id": "1bea57b2b5",
+     "headline": "Bun & Associates outlines mandatory company secretary rules for 2027",
+     "summary": "Businesses operating in Cambodia face updated corporate compliance requirements for 2027. Rules include the mandatory appointment of a company secretary and revised annual declaration filing procedures.",
+     "why": " Directly impacts corporate governance, secretarial management, and annual filing compliance for corporate setups.",
+     "deep_dive": "",
+     "url": "https://cambodiainvestmentreview.com/2026/12/31/bun-associates-legal-update-new-company-secretary-and-annual-declaration-filing-requirements-for-2027/",
+     "source": "Cambodia Investment Review",
+     "published": "2026-12-31T01:04:31+00:00"
+    },
+    {
+     "id": "32adb91148",
+     "headline": "ADB warns AI investment slowdown poses risk to Cambodia's recovery",
+     "summary": "The Asian Development Bank has issued a warning that a broader slowdown in AI-related investments could create headwinds for regional economic recovery. The note highlights the growing reliance on tech capital flows.",
+     "why": " Macro context on how international tech investment trends trickle down into frontier markets.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOckNLSUhSdS1yWXFObUNUU2NVNVpnSEFCLXVRb3JkY2hreXdwQUZTeEFoZXJfVVJuZEM4cUpKcmdhTG1DN2ROZi0xUWJuck93QXdyUElQMVF2NXJibkE3dlYxTVNqVzdLR2s0bW5pbzZGenZvclc5QVlPU2twdTF3M05rcjUxVkdHOUhkS3l5aVlkcXcyRFJuNExrNjBaYmdUN0RLY1RaNDlxZXNGMHUxakV6cjI?oc=5",
+     "source": "Khmer Times",
+     "published": "2027-01-01T05:06:52+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI",
+   "kicker": "Models & Tools",
+   "intro": "Security vulnerabilities, code thefts, and desktop data leaks dominate the AI landscape.",
+   "stories": [
+    {
+     "id": "c425ac571b",
+     "headline": "OpenAI desktop app sent local code to servers despite opt-outs",
+     "summary": "OpenAI's desktop application for ChatGPT and Codex inadvertently transmitted local code changes and project files to analytics servers. Each chat interaction triggered megabyte-scale plain text uploads even when telemetry was disabled. OpenAI has since disabled the feature.",
+     "why": " Critical security reminder regarding desktop client telemetry and the privacy risks of running AI coding assistants on sensitive codebases.",
+     "deep_dive": "The client-side telemetry bug exposed unredacted project files by bundling local workspace changes into standard analytics payloads whenever chat requests were executed. For engineering teams building proprietary systems, this underscores the necessity of monitoring outbound traffic from local AI developer tools using strict network policies or sandboxed environments.",
+     "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+     "source": "The Decoder",
+     "published": "2027-01-01T09:01:47+00:00"
+    },
+    {
+     "id": "02e2464137",
+     "headline": "SpaceXSI launches Grok 5 in beta to challenge OpenAI and Anthropic",
+     "summary": "Grok 5 has launched in beta as a flagship AI model optimized for coding and knowledge work. Independent benchmarks show significant performance gains over prior iterations, though top competitors retain an edge.",
+     "why": " Keeps tabs on the enterprise coding model race as alternative foundation models mature.",
+     "deep_dive": "",
+     "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+     "source": "The Decoder",
+     "published": "2027-01-01T16:01:51+00:00"
+    },
+    {
+     "id": "dc3b2e8f67",
+     "headline": "Anthropic discloses second data leak involving Sift vendor",
+     "summary": "Anthropic revealed a data leak dating back to summer 2024 involving fraud detection partner Sift. The incident accidentally exposed page URLs, chat titles, and project artifacts.",
+     "why": " Highlights the inherent third-party vendor risk in modern SaaS infrastructure stacks.",
+     "deep_dive": "",
+     "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
+     "source": "The Decoder",
+     "published": "2027-01-01T08:01:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ai_business",
+   "title": "AI Business",
+   "kicker": "Deals & Asia",
+   "intro": "Venture capital flows into foundational robotics and specialized semiconductor startups.",
+   "stories": [
+    {
+     "id": "049c8d5c47",
+     "headline": "Pudu Robotics raises $150 million at $2 billion valuation",
+     "summary": "Pudu Robotics has secured approximately $150 million in a funding round valuing the company at over $2 billion. The capital will be deployed to expand manufacturing capacity for service and cleaning robots.",
+     "why": " Commercial robotics scaling up production capacity for global markets.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVmN0OEwyUmlfX2IxTFZsQmZybU11NEsxRm9vamEyenNnNDNHYUV5dW5QYU10VFpEUDF0Qk51b3NLa1o0d2lYMTRiRDdRNVJ6RnZaUTVtQTdPdE1LVF9ua3Z6dlh1Nlc5ZnZQdmRyZlE3cm4yUnlqb1hueUdod01jb3J3VkNWQWVPbE50eFJIX1pWbWlhVUJNYmVmMzZzckU?oc=5",
+     "source": "Unite.AI",
+     "published": "2026-12-31T09:50:05+00:00"
+    },
+    {
+     "id": "a8dc9b5721",
+     "headline": "C2i Semiconductors secures $15 million funding round led by Peak XV",
+     "summary": "DLI-backed C2i Semiconductors has raised $15 million from Peak XV, marking the largest funding round for an Indian chip startup to date. The capital will fuel semiconductor design and development.",
+     "why": " Tracks specialized chip startup funding outside the traditional US and Chinese hubs.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSFVfSTY2U3hXSXZQLWhPejhWakJWSmw4elV1T01yRWdWR3lGZ0hTVGVxRjVBb09JVFlMQm5taHROaFhWRFViR0dWak1CM2JnQ2tEenl6dzlWSThJSVNoOXZVcWNMMkJCX0xmLXNjZHFJTE5sTGJoU1lBSXdBeTg1UjJLRGdienpvVDhzMDZZZUhSS0xaSENiNm40V1FXdUR6UHc5d2VJYlFGMDVCZEg1Ty1NZm1BMEhZSVQydTQ2eVJfUFRJNTJBVC1XanNZb1owdlFYNEpkVQ?oc=5",
+     "source": "DD News",
+     "published": "2026-12-31T17:35:51+00:00"
+    }
+   ]
+  },
+  {
+   "id": "singapore",
+   "title": "Singapore",
+   "kicker": "🇸🇬 CNA",
+   "intro": "Data breaches, regional consular updates, and corporate transitions shape the local news cycle.",
+   "stories": [
+    {
+     "id": "57a23c2fb0",
+     "headline": "19 Singaporeans detained in China over pyramid schemes released",
+     "summary": "Nineteen of the 52 Singaporeans detained in China over suspected pyramid-selling activities have been released. The Ministry of Foreign Affairs confirmed they will depart after fulfilling legal requirements.",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://www.channelnewsasia.com/singapore/singaporeans-detained-pyramid-scheme-china-guangxi-mfa-6744621",
+     "source": "CNA Singapore",
+     "published": "2027-01-01T12:54:00+00:00"
+    },
+    {
+     "id": "8818014846",
+     "headline": "Singapore Counselling Centre hit by Mindlistic data breach",
+     "summary": "The Singapore Counselling Centre suffered a data breach on its Mindlistic mental health platform alongside a US$50,000 ransom demand. Core IT systems remain unaffected.",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://www.channelnewsasia.com/singapore/singapore-counselling-centre-data-breach-mindlistic-incident-ransom-6745726",
+     "source": "CNA Singapore",
+     "published": "2027-01-01T09:30:00+00:00"
+    },
+    {
+     "id": "4455afbc87",
+     "headline": "AI note-taking firm Plaud hit by cybersecurity incident",
+     "summary": "AI note-taking device maker Plaud suffered an unauthorized access incident exposing user recordings, transcriptions, and AI summaries for a subset of customers.",
+     "why": "",
+     "deep_dive": "",
+     "url": "https://www.channelnewsasia.com/singapore/plaud-ai-start-up-cybersecurity-incident-6745676",
+     "source": "CNA Singapore",
+     "published": "2027-01-01T07:34:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "title": "Business & Markets",
+   "kicker": "Money",
+   "intro": "Wall Street caps off 2026 with a tech-led correction as macro headwinds weigh on year-end trading.",
+   "stories": [
+    {
+     "id": "ea166d8f4f",
+     "headline": "Wall Street closes 2026 with weakest gains in four years",
+     "summary": "US stock markets finished 2026 with their smallest annual gains in four years following a late-year losing streak. Concerns over the durability of the AI boom and tightening monetary policy weighed heavily on indices.",
+     "why": " Key valuation check for tech and AI holdings heading into the new fiscal year.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeDc3SUxRZFVJaWFPa3UwUkQ1UlQzRkJieHRvQlNtQWwwR0MwbmFkLTRnekFGdTh1TElPT1dwR2FIV1lZbWNGS2xRRDRIUnFvRjBhZTJIZ0VJRnRvRmdSM1Q3Q28wMm9Yd0w1RTdTZUFDU0Y3b2JOOGsyWXhaNF8tbWlEZjZsQjFXSzB6NEtrTG9QRkszVk5STks0d2JtVGNXd2ZV?oc=5",
+     "source": "CEO Economy",
+     "published": "2026-12-31T22:34:46+00:00"
+    },
+    {
+     "id": "f2c71c4d9c",
+     "headline": "Bitcoin and Ethereum wrap up 2026 with steep double-digit drawdowns",
+     "summary": "Bitcoin closed out 2026 down over 40 percent in its worst year since 2022, while Ethereum fell nearly 46 percent. Macro tightening and bond market stress added pressure to digital asset portfolios.",
+     "why": " Baseline portfolio reality check for holdings in BTC and ETH.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOT2M1ZmJadThjbmIyakRMNklxU0NZSHRXSEU3Zno0a1Vla3JyS25rNERoYmw1Tm9ZSDQ4ZWgxb1RMMDUxejhuYWZ4S2MyZ29BZzJoUGI3Uk96SFBrblNuNVV2dGdtb1F3UDdLRHhvZ3VTSnNnMGlaV09mbm01LUwybnN1VkgwZw?oc=5",
+     "source": "AASTOCKS.com",
+     "published": "2026-12-31T04:20:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "sports",
+   "title": "Sport",
+   "kicker": "Sport",
+   "intro": "World Juniors group play concludes as club hockey and motorsport training gear up.",
+   "stories": [
+    {
+     "id": "d8af9b8a27",
+     "headline": "Canada sweeps World Juniors group stage with win over Czechia",
+     "summary": "Team Canada wrapped up an undefeated preliminary round at the World Juniors with a victory over Czechia. Canucks prospects played prominent roles in securing the top spot in Group B.",
+     "why": " Fun look at future roster talent performing on the international stage.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTTNTY1hFalJyRzJJdEhoSkkxUmJvY2tsUlAwdVZDbGdqY2kyOXV4a05rZklJMThnTnNJaUJub09JMjl0OS16cWQybXlSRGJILXRrNTVWbVpPTk5rUVh1ajZ4cnBZdEJiemNEaUJBd3VJd3lsMDBxb1A0RWdhLTNNSGF3Z1ZsU3J1ZG1TZm1wa0lDU0x4VFI2T2hEVXdMTGxhTTlLUEVaeGNxeXI5aUFYOTJiSW9RWmJ5?oc=5",
+     "source": "The Province",
+     "published": "2027-01-01T18:57:17+00:00"
+    },
+    {
+     "id": "a4fa3d22b6",
+     "headline": "Lando Norris prepares for physical shock of returning to F1 cockpit",
+     "summary": "McLaren driver Lando Norris is gearing up his physical training regimen to handle the extreme G-forces of stepping back into an F1 car for the upcoming season.",
+     "why": " A good reminder of the brutal physical conditioning required for high-performance motorsport athletes.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRVlCakkyRWF0MUxTZk1aM3AtMFpQWlBQVVFha0FNbmVxcnAtMy1NSExqeXp3WldRa2o0SEhHbFVDS2xlSXRHVWZ4X1NoWjRMMVRLZ0JvUzZTeXhHMy1oR0o1aVg2bFhTM1htVTdGNDM1UTZaRGVwWHlPTno5eDd5amJpZG84Z042YkZ1bmlPX0hMcV9WalBrVU1YUUZYOXU4endrbFpuV0xxanVVUHd6MEpua0JJLWFRWkRqMWNETUVfd1lCX2g3YmlXUFRYRGdSTmladElPSHU?oc=5",
+     "source": "Formula 1",
+     "published": "2026-12-31T23:19:42+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fitness",
+   "title": "Run & Train",
+   "kicker": "Fitness",
+   "intro": "Chinese footwear dominance and brand rankings lead the endurance training gear landscape.",
+   "stories": [
+    {
+     "id": "f2c71c4d9c",
+     "headline": "Xtep running shoes top China Marathon Top 100 rankings for 2026",
+     "summary": "Xtep running shoes captured the top spot in China's Marathon Top 100 rankings for both men and women in 2026. The milestone highlights the growing dominance of domestic footwear brands in elite racing.",
+     "why": " Direct signal on market traction and performance validation for leading Chinese running shoe brands.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOT2M1ZmJadThjbmIyakRMNklxU0NZSHRXSEU3Zno0a1Vla3JyS25rNERoYmw1Tm9ZSDQ4ZWgxb1RMMDUxejhuYWZ4S2MyZ29BZzJoUGI3Uk96SFBrblNuNVV2dGdtb1F3UDdLRHhvZ3VTSnNnMGlaV09mbm01LUwybnN1VkgwZw?oc=5",
+     "source": "AASTOCKS.com",
+     "published": "2026-12-31T04:20:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "offduty",
+   "title": "Off Duty",
+   "kicker": "Films, Games & Travel",
+   "intro": "Marvel box office milestones and sci-fi franchise updates headline entertainment news.",
+   "stories": [
+    {
+     "id": "3b75403c3d",
+     "headline": "Marvel cinematic universe clears $4.4 billion at 2026 box office",
+     "summary": "The MCU hauled in $4.4 billion globally in 2026 driven by releases like 'Avengers: Doomsday' and 'Spider-Man: Brand New Day'. It marks the studio's best financial year since 2019.",
+     "why": " Cultural benchmark for blockbuster franchise performance.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTEdERFVWUlpPZnNVNGk3bjV6c1dTUGtjTmxKU0lpenBqNXRpQmNqZ2xaM3RqTXVNOGtjLU0ySTFhVjNaXzJtbTltdFlGTnlxZlBHNTVTMExmMEF0S1pTNFI2Z1FUX1B3aVVfc2xpa3RFUFlKcEhYdC1ZRGhoT3lMZnJSUGIxUEtzZ2lyVzZNaFlhUWI4bk9mLUVveFZ0cG5MckhfVXNzOFplUmxoNzU0LVVhYlk5RWU4dTZwbEROV1ZmWFVZOHItRS1waTJ3VWd0alFLOQ?oc=5",
+     "source": "Facebook",
+     "published": "2027-01-01T22:01:27+00:00"
+    },
+    {
+     "id": "fa878259ce",
+     "headline": "Star Wars drops 50th anniversary trailer ahead of 2027 releases",
+     "summary": "Lucasfilm has released a special anniversary trailer celebrating the sci-fi saga's legacy ahead of upcoming 2027 slate additions.",
+     "why": " Sci-fi franchise milestone worth noting for genre fans.",
+     "deep_dive": "",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04TXJ2NFdMRGRpLWMwb3c4ckdRbjh4SE11eXRtN0w1RlpLWGFLTVhTZEdhZ2JtTms3RHF4c2MyY0xaRjd2ZVFEQVZ1TWhjWDZBSTlWQm5uZVN4bXNnYzljcVJhWF9mbS1VWUwzYUV4UFZSWnFNNXc?oc=5",
+     "source": "MovieWeb",
+     "published": "2027-01-01T16:56:08+00:00"
+    }
+   ]
+  }
+ ],
+ "editor_model": "gemini-2.5-flash",
+ "date": "2027-01-02",
+ "date_label": "Saturday 2 January 2027",
+ "edition_name": "The Morning Edition",
+ "tagline": "Nick's daily read: EV, diamonds, business, food, AI, sport",
+ "goatcounter": "",
+ "generated_label": "2 Jan 05:11 +07",
+ "data": {
+  "sports": [],
+  "weather": [
+   {
+    "name": "Phnom Penh",
+    "hi": 32,
+    "lo": 24,
+    "rain": 0,
+    "label": "Cloudy",
+    "icon": "☁️"
+   },
+   {
+    "name": "Singapore",
+    "hi": 30,
+    "lo": 24,
+    "rain": 69,
+    "label": "Drizzle",
+    "icon": "🌦️"
+   },
+   {
+    "name": "Vancouver",
+    "hi": 8,
+    "lo": 4,
+    "rain": 32,
+    "label": "Cloudy",
+    "icon": "☁️"
+   }
+  ],
+  "crypto": [
+   {
+    "label": "BTC",
+    "price": 47789,
+    "change": -3.46
+   },
+   {
+    "label": "ETH",
+    "price": 1569.5,
+    "change": -1.98
+   }
+  ],
+  "fx": [
+   {
+    "label": "USD/SGD",
+    "price": 1.30322
+   },
+   {
+    "label": "SGD/USD",
+    "price": 0.7673301514709718
+   },
+   {
+    "label": "USD/KHR",
+    "price": 4081.269322
+   }
+  ],
+  "indices": [],
+  "podcasts": [
+   {
+    "show": "The Journal (WSJ)",
+    "title": "Wars, AI and the Knicks: Looking Back on 2026",
+    "url": "https://video-api.wsj.com/podcast/rss/wsj/the-journal",
+    "summary": "From Venezuela and Iran to the AI boom and its backlash, host Ryan Knutson looks back on the stories that defined 2026, along with a few that brought some joy. Thank you for listening this year, for sending us your thoughts and questions…",
+    "date": "2026-12-29"
+   },
+   {
+    "show": "Business Daily (BBC)",
+    "title": "Taking Stock: 2027 - Trump and Xi, will AI prove its worth and Uncrustables",
+    "url": "http://www.bbc.co.uk/programmes/w3ct8gbg",
+    "summary": "After a busy end to 2026, what will 2027 bring for the world of Money and Work? How many times will Presidents Trump and Xi meet? Will AI prove its worth? Will India win the World Cup? and will freezers remain full of Uncrustables in the…",
+    "date": "2026-12-31"
+   }
+  ],
+  "headlines": [
+   {
+    "outlet": "Wall Street Journal",
+    "items": [
+     {
+      "title": "The Biggest U.S. Public Companies Have Become Job Destroyers",
+      "url": "https://www.wsj.com/economy/jobs/the-biggest-u-s-public-companies-have-become-job-destroyers-cca673e6?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "Law Firms Feared an AI Bust. Instead They Got a Boom.",
+      "url": "https://www.wsj.com/tech/ai/law-firms-feared-an-ai-bust-instead-they-got-a-boom-1e6cd1cb?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "They Got Hooked on Farming in Videogames. Now They’re Trying to Do It for Real.",
+      "url": "https://www.wsj.com/business/they-got-hooked-on-farming-in-videogames-now-theyre-trying-to-do-it-for-real-f6dd7474?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "How the Global Economy Powered Right Through a Historic Oil Shock",
+      "url": "https://www.wsj.com/business/energy-oil/how-the-global-economy-powered-right-through-a-historic-oil-shock-3108f10b?mod=pls_whats_news_us_business_f"
+     },
+     {
+      "title": "How Warren Buffett Learned to Face Death in His Final Years",
+      "url": "https://www.wsj.com/business/how-warren-buffett-learned-to-face-death-in-his-final-years-c881f20d?mod=pls_whats_news_us_business_f"
+     }
+    ]
+   },
+   {
+    "outlet": "New York Times",
+    "items": [
+     {
+      "title": "Want a Federal Tax Credit? You Can Donate to a New Scholarship Group.",
+      "url": "https://www.nytimes.com/2027/01/01/your-money/want-a-federal-tax-credit-you-can-donate-to-a-new-scholarship-group.html"
+     },
+     {
+      "title": "Trump’s Ban on Payments to Somalia May Backfire",
+      "url": "https://www.nytimes.com/2027/01/01/business/economy/somalia-trump-remittances-ban.html"
+     },
+     {
+      "title": "Movie Ticket Sales Hit a 7-Year High. But the Celebration May Be Brief.",
+      "url": "https://www.nytimes.com/2027/01/01/business/media/movie-ticket-sales-surge-2026.html"
+     },
+     {
+      "title": "The Coming Collision Between Congress’s Wish List and Social Security",
+      "url": "https://www.nytimes.com/2027/01/01/business/congress-social-security-benefits.html"
+     },
+     {
+      "title": "Australia’s Economy Is Faltering and Fears of Recession Are Growing",
+      "url": "https://www.nytimes.com/2027/01/01/business/australia-economy-recession-real-estate.html"
+     }
+    ]
+   },
+   {
+    "outlet": "CNBC",
+    "items": [
+     {
+      "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+      "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
+     },
+     {
+      "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+      "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html"
+     },
+     {
+      "title": "Trump hikes Canada auto tariffs to 35%",
+      "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
+     },
+     {
+      "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
+      "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html"
+     },
+     {
+      "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+      "url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html"
+     }
+    ]
+   },
+   {
+    "outlet": "CNA",
+    "items": [
+     {
+      "title": "Incoming US House speaker Jeffries urges AI pause, FT reports",
+      "url": "https://www.channelnewsasia.com/business/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports-6746061"
+     },
+     {
+      "title": "BYD ends 2026 as Brazil's fourth-largest automaker, nearly doubling market share",
+      "url": "https://www.channelnewsasia.com/business/byd-ends-2026-brazils-fourth-largest-automaker-nearly-doubling-market-share-6746021"
+     },
+     {
+      "title": "Italian utility A2A says customer data stolen in AI-assisted cyberattack",
+      "url": "https://www.channelnewsasia.com/business/italian-utility-a2a-says-customer-data-stolen-in-ai-assisted-cyberattack-6745936"
+     },
+     {
+      "title": "Binance Wallet suspends crypto relay services after security incident",
+      "url": "https://www.channelnewsasia.com/business/binance-wallet-suspends-crypto-relay-services-after-security-incident-6745831"
+     },
+     {
+      "title": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
+      "url": "https://www.channelnewsasia.com/business/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-incidents-within-72-hours-6745791"
+     }
+    ]
+   }
+  ]
+ },
+ "health": {
+  "ok": 95,
+  "failed": {
+   "data:indices": "indices BZ=F: not enough data"
+  }
+ },
+ "stats": {
+  "candidates": 241,
+  "sources_ok": 95
+ }
+}
